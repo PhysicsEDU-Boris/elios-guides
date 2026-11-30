@@ -1,0 +1,12 @@
+{
+  "rho_water": 1000,
+  "g": 9.8,
+  "h_example": 1.35,
+  "p_Pa": 13230.0,
+  "h_subsidence": 0.33,
+  "p_subsidence": 3234.0,
+  "h_slr": 0.8,
+  "p_slr": 7840.0,
+  "subsidence_cm": 33,
+  "budget_billion_idr": 12.7
+}

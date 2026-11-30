@@ -1,0 +1,51 @@
+[
+  {
+    "item": "Cumulative land subsidence",
+    "claim": "Land subsidence in Pekalongan from March 2020 to October 2026 reached 33 cm.",
+    "source": "1",
+    "pass": true,
+    "note": "Verified by Mongabay article reporting 33 cm cumulative subsidence over the specified period."
+  },
+  {
+    "item": "Projected flood depth",
+    "claim": "Maximum flood water depth in Pekalongan is projected to reach 135 cm by 2050.",
+    "source": "1",
+    "pass": true,
+    "note": "Confirmed by Mongabay article stating 135 cm projection for 2050."
+  },
+  {
+    "item": "Coastal protection budget",
+    "claim": "The sea wall constructed by the Central Java government cost 12.7 billion rupiah.",
+    "source": "1",
+    "pass": true,
+    "note": "Verified by Mongabay report on the 700-meter sea wall costing 12.7 billion rupiah."
+  },
+  {
+    "item": "Hydrostatic pressure calculation",
+    "claim": "For a depth of 1.35 m, pressure equals 13,230 Pa (using ρ = 1,000 kg/m³ and g = 9.8 m/s²).",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation: 1000 * 9.8 * 1.35 = 13,230. Matches the guide."
+  },
+  {
+    "item": "Subsidence pressure calculation",
+    "claim": "For a depth of 0.33 m, pressure equals 3,234 Pa.",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation: 1000 * 9.8 * 0.33 = 3,234. Matches the guide."
+  },
+  {
+    "item": "Quiz 1 (English)",
+    "claim": "The correct answer to 'What causes hydrostatic pressure in coastal flood waters?' is 'Water weight, density, depth'.",
+    "source": "2",
+    "pass": true,
+    "note": "The guide correctly attributes pressure to these physical factors."
+  },
+  {
+    "item": "Bilingual agreement",
+    "claim": "Indonesian labels and terms match the requested format and content.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Confirmed labels such as 'PETA MISIMU', 'LINIMASA', and usage of decimal commas in Indonesian text."
+  }
+]

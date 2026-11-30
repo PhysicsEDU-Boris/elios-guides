@@ -1,0 +1,289 @@
+{
+  "_issue": "11",
+  "_slug": "pekalongan-coastal-floods-and-pressure",
+  "_theme": "water",
+  "_formula": "hydrostatic-pressure",
+  "_keywords": [
+    "rob",
+    "banjir",
+    "water",
+    "floods"
+  ],
+  "_date": "2026-11-30",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay Indonesia",
+      "title": "Rob dan Penurunan Tanah Hantui Pesisir Pekalongan",
+      "date": "2026-11-28",
+      "url": "https://mongabay.co.id/2026/11/28/rob-dan-penurunan-tanah-hantui-pesisir-pekalongan/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "BMKG",
+      "title": "Berita Cuaca dan Informasi Meteorologi",
+      "date": "2026-11-28",
+      "url": "https://www.bmkg.go.id/berita",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tsuzoku_Suikoden_Goketsu_Hyakuhachi-nin_no_Hitori_%28108_Heroes_of_%27The_Water_Margin%27_in_Popular_Translation%29_%28BM_1906%2C1220%2C0.1311%29.jpg",
+      "license": "Public domain",
+      "credit": "Print artist: Utagawa Kuniyoshi (歌川国芳) / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Chao_Gai_of_Water_Margin.jpeg",
+      "license": "Public domain",
+      "credit": "Tsukioka Yoshitoshi / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 3234,
+  "_graph.2.raw": 7840,
+  "_graph.3.raw": 13230,
+  "_answers": {
+    "1": "a",
+    "2": "b",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Pressure in a fluid depends on density, gravity, and water depth.",
+      "wrong": {
+        "b": "Wind speed does not determine static fluid pressure.",
+        "c": "Air temperature is not part of hydrostatic pressure.",
+        "d": "Sunlight intensity affects heating, not static fluid pressure."
+      }
+    },
+    "2": {
+      "why": "Greek letter rho (ρ) represents fluid density.",
+      "wrong": {
+        "a": "Pressure is p.",
+        "c": "Gravity is g.",
+        "d": "Height is h."
+      }
+    },
+    "3": {
+      "why": "Pressure is directly proportional to depth h in p = ρ × g × h.",
+      "wrong": {
+        "a": "Pressure increases, it does not halve.",
+        "b": "Pressure changes with depth.",
+        "d": "Pressure increases with depth, never zero."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What is the unit of pressure p?",
+      "options": [
+        "Newton",
+        "Pascal",
+        "Joule",
+        "Watt"
+      ],
+      "answer": 1,
+      "explanation": "Pressure is measured in pascals (Pa)."
+    },
+    {
+      "question": "What is the value of gravity g used in these guides?",
+      "options": [
+        "1.0 m/s²",
+        "9.8 m/s²",
+        "100 m/s²",
+        "3.0 m/s²"
+      ],
+      "answer": 1,
+      "explanation": "Standard Earth gravity is 9.8 m/s²."
+    },
+    {
+      "question": "What does land subsidence mean?",
+      "options": [
+        "Land rising up",
+        "Land sinking downward",
+        "Land turning into forest",
+        "Land getting colder"
+      ],
+      "answer": 1,
+      "explanation": "Subsidence is the sinking of land."
+    },
+    {
+      "question": "Why do coastal cities experience rob floods?",
+      "options": [
+        "High tides combined with sinking land",
+        "Snow melting in mountains",
+        "Volcanic eruptions",
+        "Strong desert winds"
+      ],
+      "answer": 0,
+      "explanation": "Rob occurs when high sea tides flood low, sinking coastal ground."
+    },
+    {
+      "question": "If you go deeper underwater, fluid pressure...",
+      "options": [
+        "increases",
+        "decreases",
+        "stays constant",
+        "disappears"
+      ],
+      "answer": 0,
+      "explanation": "Greater depth h increases hydrostatic pressure."
+    },
+    {
+      "question": "What fluid density ρ is commonly used for pure water?",
+      "options": [
+        "1 kg/m³",
+        "100 kg/m³",
+        "1,000 kg/m³",
+        "10,000 kg/m³"
+      ],
+      "answer": 2,
+      "explanation": "Water density is about 1,000 kg/m³."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "plastic bottle with holes at different heights",
+      "water streaming out of the holes",
+      "ruler or measurement showing stream distance"
+    ],
+    "safety": [
+      "no flame, no hot water, no mains electricity",
+      "only hands in the photo"
+    ],
+    "pass_if": "The photos show water squirting from different heights, demonstrating that greater depth gives higher pressure."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#11 · 30 NOV 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 11 · Pekalongan Coastal Floods",
+  "cover.title": "Why tides push hard on coasts",
+  "cover.subtitle": "Coastal floods and land sinking threaten Pekalongan. Discover how water depth builds massive pressure on shores.",
+  "cover.image_caption": "Archive photo · water",
+  "cover.news_date": "News: 28 Nov 2026",
+  "cover.place": "Pekalongan, Indonesia",
+  "cover.topic": "Floods and pressure",
+  "cover.subject": "Physics · Fluids",
+  "quest.1.desc": "Read about Pekalongan coastal floods",
+  "quest.2.desc": "Use p = ρ × g × h",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Water depth creates fluid pressure that grows in direct step with depth.",
+  "story.title": "Floods and sinking land in Java",
+  "story.lead": "Pekalongan's coast faces severe tidal floods and rapid land subsidence [1]. Water covers roads and homes as land sinks [1].",
+  "story.image_caption": "Archive photo · Chao Gai of Water Margin",
+  "story.image_credit": "Tsukioka Yoshitoshi / Wikimedia Commons, Public domain",
+  "stat.1.value": "33",
+  "stat.2.value": "1.35",
+  "stat.3.value": "12.7",
+  "stat.1.label": "cm of cumulative land subsidence since 2020",
+  "stat.2.label": "metres of projected maximum water depth by 2050",
+  "stat.3.label": "billion rupiah budget for coastal protection",
+  "story.body_1": "Pekalongan in Central Java is facing severe tidal floods known locally as rob, along with fast land subsidence [1]. Between March 2020 and October 2026, cumulative land subsidence reached 33 cm [1]. Excessive groundwater extraction and soft soil cause the land to drop by 5 to 6 cm each year [1].",
+  "story.body_2": "By 2050, maximum water depth during high floods is projected to reach 135 centimetres, threatening fields and homes [1]. Communities and governments are building sea walls and planting mangroves to protect the coast [1].",
+  "timeline.1.date": "March 2020",
+  "timeline.2.date": "October 2026",
+  "timeline.3.date": "Year 2050",
+  "timeline.1.text": "Land subsidence monitoring begins tracking rapid sinking.",
+  "timeline.2.text": "Cumulative land subsidence reaches 33 cm along the coast [1].",
+  "timeline.3.text": "Projected maximum flood depth reaches 135 centimetres [1].",
+  "physics.title": "Pressure in a fluid",
+  "physics.body_1": "When water covers a coastline, it exerts pressure on everything below it. This pressure depends on the density of the fluid, gravity, and the depth of the water.",
+  "physics.body_2": "Deeper water means more weight pressing down, creating higher pressure on the ground and sea walls.",
+  "physics.equation": "p = ρ × g × h",
+  "physics.equation_name": "Hydrostatic pressure equation",
+  "legend.1.symbol": "p",
+  "legend.1.meaning": "pressure",
+  "legend.1.unit": "pascal (Pa)",
+  "legend.2.symbol": "ρ",
+  "legend.2.meaning": "fluid density",
+  "legend.2.unit": "kg/m³",
+  "legend.3.symbol": "g",
+  "legend.3.meaning": "gravity",
+  "legend.3.unit": "9.8 m/s²",
+  "legend.4.symbol": "h",
+  "legend.4.meaning": "depth",
+  "legend.4.unit": "metre (m)",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We assume water density is constant at 1,000 kg/m³ and gravity is 9.8 m/s².",
+  "example.step_1": "ρ = 1,000 kg/m³, h = 1.35 m",
+  "example.step_2": "p = 1,000 × 9.8 × 1.35",
+  "example.step_3": "Multiply: p = 13,230 Pa",
+  "example.result": "p = 13,230 Pa",
+  "table.h1": "Condition",
+  "table.h2": "Depth h (m)",
+  "table.h3": "Pressure p (Pa)",
+  "table.r1c1": "Subsidence",
+  "table.r1c2": "0.33",
+  "table.r1c3": "3,234",
+  "table.r2c1": "Sea level rise",
+  "table.r2c2": "0.8",
+  "table.r2c3": "7,840",
+  "table.r3c1": "Maximum flood",
+  "table.r3c2": "1.35",
+  "table.r3c3": "13,230",
+  "table.note": "Pressure grows directly with water depth h.",
+  "graph.title": "Fluid pressure at different water depths",
+  "graph.1.label": "Subsiden",
+  "graph.2.label": "Rise",
+  "graph.3.label": "Flood",
+  "graph.1.value": "3,234 Pa",
+  "graph.2.value": "7,840 Pa",
+  "graph.3.value": "13,230 Pa",
+  "graph.note": "Greater depth creates proportionally higher fluid pressure.",
+  "physics.tip": "Double the water depth and you double the pressure pressing on coastal walls.",
+  "mission.title": "Coastal protection mission",
+  "quiz.answer_key": "Answer key: 1A · 2B · 3C",
+  "quiz.1.question": "What causes hydrostatic pressure in coastal flood waters?",
+  "quiz.1.a": "Water weight, density, depth",
+  "quiz.1.b": "Wind speed only",
+  "quiz.1.c": "Air temperature",
+  "quiz.1.d": "Sunlight intensity",
+  "quiz.2.question": "In p = ρ × g × h, what does ρ stand for?",
+  "quiz.2.a": "Pressure",
+  "quiz.2.b": "Fluid density",
+  "quiz.2.c": "Gravity",
+  "quiz.2.d": "Height",
+  "quiz.3.question": "If flood water depth doubles, what happens to pressure?",
+  "quiz.3.a": "Halves",
+  "quiz.3.b": "Stays the same",
+  "quiz.3.c": "Doubles",
+  "quiz.3.d": "Drops to zero",
+  "lab.title": "Water depth and pressure test",
+  "lab.step_1": "Punch small holes at different heights in a plastic bottle.",
+  "lab.step_2": "Fill the bottle with water and observe the streams.",
+  "lab.step_3": "Notice how water squirts further from lower holes.",
+  "lab.question": "Why does water from the lowest hole squirt the furthest?",
+  "badge.name": "Fluid Expert",
+  "badge.text": "You mastered fluid pressure and coastal flooding.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Rob",
+  "glossary.2.term": "Subsidence",
+  "glossary.3.term": "Pressure",
+  "glossary.1.def": "Tidal coastal flood common in coastal Java.",
+  "glossary.2.def": "The downward sinking of the Earth's land surface.",
+  "glossary.3.def": "Force applied per unit area by a fluid.",
+  "label.sources": "Sources",
+  "source.1": "[1] Mongabay Indonesia, Rob dan Penurunan Tanah Hantui Pesisir Pekalongan, 28 Nov 2026",
+  "source.2": "[2] BMKG, Berita Cuaca dan Informasi Meteorologi, 28 Nov 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "All pictures: Illustration by ELIOS."
+}
