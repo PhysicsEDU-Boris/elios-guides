@@ -1,1 +1,75 @@
-{"updated": null, "guides": []}
+{
+  "updated": "2026-12-01T02:24:43+07:00",
+  "guides": [
+    {
+      "revision": "4e4b9c2429712cfde513b605b4e780d3ddb363f5c90c2b3e2667bc3fd92aaffd",
+      "date": "2026-11-22",
+      "issue": "11",
+      "slug": "japan-offshore-wind-energy-security",
+      "xp": 60,
+      "title": {
+        "en": "How offshore wind powers Japan",
+        "id": "Cara angin laut dayadai Jepang"
+      },
+      "topic": {
+        "en": "Wind energy",
+        "id": "Energi angin"
+      },
+      "cover": {
+        "en": "issues/2026-11-22/elios-guide-11-japan-offshore-wind-energy-security-cover-en.png",
+        "id": "issues/2026-11-22/elios-guide-11-japan-offshore-wind-energy-security-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-11-22/elios-guide-11-japan-offshore-wind-energy-security-en.pdf",
+        "id": "issues/2026-11-22/elios-guide-11-japan-offshore-wind-energy-security-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-11-22/en.json",
+        "id": "issues/2026-11-22/id.json"
+      },
+      "schema": 2,
+      "theme": "energy",
+      "photo": {
+        "src": "issues/2026-11-22/photo.jpg",
+        "thumb": "issues/2026-11-22/photo-800.jpg",
+        "w": 1920,
+        "h": 1349,
+        "caption": {
+          "en": "Archive photo · energy",
+          "id": "Foto arsip · energy"
+        },
+        "credit": "ENERGY.GOV / Wikimedia Commons",
+        "license": "Public domain",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Power_County_Wind_Farm_002.jpg"
+      },
+      "content_sha": {
+        "en": "70831bfdbb06c6402661ce198b13a87c57357ef39806852650d23e34b2505167",
+        "id": "1104bd8c94765dba2df6d41d3370b7726e630bc3b9963826c6ef08134d304bc3"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "power",
+      "sources": [
+        "news.mongabay.com/2026/11/japan-looks-to-offshore-wind-to-boost-energy-security-but-hurdles-remain",
+        "wmo.int/topics/energy"
+      ],
+      "terms": [
+        "angin",
+        "catching",
+        "energy",
+        "japan",
+        "ocean",
+        "offshore",
+        "power",
+        "security",
+        "turbine",
+        "wind"
+      ],
+      "pages": 4
+    }
+  ]
+}
