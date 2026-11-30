@@ -102,6 +102,9 @@ def check_lang(d, lang, folder):
             errs.append(f"{lang}: {k} is empty (only legend.4/5.* and source.3-5 may be empty)")
         if len(v) > limit:
             errs.append(f"{lang}: {k} is {len(v)} chars, limit {limit}")
+    for k in d:  # a key with no place on the page makes the export fail (render_guide "missing")
+        if not k.startswith(("_", "label.")) and not k.endswith(".title") and k not in LIMITS:  # id-only: label.*, quest.N.title
+            errs.append(f"{lang}: unknown key {k}; delete it (the page has no place for it)")
     for k, v in d.items():
         if any(c in s for s in strings(v) for c in "{}"):
             errs.append(f"{lang}: {k} contains {{ or }}")
