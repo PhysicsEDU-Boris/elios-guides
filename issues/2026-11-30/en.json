@@ -1,5 +1,5 @@
 {
-  "_issue": "11",
+  "_issue": "14",
   "_slug": "pekalongan-coastal-floods-and-pressure",
   "_theme": "water",
   "_formula": "hydrostatic-pressure",
@@ -165,10 +165,10 @@
     {}
   ],
   "_replace": {},
-  "guide.issue_date": "#11 · 30 NOV 2026",
+  "guide.issue_date": "#14 · 30 NOV 2026",
   "guide.lang": "EN",
   "guide.xp": "+60 XP",
-  "footer.credit": "ELIOS Guides · Issue 11 · Pekalongan Coastal Floods",
+  "footer.credit": "ELIOS Guides · Issue 14 · Pekalongan Coastal Floods",
   "cover.title": "Why tides push hard on coasts",
   "cover.subtitle": "Coastal floods and land sinking threaten Pekalongan. Discover how water depth builds massive pressure on shores.",
   "cover.image_caption": "Archive photo · water",
