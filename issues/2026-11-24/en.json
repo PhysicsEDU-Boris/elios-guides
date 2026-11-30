@@ -1,6 +1,6 @@
 {
   "_example": false,
-  "_issue": "11",
+  "_issue": "12",
   "_slug": "colombo-extreme-rainfall-and-floods",
   "_theme": "water",
   "_formula": "hydrostatic-pressure",
@@ -212,10 +212,10 @@
     {}
   ],
   "_replace": {},
-  "guide.issue_date": "#11 · 24 NOV 2026",
+  "guide.issue_date": "#12 · 24 NOV 2026",
   "guide.lang": "EN",
   "guide.xp": "+60 XP",
-  "footer.credit": "ELIOS Guides · Issue 11 · Colombo Floods and Water Pressure",
+  "footer.credit": "ELIOS Guides · Issue 12 · Colombo Floods and Water Pressure",
   "cover.title": "How extreme rain causes floods",
   "cover.subtitle": "When heavy downpours overwhelm ancient storm drains and wetlands vanish, water piles up. Discover the physics of fluid pressure.",
   "cover.image_caption": "Archive photo · water",

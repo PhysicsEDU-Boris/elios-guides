@@ -1,6 +1,6 @@
 {
   "_example": false,
-  "_issue": "11",
+  "_issue": "12",
   "_slug": "colombo-extreme-rainfall-and-floods",
   "_theme": "water",
   "_formula": "hydrostatic-pressure",
@@ -225,10 +225,10 @@
       ]
     ]
   },
-  "guide.issue_date": "#11 · 24 NOV 2026",
+  "guide.issue_date": "#12 · 24 NOV 2026",
   "guide.lang": "ID",
   "guide.xp": "+60 XP",
-  "footer.credit": "ELIOS Guides · Edisi 11 · Banjir Kolombo dan Tekanan Air",
+  "footer.credit": "ELIOS Guides · Edisi 12 · Banjir Kolombo dan Tekanan Air",
   "cover.title": "Hujan ekstrem memicu banjir",
   "cover.subtitle": "Saat hujan deras meluap melebihi saluran air tua dan lahan basah menyusut, air menggenang. Pelajari fisika tekanan fluida.",
   "cover.image_caption": "Foto arsip · water",
