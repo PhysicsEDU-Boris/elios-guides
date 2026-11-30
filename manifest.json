@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T02:27:40+07:00",
+  "updated": "2026-12-01T02:38:29+07:00",
   "guides": [
     {
-      "revision": "ef47fb2a8a66951eaa1f6681a2fe048266a10c1739f31f9fd0190246f0fa625a",
+      "revision": "b00ccc58e74efef621b20a3ae99b127874d87224a6ce2379be25e38f7b59a0cc",
       "date": "2026-11-25",
-      "issue": "11",
+      "issue": "13",
       "slug": "indonesia-wildfire-smoke-and-heatwaves",
       "xp": 60,
       "title": {
@@ -16,12 +16,12 @@
         "id": "Karhutla & panas"
       },
       "cover": {
-        "en": "issues/2026-11-25/elios-guide-11-indonesia-wildfire-smoke-and-heatwaves-cover-en.png",
-        "id": "issues/2026-11-25/elios-guide-11-indonesia-wildfire-smoke-and-heatwaves-cover-id.png"
+        "en": "issues/2026-11-25/elios-guide-13-indonesia-wildfire-smoke-and-heatwaves-cover-en.png",
+        "id": "issues/2026-11-25/elios-guide-13-indonesia-wildfire-smoke-and-heatwaves-cover-id.png"
       },
       "pdf": {
-        "en": "issues/2026-11-25/elios-guide-11-indonesia-wildfire-smoke-and-heatwaves-en.pdf",
-        "id": "issues/2026-11-25/elios-guide-11-indonesia-wildfire-smoke-and-heatwaves-id.pdf"
+        "en": "issues/2026-11-25/elios-guide-13-indonesia-wildfire-smoke-and-heatwaves-en.pdf",
+        "id": "issues/2026-11-25/elios-guide-13-indonesia-wildfire-smoke-and-heatwaves-id.pdf"
       },
       "content": {
         "en": "issues/2026-11-25/en.json",
@@ -43,8 +43,8 @@
         "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Heat_and_smoke_vents_and_icicles_%2801%29.jpg"
       },
       "content_sha": {
-        "en": "f939d792c02ed438197b2a9dead68d32e4a109521caf667e9e1e6b5774fe37ca",
-        "id": "28350bbef706e8e73ca72956e3372d7bb0068c6547707926989811b74baaf2fe"
+        "en": "09ff5c78404c6bbe02f84fff8fe62a169166e420baea19643f27b7345094daaf",
+        "id": "8e71a00bce7685de13789d550df8519e665a30523a6baf3d195d365579873551"
       },
       "xp_parts": {
         "story": 10,
