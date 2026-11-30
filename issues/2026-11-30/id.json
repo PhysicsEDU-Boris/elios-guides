@@ -1,0 +1,329 @@
+{
+  "_issue": "14",
+  "_slug": "pekalongan-coastal-floods-and-pressure",
+  "_theme": "water",
+  "_formula": "hydrostatic-pressure",
+  "_keywords": [
+    "rob",
+    "banjir",
+    "water",
+    "floods"
+  ],
+  "_date": "2026-11-30",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay Indonesia",
+      "title": "Rob dan Penurunan Tanah Hantui Pesisir Pekalongan",
+      "date": "2026-11-28",
+      "url": "https://mongabay.co.id/2026/11/28/rob-dan-penurunan-tanah-hantui-pesisir-pekalongan/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "BMKG",
+      "title": "Berita Cuaca dan Informasi Meteorologi",
+      "date": "2026-11-28",
+      "url": "https://www.bmkg.go.id/berita",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tsuzoku_Suikoden_Goketsu_Hyakuhachi-nin_no_Hitori_%28108_Heroes_of_%27The_Water_Margin%27_in_Popular_Translation%29_%28BM_1906%2C1220%2C0.1311%29.jpg",
+      "license": "Public domain",
+      "credit": "Print artist: Utagawa Kuniyoshi (歌川国芳) / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Chao_Gai_of_Water_Margin.jpeg",
+      "license": "Public domain",
+      "credit": "Tsukioka Yoshitoshi / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 3234,
+  "_graph.2.raw": 7840,
+  "_graph.3.raw": 13230,
+  "_answers": {
+    "1": "a",
+    "2": "b",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Tekanan dalam fluida bergantung pada massa jenis, gravitasi, dan kedalaman air.",
+      "wrong": {
+        "b": "Kecepatan angin tidak menentukan tekanan fluida statis.",
+        "c": "Suhu udara bukan bagian dari tekanan hidrostatis.",
+        "d": "Intensitas cahaya memengaruhi panas, bukan tekanan fluida."
+      }
+    },
+    "2": {
+      "why": "Huruf Yunani rho (ρ) melambangkan massa jenis fluida.",
+      "wrong": {
+        "a": "Tekanan dilambangkan p.",
+        "c": "Gravitasi dilambangkan g.",
+        "d": "Kedalaman dilambangkan h."
+      }
+    },
+    "3": {
+      "why": "Tekanan berbanding lurus dengan kedalaman h dalam p = ρ × g × h.",
+      "wrong": {
+        "a": "Tekanan bertambah, bukan setengahnya.",
+        "b": "Tekanan berubah seiring kedalaman.",
+        "d": "Tekanan bertambah dengan kedalaman, tidak pernah nol."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa satuan tekanan p?",
+      "options": [
+        "Newton",
+        "Pascal",
+        "Joule",
+        "Watt"
+      ],
+      "answer": 1,
+      "explanation": "Tekanan diukur dalam pascal (Pa)."
+    },
+    {
+      "question": "Berapa nilai gravitasi g yang digunakan dalam panduan ini?",
+      "options": [
+        "1,0 m/s²",
+        "9,8 m/s²",
+        "100 m/s²",
+        "3,0 m/s²"
+      ],
+      "answer": 1,
+      "explanation": "Gravitasi bumi standar adalah 9,8 m/s²."
+    },
+    {
+      "question": "Apa arti penurunan tanah (subsidence)?",
+      "options": [
+        "Tanah naik ke atas",
+        "Tanah amblas ke bawah",
+        "Tanah jadi hutan",
+        "Tanah makin dingin"
+      ],
+      "answer": 1,
+      "explanation": "Penurunan tanah adalah amblasnya permukaan daratan."
+    },
+    {
+      "question": "Mengapa kota pesisir mengalami banjir rob?",
+      "options": [
+        "Pasang laut tinggi dan tanah yang amblas",
+        "Salju mencair di gunung",
+        "Letusan gunung berapi",
+        "Angin darat yang kencang"
+      ],
+      "answer": 0,
+      "explanation": "Rob terjadi saat pasang laut menggenangi daratan pesisir yang turun."
+    },
+    {
+      "question": "Jika kedalaman air makin dalam, tekanan fluida...",
+      "options": [
+        "bertambah",
+        "berkurang",
+        "tetap konstan",
+        "hilang"
+      ],
+      "answer": 0,
+      "explanation": "Kedalaman h yang lebih besar menaikkan tekanan hidrostatis."
+    },
+    {
+      "question": "Berapa massa jenis ρ air murni yang umum dipakai?",
+      "options": [
+        "1 kg/m³",
+        "100 kg/m³",
+        "1.000 kg/m³",
+        "10.000 kg/m³"
+      ],
+      "answer": 2,
+      "explanation": "Massa jenis air adalah sekitar 1.000 kg/m³."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "botol plastik dengan lubang pada ketinggian berbeda",
+      "air mengalir keluar dari lubang-lubang tersebut",
+      "penggaris atau pengukuran jarak pancuran air"
+    ],
+    "safety": [
+      "tanpa api, tanpa air panas, tanpa listrik",
+      "hanya tangan dalam foto"
+    ],
+    "pass_if": "Foto menunjukkan air memancar dari ketinggian berbeda, membuktikan kedalaman lebih besar memberi tekanan lebih tinggi."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "guide.issue_date": "#14 · 30 NOV 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 14 · Banjir Pesisir Pekalongan",
+  "cover.title": "Pasang air menekan pesisir",
+  "cover.subtitle": "Banjir rob dan amblasnya tanah mengancam Pekalongan. Cari tahu bagaimana kedalaman air ciptakan tekanan besar.",
+  "cover.image_caption": "Foto arsip · water",
+  "cover.news_date": "Berita: 28 Nov 2026",
+  "cover.place": "Pekalongan, Indonesia",
+  "cover.topic": "Banjir dan tekanan",
+  "cover.subject": "Fisika · Fluida",
+  "quest.1.desc": "Baca tentang banjir pesisir Pekalongan",
+  "quest.2.desc": "Gunakan rumus p = ρ × g × h",
+  "quest.3.desc": "Kuis, lab mini, dan lencana",
+  "cover.read_time": "12 mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Kedalaman air menciptakan tekanan fluida yang bertambah sejalan dengan kedalamannya.",
+  "story.title": "Banjir dan tanah amblas di Jawa",
+  "story.lead": "Pesisir Pekalongan menghadapi banjir rob parah dan penurunan tanah yang cepat [1]. Air menggenangi jalan dan rumah seiring amblasnya daratan [1].",
+  "story.image_caption": "Foto arsip · Chao Gai of Water Margin",
+  "story.image_credit": "Tsukioka Yoshitoshi / Wikimedia Commons, Public domain",
+  "stat.1.value": "33",
+  "stat.2.value": "1,35",
+  "stat.3.value": "12,7",
+  "stat.1.label": "cm penurunan tanah kumulatif sejak 2020",
+  "stat.2.label": "meter proyeksi kedalaman air maksimum pada 2050",
+  "stat.3.label": "miliar rupiah anggaran perlindungan pesisir",
+  "story.body_1": "Pekalongan di Jawa Tengah menghadapi banjir rob serta penurunan tanah yang cepat [1]. Antara Maret 2020 dan Oktober 2026, penurunan tanah kumulatif mencapai 33 cm [1]. Pengambilan air tanah berlebih dan tanah lunak membuat daratan turun 5 hingga 6 cm tiap tahun [1].",
+  "story.body_2": "Pada tahun 2050, kedalaman air maksimum saat banjir diproyeksikan mencapai 135 sentimeter, mengancam lahan dan pemukiman [1]. Warga dan pemerintah membangun tanggul laut serta menanam mangrove [1].",
+  "timeline.1.date": "Maret 2020",
+  "timeline.2.date": "Oktober 2026",
+  "timeline.3.date": "Tahun 2050",
+  "timeline.1.text": "Pemantauan penurunan tanah dimulai untuk melacak amblasnya daratan.",
+  "timeline.2.text": "Penurunan tanah kumulatif mencapai 33 cm di sepanjang pesisir [1].",
+  "timeline.3.text": "Proyeksi kedalaman maksimum banjir mencapai 135 sentimeter [1].",
+  "physics.title": "Tekanan dalam fluida",
+  "physics.body_1": "Saat air menutupi pesisir, air menekan segala sesuatu di bawahnya. Tekanan ini bergantung pada massa jenis fluida, gravitasi, dan kedalaman air.",
+  "physics.body_2": "Air yang lebih dalam berarti bobot lebih besar yang menekan ke bawah, menciptakan tekanan lebih tinggi pada tanah dan tanggul laut.",
+  "physics.equation": "p = ρ × g × h",
+  "physics.equation_name": "Persamaan tekanan hidrostatis",
+  "legend.1.symbol": "p",
+  "legend.1.meaning": "tekanan",
+  "legend.1.unit": "pascal (Pa)",
+  "legend.2.symbol": "ρ",
+  "legend.2.meaning": "massa jenis fluida",
+  "legend.2.unit": "kg/m³",
+  "legend.3.symbol": "g",
+  "legend.3.meaning": "gravitasi",
+  "legend.3.unit": "9,8 m/s²",
+  "legend.4.symbol": "h",
+  "legend.4.meaning": "kedalaman",
+  "legend.4.unit": "meter (m)",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kita asumsikan massa jenis air konstan 1.000 kg/m³ dan gravitasi 9,8 m/s².",
+  "example.step_1": "ρ = 1.000 kg/m³, h = 1,35 m",
+  "example.step_2": "p = 1.000 × 9,8 × 1,35",
+  "example.step_3": "Kalikan: p = 13.230 Pa",
+  "example.result": "p = 13.230 Pa",
+  "table.h1": "Kondisi",
+  "table.h2": "Kedalaman h (m)",
+  "table.h3": "Tekanan p (Pa)",
+  "table.r1c1": "Penurunan",
+  "table.r1c2": "0,33",
+  "table.r1c3": "3.234",
+  "table.r2c1": "Kenaikan laut",
+  "table.r2c2": "0,8",
+  "table.r2c3": "7.840",
+  "table.r3c1": "Banjir maksimum",
+  "table.r3c2": "1,35",
+  "table.r3c3": "13.230",
+  "table.note": "Tekanan bertambah sebanding dengan kedalaman air h.",
+  "graph.title": "Tekanan fluida pada kedalaman air",
+  "graph.1.label": "Amblas",
+  "graph.2.label": "Naik",
+  "graph.3.label": "Banjir",
+  "graph.1.value": "3.234 Pa",
+  "graph.2.value": "7.840 Pa",
+  "graph.3.value": "13.230 Pa",
+  "graph.note": "Kedalaman lebih besar menciptakan tekanan fluida yang lebih tinggi.",
+  "physics.tip": "Gandakan kedalaman air dan Anda menggandakan tekanan pada dinding pesisir.",
+  "mission.title": "Misi pelindungan pesisir",
+  "quiz.answer_key": "Kunci: 1A · 2B · 3C",
+  "quiz.1.question": "Apa penyebab tekanan hidrostatis pada air banjir pesisir?",
+  "quiz.1.a": "Massa jenis, kedalaman air",
+  "quiz.1.b": "Kecepatan angin saja",
+  "quiz.1.c": "Suhu udara",
+  "quiz.1.d": "Intensitas cahaya matahari",
+  "quiz.2.question": "In p = ρ × g × h, apakah arti ρ?",
+  "quiz.2.a": "Tekanan",
+  "quiz.2.b": "Massa jenis fluida",
+  "quiz.2.c": "Gravitasi",
+  "quiz.2.d": "Ketinggian",
+  "quiz.3.question": "Jika kedalaman air banjir berlipat ganda, apa yang terjadi pada tekanan?",
+  "quiz.3.a": "Menjadi separuhnya",
+  "quiz.3.b": "Tetap sama",
+  "quiz.3.c": "Berlipat ganda",
+  "quiz.3.d": "Turun ke nol",
+  "lab.title": "Uji kedalaman air dan tekanan",
+  "lab.step_1": "Buat lubang kecil pada ketinggian berbeda di botol plastik.",
+  "lab.step_2": "Isi botol dengan air dan amati pancurannya.",
+  "lab.step_3": "Perhatikan bagaimana air memancar paling jauh dari lubang terbawah.",
+  "lab.question": "Mengapa air dari lubang terbawah memancar paling jauh?",
+  "badge.name": "Ahli Fluida",
+  "badge.text": "Anda menguasai tekanan fluida dan banjir pesisir.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Rob",
+  "glossary.2.term": "Penurunan tanah",
+  "glossary.3.term": "Tekanan",
+  "glossary.1.def": "Banjir pasang laut yang umum di pesisir Jawa.",
+  "glossary.2.def": "Amblasnya permukaan daratan bumi ke bawah.",
+  "glossary.3.def": "Gaya per satuan luas yang diberikan oleh fluida.",
+  "label.sources": "Sumber",
+  "source.1": "[1] Mongabay Indonesia, Rob dan Penurunan Tanah Hantui Pesisir Pekalongan, 28 Nov 2026",
+  "source.2": "[2] BMKG, Berita Cuaca dan Informasi Meteorologi, 28 Nov 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Semua gambar: Ilustrasi oleh ELIOS."
+}

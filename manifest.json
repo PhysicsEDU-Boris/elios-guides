@@ -1,1 +1,79 @@
-{"updated": null, "guides": []}
+{
+  "updated": "2026-12-01T02:31:12+07:00",
+  "guides": [
+    {
+      "revision": "b1aa3a11ea6dc089ce416a24713028daeb5a238cc512c26deb252ac2fb0c78ce",
+      "date": "2026-11-30",
+      "issue": "11",
+      "slug": "pekalongan-coastal-floods-and-pressure",
+      "xp": 60,
+      "title": {
+        "en": "Why tides push hard on coasts",
+        "id": "Pasang air menekan pesisir"
+      },
+      "topic": {
+        "en": "Floods and pressure",
+        "id": "Banjir dan tekanan"
+      },
+      "cover": {
+        "en": "issues/2026-11-30/elios-guide-11-pekalongan-coastal-floods-and-pressure-cover-en.png",
+        "id": "issues/2026-11-30/elios-guide-11-pekalongan-coastal-floods-and-pressure-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-11-30/elios-guide-11-pekalongan-coastal-floods-and-pressure-en.pdf",
+        "id": "issues/2026-11-30/elios-guide-11-pekalongan-coastal-floods-and-pressure-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-11-30/en.json",
+        "id": "issues/2026-11-30/id.json"
+      },
+      "schema": 2,
+      "theme": "water",
+      "photo": {
+        "src": "issues/2026-11-30/photo.jpg",
+        "thumb": "issues/2026-11-30/photo-800.jpg",
+        "w": 1369,
+        "h": 2000,
+        "caption": {
+          "en": "Archive photo · water",
+          "id": "Foto arsip · water"
+        },
+        "credit": "Print artist: Utagawa Kuniyoshi (歌川国芳) / Wikimedia Commons",
+        "license": "Public domain",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tsuzoku_Suikoden_Goketsu_Hyakuhachi-nin_no_Hitori_%28108_Heroes_of_%27The_Water_Margin%27_in_Popular_Translation%29_%28BM_1906%2C1220%2C0.1311%29.jpg"
+      },
+      "content_sha": {
+        "en": "47f03045342f8359ee3698a775617a7206d4664b3fb2c6e51d245f309bbfddb8",
+        "id": "5a9f393b10dda24739f806f28d72ca5854ad2719015ca44fcd3de72b210442b5"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "hydrostatic-pressure",
+      "sources": [
+        "bmkg.go.id/berita",
+        "mongabay.co.id/2026/11/28/rob-dan-penurunan-tanah-hantui-pesisir-pekalongan"
+      ],
+      "terms": [
+        "banjir",
+        "coast",
+        "coastal",
+        "flood",
+        "hard",
+        "java",
+        "land",
+        "pekalongan",
+        "pressure",
+        "push",
+        "rob",
+        "sinking",
+        "tide",
+        "water"
+      ],
+      "pages": 4
+    }
+  ]
+}
