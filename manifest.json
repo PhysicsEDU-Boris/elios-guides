@@ -1,6 +1,75 @@
 {
   "guides": [
     {
+      "revision": "ea4690afd09c91a8e446ea0564f17944c6acd84a5afd9865d55b41eab8d7c007",
+      "date": "2026-11-27",
+      "issue": "14",
+      "slug": "jambi-gas-expansion-and-air-pressure",
+      "xp": 60,
+      "title": {
+        "en": "How heat and gas build pressure",
+        "id": "Bagaimana gas buat tekanan"
+      },
+      "topic": {
+        "en": "Gas and air pressure",
+        "id": "Pemuaian & tekanan gas"
+      },
+      "cover": {
+        "en": "issues/2026-11-27/elios-guide-14-jambi-gas-expansion-and-air-pressure-cover-en.png",
+        "id": "issues/2026-11-27/elios-guide-14-jambi-gas-expansion-and-air-pressure-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-11-27/elios-guide-14-jambi-gas-expansion-and-air-pressure-en.pdf",
+        "id": "issues/2026-11-27/elios-guide-14-jambi-gas-expansion-and-air-pressure-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-11-27/en.json",
+        "id": "issues/2026-11-27/id.json"
+      },
+      "schema": 2,
+      "theme": "air",
+      "photo": {
+        "src": "issues/2026-11-27/photo.jpg",
+        "thumb": "issues/2026-11-27/photo-800.jpg",
+        "w": 2000,
+        "h": 1500,
+        "caption": {
+          "en": "Archive photo · air",
+          "id": "Foto arsip · air"
+        },
+        "credit": "Muhamad Izzul Fiqih / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Menara_Air_Jambi_Peninggalan_Belanda.jpg"
+      },
+      "content_sha": {
+        "en": "1f54076ec3b36b2690dd6a1df4378586005d20c55152e72142dd493a94e237dc",
+        "id": "b69de6b67d442a0a754328cf15359c31b4a441329ae71d8e80d42889d6298b65"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "pressure",
+      "sources": [
+        "mongabay.co.id/2026/11/26/jejak-karhutla-pada-area-konsesi-perusahaan-di-jambi",
+        "noaa.gov/jetstream/atmosphere/air-pressure"
+      ],
+      "terms": [
+        "air",
+        "build",
+        "expansion",
+        "gas",
+        "heat",
+        "jambi",
+        "karhutla",
+        "pressure",
+        "tekanan"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "b00ccc58e74efef621b20a3ae99b127874d87224a6ce2379be25e38f7b59a0cc",
       "date": "2026-11-25",
       "issue": "13",
@@ -825,5 +894,5 @@
       }
     }
   ],
-  "updated": "2026-12-01T02:38:59+07:00"
+  "updated": "2026-12-01T02:42:12+07:00"
 }
