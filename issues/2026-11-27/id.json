@@ -1,6 +1,6 @@
 {
   "_example": false,
-  "_issue": "11",
+  "_issue": "14",
   "_slug": "jambi-gas-expansion-and-air-pressure",
   "_theme": "air",
   "_formula": "pressure",
@@ -195,7 +195,7 @@
       ]
     ]
   },
-  "guide.issue_date": "#11 · 27 NOV 2026",
+  "guide.issue_date": "#14 · 27 NOV 2026",
   "guide.lang": "ID",
   "guide.xp": "+60 XP",
   "footer.credit": "Panduan ELIOS · Pemuaian gas dan tekanan di Jambi",
@@ -296,8 +296,6 @@
   "quiz.3.c": "newton (N)",
   "quiz.3.d": "watt (W)",
   "lab.title": "Lab Mini: Tekanan Sepon",
-  "lab.subtitle": "Coba di rumah atau sekolah",
-  "lab.lead": "Amati bagaimana gaya dan luas permukaan mengubah tekanan menggunakan sepon dan buku.",
   "lab.step_1": "Letakkan sepon secara mendatar di atas meja.",
   "lab.step_2": "Letak buku mendatar di sepon, amati seberapa dalam sepon tertekan.",
   "lab.step_3": "Berdirikan buku pada sisi sempitnya dan amati kedalamannya.",
@@ -305,8 +303,6 @@
   "badge.name": "Ahli Tekanan",
   "badge.text": "Anda menjelajahi pemuaian gas dan tekanan.",
   "badge.xp": "+60 XP",
-  "badge.status": "Terbuka",
-  "badge.desc": "Anda telah menyelesaikan panduan tentang pemuaian gas dan tekanan.",
   "glossary.1.term": "Tekanan",
   "glossary.2.term": "Gaya",
   "glossary.3.term": "Luas",
