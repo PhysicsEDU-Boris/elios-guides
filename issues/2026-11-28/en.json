@@ -1,6 +1,6 @@
 {
   "_example": false,
-  "_issue": "11",
+  "_issue": "14",
   "_slug": "indonesia-flash-floods-and-landslides",
   "_theme": "water",
   "_formula": "hydrostatic-pressure",
@@ -166,10 +166,10 @@
     {}
   ],
   "_replace": {},
-  "guide.issue_date": "#11 · 28 NOV 2026",
+  "guide.issue_date": "#14 · 28 NOV 2026",
   "guide.lang": "EN",
   "guide.xp": "+60 XP",
-  "footer.credit": "ELIOS Guides · Issue 11 · 2026",
+  "footer.credit": "ELIOS Guides · Issue 14 · 2026",
   "cover.title": "How flood waters exert pressure",
   "cover.subtitle": "After fires subside, rains trigger flash floods across Sumatra [1]. Discover how water depth creates massive pressure and why ecosystems matter.",
   "cover.image_caption": "Ciliwung River during high flow",

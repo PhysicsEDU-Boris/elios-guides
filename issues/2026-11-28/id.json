@@ -1,6 +1,6 @@
 {
   "_example": false,
-  "_issue": "11",
+  "_issue": "14",
   "_slug": "indonesia-flash-floods-and-landslides",
   "_theme": "water",
   "_formula": "hydrostatic-pressure",
@@ -193,10 +193,10 @@
       ]
     ]
   },
-  "guide.issue_date": "#11 · 28 NOV 2026",
+  "guide.issue_date": "#14 · 28 NOV 2026",
   "guide.lang": "ID",
   "guide.xp": "+60 XP",
-  "footer.credit": "ELIOS Guides · Edisi 11 · 2026",
+  "footer.credit": "ELIOS Guides · Edisi 14 · 2026",
   "cover.title": "Tekanan air pada banjir bandang",
   "cover.subtitle": "Setelah kebakaran reda, hujan memicu banjir bandang di Sumatera [1]. Pelajari bagaimana kedalaman air menciptakan tekanan besar dan pemulihan.",
   "cover.image_caption": "Sungai Ciliwung saat aliran deras",
