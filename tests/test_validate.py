@@ -63,6 +63,11 @@ def test_key_sets_differ(issue):
     has(issue.errors(), "keys in en.json but not id.json: ['_lab_rubric']")
 
 
+def test_unknown_key_rejected(issue):
+    issue.en["lab.subtitle"] = issue.id["lab.subtitle"] = "x"
+    has(issue.errors(), "en: unknown key lab.subtitle")
+
+
 def test_id_labels_allowed(issue):
     assert "label.quiz" in issue.id and issue.errors() == []
 
