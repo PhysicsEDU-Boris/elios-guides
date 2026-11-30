@@ -1,6 +1,78 @@
 {
   "guides": [
     {
+      "revision": "07ab58dbd2cd8f43fb00913ce9778ac75ee07a1c84ae956bb68e8f8449a9a9c5",
+      "date": "2026-11-21",
+      "issue": "11",
+      "slug": "japan-offshore-wind-power",
+      "xp": 60,
+      "title": {
+        "en": "How wind turbines generate power",
+        "id": "Cara turbin angin hasilkan daya"
+      },
+      "topic": {
+        "en": "Offshore wind power",
+        "id": "Angin lepas pantai"
+      },
+      "cover": {
+        "en": "issues/2026-11-21/elios-guide-11-japan-offshore-wind-power-cover-en.png",
+        "id": "issues/2026-11-21/elios-guide-11-japan-offshore-wind-power-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-11-21/elios-guide-11-japan-offshore-wind-power-en.pdf",
+        "id": "issues/2026-11-21/elios-guide-11-japan-offshore-wind-power-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-11-21/en.json",
+        "id": "issues/2026-11-21/id.json"
+      },
+      "schema": 2,
+      "theme": "energy",
+      "photo": {
+        "src": "issues/2026-11-21/photo.jpg",
+        "thumb": "issues/2026-11-21/photo-800.jpg",
+        "w": 1920,
+        "h": 1349,
+        "caption": {
+          "en": "Archive photo · energy",
+          "id": "Foto arsip · energy"
+        },
+        "credit": "ENERGY.GOV / Wikimedia Commons",
+        "license": "Public domain",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Power_County_Wind_Farm_002.jpg"
+      },
+      "content_sha": {
+        "en": "f5616e5801d904bc0072e47fb146fdba83b8ef8b865de2df5ef15c32f6a475de",
+        "id": "403c526751811ad698ecb3e69772332c9b56b1c7458d3b7c1bad5f2763138011"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "power",
+      "sources": [
+        "news.mongabay.com/2026/11/floating-wind-is-building-a-lot-of-momentum-toward-commercialization",
+        "news.mongabay.com/2026/11/japan-looks-to-offshore-wind-to-boost-energy-security-but-hurdles-remain",
+        "wmo.int/topics/energy"
+      ],
+      "terms": [
+        "angin",
+        "energi",
+        "energy",
+        "generate",
+        "harnessing",
+        "japan",
+        "offshore",
+        "power",
+        "tokyo",
+        "turbine",
+        "wind"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "eba0ef910d65fd6af9f0b64decdddc7d11bb6213fb62112c5ea9f1d3bcad0d06",
       "date": "2026-11-20",
       "issue": "10",
@@ -608,5 +680,5 @@
       }
     }
   ],
-  "updated": "2026-11-20T10:06:00+07:00"
+  "updated": "2026-12-01T02:23:49+07:00"
 }
