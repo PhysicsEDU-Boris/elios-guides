@@ -1,5 +1,5 @@
 {
-  "_issue": "11",
+  "_issue": "13",
   "_slug": "indonesia-wildfire-smoke-and-heatwaves",
   "_theme": "heat",
   "_formula": "stefan-boltzmann",
@@ -167,10 +167,10 @@
     {}
   ],
   "_replace": {},
-  "guide.issue_date": "#11 · 25 NOV 2026",
+  "guide.issue_date": "#13 · 25 NOV 2026",
   "guide.lang": "EN",
   "guide.xp": "+60 XP",
-  "footer.credit": "ELIOS Guides · Issue 11 · 25 November 2026",
+  "footer.credit": "ELIOS Guides · Issue 13 · 25 November 2026",
   "cover.title": "Wildfire smoke and heatwaves",
   "cover.subtitle": "A new study reveals a rising double threat of smoke and extreme heat across Indonesia. Explore how temperatures and radiated power work.",
   "cover.image_caption": "Archive photo · heat",
