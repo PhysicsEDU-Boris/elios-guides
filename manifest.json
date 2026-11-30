@@ -1,6 +1,82 @@
 {
   "guides": [
     {
+      "revision": "7a06f24c0520c76897c2b1796a08f53357d875134aeaf889e641be3a6173232f",
+      "date": "2026-11-24",
+      "issue": "12",
+      "slug": "colombo-extreme-rainfall-and-floods",
+      "xp": 60,
+      "title": {
+        "en": "How extreme rain causes floods",
+        "id": "Hujan ekstrem memicu banjir"
+      },
+      "topic": {
+        "en": "Water flow and floods",
+        "id": "Aliran air dan banjir"
+      },
+      "cover": {
+        "en": "issues/2026-11-24/elios-guide-12-colombo-extreme-rainfall-and-floods-cover-en.png",
+        "id": "issues/2026-11-24/elios-guide-12-colombo-extreme-rainfall-and-floods-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-11-24/elios-guide-12-colombo-extreme-rainfall-and-floods-en.pdf",
+        "id": "issues/2026-11-24/elios-guide-12-colombo-extreme-rainfall-and-floods-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-11-24/en.json",
+        "id": "issues/2026-11-24/id.json"
+      },
+      "schema": 2,
+      "theme": "water",
+      "photo": {
+        "src": "issues/2026-11-24/photo.jpg",
+        "thumb": "issues/2026-11-24/photo-800.jpg",
+        "w": 2000,
+        "h": 1250,
+        "caption": {
+          "en": "Archive photo · water",
+          "id": "Foto arsip · water"
+        },
+        "credit": "Basile Morin / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Flooded_building_and_tree_trunk_in_the_muddy_water_of_the_Mekong_in_Si_Phan_Don%2C_Laos%2C_September_2019.jpg"
+      },
+      "content_sha": {
+        "en": "19fba7412514d4a10366daa52f2ed73607ae3751515fe9c5fde87d42ecedf394",
+        "id": "b98eeae11ef02e61a70b3ecf05ffcdcd9d72d145ca42b37b82f6ff14b3ad971c"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "hydrostatic-pressure",
+      "sources": [
+        "news.mongabay.com/2026/11/extreme-rainfalls-flood-sri-lankas-coastal-city-as-wetlands-drains-vanish",
+        "wmo.int/topics/weather"
+      ],
+      "terms": [
+        "banjir",
+        "cause",
+        "colombo",
+        "drain",
+        "extreme",
+        "flood",
+        "flow",
+        "hujan",
+        "lanka",
+        "rain",
+        "rainfall",
+        "sri",
+        "vanish",
+        "water",
+        "wetland",
+        "when"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "07ab58dbd2cd8f43fb00913ce9778ac75ee07a1c84ae956bb68e8f8449a9a9c5",
       "date": "2026-11-21",
       "issue": "11",
@@ -680,5 +756,5 @@
       }
     }
   ],
-  "updated": "2026-12-01T02:23:49+07:00"
+  "updated": "2026-12-01T02:35:54+07:00"
 }
