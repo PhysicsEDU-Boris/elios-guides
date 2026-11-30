@@ -1,6 +1,75 @@
 {
   "guides": [
     {
+      "revision": "b00ccc58e74efef621b20a3ae99b127874d87224a6ce2379be25e38f7b59a0cc",
+      "date": "2026-11-25",
+      "issue": "13",
+      "slug": "indonesia-wildfire-smoke-and-heatwaves",
+      "xp": 60,
+      "title": {
+        "en": "Wildfire smoke and heatwaves",
+        "id": "Asap karhutla & gelombang panas"
+      },
+      "topic": {
+        "en": "Wildfires & heatwaves",
+        "id": "Karhutla & panas"
+      },
+      "cover": {
+        "en": "issues/2026-11-25/elios-guide-13-indonesia-wildfire-smoke-and-heatwaves-cover-en.png",
+        "id": "issues/2026-11-25/elios-guide-13-indonesia-wildfire-smoke-and-heatwaves-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-11-25/elios-guide-13-indonesia-wildfire-smoke-and-heatwaves-en.pdf",
+        "id": "issues/2026-11-25/elios-guide-13-indonesia-wildfire-smoke-and-heatwaves-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-11-25/en.json",
+        "id": "issues/2026-11-25/id.json"
+      },
+      "schema": 2,
+      "theme": "heat",
+      "photo": {
+        "src": "issues/2026-11-25/photo.jpg",
+        "thumb": "issues/2026-11-25/photo-800.jpg",
+        "w": 1713,
+        "h": 1677,
+        "caption": {
+          "en": "Archive photo · heat",
+          "id": "Foto arsip · heat"
+        },
+        "credit": "Georg Pik / Wikimedia Commons",
+        "license": "CC0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Heat_and_smoke_vents_and_icicles_%2801%29.jpg"
+      },
+      "content_sha": {
+        "en": "09ff5c78404c6bbe02f84fff8fe62a169166e420baea19643f27b7345094daaf",
+        "id": "8e71a00bce7685de13789d550df8519e665a30523a6baf3d195d365579873551"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "stefan-boltzmann",
+      "sources": [
+        "atmosphere.copernicus.eu/global-fire-monitoring",
+        "news.mongabay.com/2026/11/study-reveals-rising-double-threat-of-wildfire-smoke-and-heatwaves-in-indonesia"
+      ],
+      "terms": [
+        "asap",
+        "double",
+        "heatwave",
+        "kebakaran",
+        "pana",
+        "rising",
+        "smoke",
+        "threat",
+        "wildfire"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "7a06f24c0520c76897c2b1796a08f53357d875134aeaf889e641be3a6173232f",
       "date": "2026-11-24",
       "issue": "12",
@@ -756,5 +825,5 @@
       }
     }
   ],
-  "updated": "2026-12-01T02:35:54+07:00"
+  "updated": "2026-12-01T02:38:59+07:00"
 }
