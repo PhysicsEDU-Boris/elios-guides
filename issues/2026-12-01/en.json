@@ -1,0 +1,343 @@
+{
+  "_example": false,
+  "_issue": "16",
+  "_slug": "papua-new-guinea-chambri-drought",
+  "_theme": "water",
+  "_formula": "buoyancy",
+  "_keywords": [
+    "drought",
+    "water",
+    "river",
+    "chambri",
+    "png"
+  ],
+  "_date": "2026-12-01",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay",
+      "title": "Drought dries up waterways at the heart of life for Papua New Guinea’s Chambri people",
+      "date": "2026-11-30",
+      "url": "https://news.mongabay.com/2026/11/drought-dries-up-waterways-at-the-heart-of-life-for-papua-new-guineas-chambri-people/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "NASA Earth Observatory",
+      "title": "Taking a Gander at Utah’s Goosenecks",
+      "date": "2026-11-08",
+      "url": "https://science.nasa.gov/earth/earth-observatory/taking-a-gander-at-utahs-goosenecks",
+      "primary": true
+    },
+    {
+      "n": 3,
+      "publisher": "NASA GRC",
+      "title": "Weight and Mass",
+      "date": "2026-11-09",
+      "url": "https://grc.nasa.gov/www/k-12/enginesim/weight_and_mass.htm",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Drought.jpg",
+      "license": "CC BY 3.0",
+      "credit": "Tomas Castelazo / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Rhine_river_drought_in_Koblenz_Germany%2C_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Choinowski / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 4900,
+  "_graph.2.raw": 2940,
+  "_graph.3.raw": 980,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Buoyant force depends on the submerged volume of water displaced.",
+      "wrong": {
+        "a": "The boat's color does not change buoyancy.",
+        "c": "Wind does not push boats down.",
+        "d": "Air pressure has little effect on water displacement here."
+      }
+    },
+    "2": {
+      "why": "Density rho times gravity g times volume V gives buoyant force in newtons.",
+      "wrong": {
+        "b": "Speed is not part of buoyancy.",
+        "c": "Temperature is not in the basic buoyancy formula.",
+        "d": "Mass alone without volume and density is not enough."
+      }
+    },
+    "3": {
+      "why": "When water level drops, volume V decreases, reducing the upward buoyant force.",
+      "wrong": {
+        "a": "Water density does not disappear.",
+        "b": "Gravity does not change.",
+        "d": "Boats do not become heavier."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does Fb stand for in buoyancy?",
+      "options": [
+        "Boat force",
+        "Buoyant force",
+        "Breaking force",
+        "Base force"
+      ],
+      "answer": 1,
+      "explanation": "Fb is the upward buoyant force exerted by fluid."
+    },
+    {
+      "question": "What is the unit of buoyant force?",
+      "options": [
+        "Joule",
+        "Newton",
+        "Pascal",
+        "Kilogram"
+      ],
+      "answer": 1,
+      "explanation": "Force is always measured in newtons (N)."
+    },
+    {
+      "question": "If submerged volume V decreases, buoyant force...",
+      "options": [
+        "increases",
+        "stays the same",
+        "decreases",
+        "becomes zero instantly"
+      ],
+      "answer": 2,
+      "explanation": "Fb is proportional to V, so less volume means less upward force."
+    },
+    {
+      "question": "What is the density of pure water approx?",
+      "options": [
+        "1 kg/m³",
+        "10 kg/m³",
+        "1,000 kg/m³",
+        "10,000 kg/m³"
+      ],
+      "answer": 2,
+      "explanation": "Water density rho is about 1,000 kg per cubic metre."
+    },
+    {
+      "question": "Why do boats float on water?",
+      "options": [
+        "Upward buoyant force balances gravity",
+        "Wind pushes them",
+        "Magnets hold them",
+        "Water is sticky"
+      ],
+      "answer": 0,
+      "explanation": "Buoyancy pushes up against the weight of the boat."
+    },
+    {
+      "question": "What happens when river water levels drop during a drought?",
+      "options": [
+        "Boats float higher",
+        "Boats get stuck as buoyant force drops",
+        "Rivers flow faster",
+        "Water turns to ice"
+      ],
+      "answer": 1,
+      "explanation": "Lower water means less submerged volume and less upward force."
+    },
+    {
+      "question": "What is g in physics equations on Earth?",
+      "options": [
+        "9.8 m/s²",
+        "100 m/s²",
+        "1 m/s²",
+        "98 m/s²"
+      ],
+      "answer": 0,
+      "explanation": "Acceleration due to gravity on Earth is about 9.8 m/s²."
+    },
+    {
+      "question": "Which climate pattern caused severe drought in Papua New Guinea?",
+      "options": [
+        "La Niña",
+        "El Niño",
+        "Monsoon",
+        "Typhoon"
+      ],
+      "answer": 1,
+      "explanation": "El Niño drives severe droughts in parts of PNG."
+    },
+    {
+      "question": "What is the symbol for fluid density?",
+      "options": [
+        "rho (ρ)",
+        "alpha (α)",
+        "sigma (σ)",
+        "delta (Δ)"
+      ],
+      "answer": 0,
+      "explanation": "rho represents density in fluid formulas."
+    },
+    {
+      "question": "How are travel costs affected when river passages dry up?",
+      "options": [
+        "They drop to zero",
+        "They increase significantly",
+        "They stay the same",
+        "They become free"
+      ],
+      "answer": 1,
+      "explanation": "Transport costs can increase multiple times when boats cannot pass."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a small toy boat or plastic container in a bowl of water",
+      "measuring water depth at high and low levels",
+      "testing how easily the boat floats or touches the bottom"
+    ],
+    "safety": [
+      "no flame, no hot water, no mains electricity",
+      "only hands in the photo"
+    ],
+    "pass_if": "The photos show a floating object in deep and shallow water, demonstrating how depth affects floating."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#16 · 1 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 16 · Papua New Guinea drought and buoyancy",
+  "cover.title": "Drought dries rivers & buoyancy",
+  "cover.subtitle": "El Niño drought has dried up waterways in Papua New Guinea. Discover how falling water levels change buoyant force and strand boats.",
+  "cover.image_caption": "Archive photo · water",
+  "cover.news_date": "News: 30 Nov 2026",
+  "cover.place": "East Sepik, PNG",
+  "cover.topic": "Water and drought",
+  "cover.subject": "Physics · Buoyancy",
+  "quest.1.desc": "Read about the Chambri drought",
+  "quest.2.desc": "Use Fb = ρ × g × V",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Every 0.5 cubic metres of water displaced pushes up with 4,900 newtons of buoyant force.",
+  "story.title": "Waterways run dry for the Chambri people",
+  "story.lead": "Severe El Niño drought has caused key river passages and wetlands in Papua New Guinea to dry up [1]. Communities rely on these waterways for travel and food [1].",
+  "story.image_caption": "Archive photo · Rhine river drought in Koblenz Germany,",
+  "story.image_credit": "Choinowski / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "4,900",
+  "stat.2.value": "2,940",
+  "stat.3.value": "5 ×",
+  "stat.1.label": "newtons of buoyant force at 0.5 m depth",
+  "stat.2.label": "newtons of buoyant force at 0.3 m depth",
+  "stat.3.label": "fuel and transport cost increase factor",
+  "story.body_1": "In East Sepik Province, tributaries like the Yuambak and Naurenge-Kandenge passages have drastically low water levels [1]. Canoes that once glided easily now get stuck in thick mud [1]. Families face fivefold increases in transport costs and struggle to reach clinics or markets [1].",
+  "story.body_2": "Rivers and streams transport water across landscapes, maintaining vital aquatic habitats [2]. When rainfall drops and evaporation rises during El Niño events, water volumes shrink [3]. This removes the upward push that keeps boats afloat [2].",
+  "timeline.1.date": "March",
+  "timeline.2.date": "June",
+  "timeline.3.date": "September",
+  "timeline.1.text": "River passages and tributaries begin drying up.",
+  "timeline.2.text": "Government officially declares an El Niño event.",
+  "timeline.3.text": "National Weather Service places East Sepik under drought watch.",
+  "physics.title": "Buoyancy and water depth",
+  "physics.body_1": "Objects in water feel an upward push called buoyant force. This force pushes against gravity, keeping boats afloat. It depends on water density, gravity, and the submerged volume of the object.",
+  "physics.body_2": "When water levels drop during a drought, the submerged volume shrinks. That reduces the buoyant force, making heavy canoes run aground.",
+  "physics.equation": "Fb = ρ × g × V",
+  "physics.equation_name": "Buoyant force equation",
+  "legend.1.symbol": "Fb",
+  "legend.1.meaning": "buoyant force",
+  "legend.1.unit": "newton (N)",
+  "legend.2.symbol": "ρ",
+  "legend.2.meaning": "fluid density",
+  "legend.2.unit": "kg/m³",
+  "legend.3.symbol": "g",
+  "legend.3.meaning": "gravity",
+  "legend.3.unit": "9.8 m/s²",
+  "legend.4.symbol": "V",
+  "legend.4.meaning": "submerged volume",
+  "legend.4.unit": "m³",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We assume water density is constant and uniform throughout the shallow wetland.",
+  "example.step_1": "ρ=1000, g=9.8, V=0.5 m³",
+  "example.step_2": "Fb = 1,000 × 9.8 × 0.5",
+  "example.step_3": "Multiply: Fb = 4,900 N",
+  "example.result": "Fb = 4,900 N",
+  "table.h1": "Water Condition",
+  "table.h2": "Volume V (m³)",
+  "table.h3": "Buoyant Force Fb (N)",
+  "table.r1c1": "Normal level",
+  "table.r1c2": "0.5 m³",
+  "table.r1c3": "4,900 N",
+  "table.r2c1": "Partial drought",
+  "table.r2c2": "0.3 m³",
+  "table.r2c3": "2,940 N",
+  "table.r3c1": "Severe drought",
+  "table.r3c2": "0.1 m³",
+  "table.r3c3": "980 N",
+  "table.note": "Lower water volume reduces buoyant force.",
+  "graph.title": "Buoyant force in different water depths",
+  "graph.1.label": "Normal",
+  "graph.2.label": "Partial",
+  "graph.3.label": "Severe",
+  "graph.1.value": "4,900 N",
+  "graph.2.value": "2,940 N",
+  "graph.3.value": "980 N",
+  "graph.note": "Severe drought leaves only 980 N of buoyant force, stranding vessels.",
+  "physics.tip": "Less water volume means less submerged volume, which directly weakens the upward buoyant push.",
+  "mission.title": "Drought and boat mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "What determines the buoyant force on a boat?",
+  "quiz.1.a": "The color of the boat",
+  "quiz.1.b": "Submerged volume of water",
+  "quiz.1.c": "The speed of the wind",
+  "quiz.1.d": "The air temperature",
+  "quiz.2.question": "In Fb = ρ × g × V, what does ρ represent?",
+  "quiz.2.a": "Fluid density",
+  "quiz.2.b": "Speed",
+  "quiz.2.c": "Temperature",
+  "quiz.2.d": "Mass",
+  "quiz.3.question": "Why do boats get stuck during a severe river drought?",
+  "quiz.3.a": "Water density disappears",
+  "quiz.3.b": "Gravity increases",
+  "quiz.3.c": "Lower water reduces buoyancy",
+  "quiz.3.d": "Boats gain extra weight",
+  "lab.title": "Toy boat depth test",
+  "lab.step_1": "Place a small plastic container or toy boat in a bowl of water.",
+  "lab.step_2": "Measure how deep it sits when the bowl is full of water.",
+  "lab.step_3": "Drain half the water and observe how the boat touches the bottom.",
+  "lab.question": "How does lowering the water level change the buoyant force?",
+  "badge.name": "Water Explorer",
+  "badge.text": "You mastered buoyancy and drought physics.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Buoyancy",
+  "glossary.2.term": "El Niño",
+  "glossary.3.term": "Tributary",
+  "glossary.1.def": "The upward force exerted by a fluid on an object.",
+  "glossary.2.def": "A climate pattern causing warm ocean temperatures and droughts.",
+  "glossary.3.def": "A smaller river or stream that flows into a larger main river.",
+  "label.sources": "Sources",
+  "source.1": "[1] Mongabay, Drought dries waterways in Papua New Guinea, 30 Nov 2026",
+  "source.2": "[2] NASA Earth Observatory, Taking a Gander at Utah’s Goosenecks, 8 Nov 2026",
+  "source.3": "[3] NASA GRC, Weight and Mass, 9 Nov 2026",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Cover & story: Illustration by ELIOS."
+}

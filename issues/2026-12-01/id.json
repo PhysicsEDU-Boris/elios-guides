@@ -1,0 +1,373 @@
+{
+  "_example": false,
+  "_issue": "16",
+  "_slug": "papua-new-guinea-chambri-drought",
+  "_theme": "water",
+  "_formula": "buoyancy",
+  "_keywords": [
+    "drought",
+    "water",
+    "river",
+    "chambri",
+    "png",
+    "air",
+    "sungai",
+    "kekeringan"
+  ],
+  "_date": "2026-12-01",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay",
+      "title": "Drought dries up waterways at the heart of life for Papua New Guinea’s Chambri people",
+      "date": "2026-11-30",
+      "url": "https://news.mongabay.com/2026/11/drought-dries-up-waterways-at-the-heart-of-life-for-papua-new-guineas-chambri-people/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "NASA Earth Observatory",
+      "title": "Taking a Gander at Utah’s Goosenecks",
+      "date": "2026-11-08",
+      "url": "https://science.nasa.gov/earth/earth-observatory/taking-a-gander-at-utahs-goosenecks",
+      "primary": true
+    },
+    {
+      "n": 3,
+      "publisher": "NASA GRC",
+      "title": "Weight and Mass",
+      "date": "2026-11-09",
+      "url": "https://grc.nasa.gov/www/k-12/enginesim/weight_and_mass.htm",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Drought.jpg",
+      "license": "CC BY 3.0",
+      "credit": "Tomas Castelazo / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Rhine_river_drought_in_Koblenz_Germany%2C_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Choinowski / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 4900,
+  "_graph.2.raw": 2940,
+  "_graph.3.raw": 980,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Gaya angkat (buoyancy) bergantung pada volume air yang dipindahkan oleh benda.",
+      "wrong": {
+        "a": "Warna perahu tidak memengaruhi gaya angkat.",
+        "c": "Angin tidak mendorong perahu ke bawah dalam rumus dasar.",
+        "d": "Tekanan udara memiliki pengaruh kecil pada perpindahan air di sini."
+      }
+    },
+    "2": {
+      "why": "Massa jenis rho dikali gravitasi g dan volume V menghasilkan gaya apung dalam satuan newton.",
+      "wrong": {
+        "b": "Kecepatan bukan bagian dari rumus gaya apung.",
+        "c": "Suhu tidak ada dalam rumus dasar gaya apung.",
+        "d": "Massa saja tanpa volume dan massa jenis belum cukup."
+      }
+    },
+    "3": {
+      "why": "Ketika permukaan air turun, volume V berkurang, sehingga gaya apung ke atas juga mengecil.",
+      "wrong": {
+        "a": "Massa jenis air tidak hilang begitu saja.",
+        "b": "Gravitasi tidak berubah.",
+        "d": "Perahu tidak bertambah berat sendiri."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti lambang Fb dalam fisika fluida?",
+      "options": [
+        "Gaya perahu",
+        "Gaya apung (buoyant force)",
+        "Gaya hambat",
+        "Gaya dasar"
+      ],
+      "answer": 1,
+      "explanation": "Fb adalah gaya dorong ke atas yang diberikan oleh fluida."
+    },
+    {
+      "question": "Apa satuan dari gaya apung Fb?",
+      "options": [
+        "Joule",
+        "Newton",
+        "Pascal",
+        "Kilogram"
+      ],
+      "answer": 1,
+      "explanation": "Gaya selalu diukur dalam satuan newton (N)."
+    },
+    {
+      "question": "Jika volume terendam V berkurang, gaya apung akan...",
+      "options": [
+        "bertambah",
+        "tetap sama",
+        "berkurang",
+        "langsung nol"
+      ],
+      "answer": 2,
+      "explanation": "Fb sebanding dengan V, sehingga volume yang lebih kecil menghasilkan gaya dorong lebih kecil."
+    },
+    {
+      "question": "Berapa perkiraan massa jenis air bersih?",
+      "options": [
+        "1 kg/m³",
+        "10 kg/m³",
+        "1.000 kg/m³",
+        "10.000 kg/m³"
+      ],
+      "answer": 2,
+      "explanation": "Massa jenis air rho adalah sekitar 1.000 kg per meter kubik."
+    },
+    {
+      "question": "Mengapa perahu bisa mengapung di atas air?",
+      "options": [
+        "Gaya apung ke atas menyeimbangkan berat perahu",
+        "Didorong oleh angin",
+        "Ditarik magnet",
+        "Air sangat lengket"
+      ],
+      "answer": 0,
+      "explanation": "Gaya apung mendorong ke atas melawan gaya berat perahu."
+    },
+    {
+      "question": "Apa yang terjadi saat permukaan air sungai surut akibat kekeringan?",
+      "options": [
+        "Perahu mengapung lebih tinggi",
+        "Perahu tersangkut karena gaya apung mengecil",
+        "Sungai mengalir lebih cepat",
+        "Air berubah menjadi es"
+      ],
+      "answer": 1,
+      "explanation": "Air yang lebih sedikit berarti volume terendam mengecil dan gaya dorong melemah."
+    },
+    {
+      "question": "Berapa nilai g dalam persamaan fisika di Bumi?",
+      "options": [
+        "9,8 m/s²",
+        "100 m/s²",
+        "1 m/s²",
+        "98 m/s²"
+      ],
+      "answer": 0,
+      "explanation": "Percepatan gravitasi di Bumi adalah sekitar 9,8 m/s²."
+    },
+    {
+      "question": "Fenomena iklim apa yang memicu kekeringan parah di Papua Nugini?",
+      "options": [
+        "La Niña",
+        "El Niño",
+        "Muson",
+        "Topan"
+      ],
+      "answer": 1,
+      "explanation": "El Niño memicu kekeringan parah di beberapa wilayah."
+    },
+    {
+      "question": "Apa lambang untuk massa jenis fluida?",
+      "options": [
+        "rho (ρ)",
+        "alpha (α)",
+        "sigma (σ)",
+        "delta (Δ)"
+      ],
+      "answer": 0,
+      "explanation": "rho melambangkan massa jenis dalam rumus fluida."
+    },
+    {
+      "question": "Bagaimana biaya perjalanan saat jalur sungai mengering?",
+      "options": [
+        "Turun menjadi nol",
+        "Meningkat secara signifikan",
+        "Tetap sama",
+        "Menjadi gratis"
+      ],
+      "answer": 1,
+      "explanation": "Biaya transportasi dapat melonjak berkali-kali lipat ketika perahu tidak bisa lewat."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "wadah plastik kecil atau mainan perahu di mangkuk berisi air",
+      "mengukur ketinggian air saat penuh dan surut",
+      "mengamati bagaimana perahu mengapung atau menyentuh dasar"
+    ],
+    "safety": [
+      "tanpa nyala api, tanpa air panas, tanpa listrik utama",
+      "hanya tangan dalam foto"
+    ],
+    "pass_if": "Foto menunjukkan benda terapung di air dalam dan dangkal, menunjukkan bagaimana kedalaman memengaruhi kemampuan mengapung."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#16 · 1 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 16 · Kekeringan Papua Nugini dan gaya apung",
+  "cover.title": "Sungai kering & gaya apung",
+  "cover.subtitle": "Kekeringan El Niño mengeringkan jalur air di Papua Nugini. Pelajari bagaimana penurunan muka air mengubah gaya apung dan membuat perahu kandas.",
+  "cover.image_caption": "Foto arsip · water",
+  "cover.news_date": "Berita: 30 Nov 2026",
+  "cover.place": "East Sepik, PNG",
+  "cover.topic": "Air dan kekeringan",
+  "cover.subject": "Fisika · Gaya Apung",
+  "quest.1.desc": "Baca tentang kekeringan Chambri",
+  "quest.2.desc": "Gunakan Fb = ρ × g × V",
+  "quest.3.desc": "Kuis, lab mini dan lencana",
+  "cover.read_time": "12 min baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Setiap 0,5 meter kubik air yang dipindahkan mendorong ke atas dengan gaya 4.900 newton.",
+  "story.title": "Jalur air surut bagi masyarakat Chambri",
+  "story.lead": "Kekeringan hebat akibat El Niño menyebabkan alur sungai dan lahan basah di Papua Nugini mengering [1]. Warga bergantung pada jalur air ini untuk transportasi dan kehidupan [1].",
+  "story.image_caption": "Foto arsip · Rhine river drought in Koblenz Germany,",
+  "story.image_credit": "Choinowski / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "4.900",
+  "stat.2.value": "2.940",
+  "stat.3.value": "5 ×",
+  "stat.1.label": "newton gaya apung pada kedalaman 0,5 m",
+  "stat.2.label": "newton gaya apung pada kedalaman 0,3 m",
+  "stat.3.label": "faktor kenaikan biaya bahan bakar dan transportasi",
+  "story.body_1": "Di Provinsi Sepik Timur, anak sungai seperti jalur Yuambak dan Naurenge-Kandenge mengalami penurunan permukaan air yang drastis [1]. Perahu yang tadinya meluncur mulus kini tersangkut di lumpur tebal [1]. Warga menghadapi kelonjakan biaya transportasi hingga lima kali lipat dan kesulitan mencapai klinik atau pasar [1].",
+  "story.body_2": "Sungai dan aliran air mengalirkan air melintasi bentang alam serta menjaga habitat akuatik [2]. Ketika curah hujan turun dan penguapan meningkat saat El Niño, volume air menyusut [3]. Hal ini menghilangkan dorongan ke atas yang menjaga perahu tetap mengapung [2].",
+  "timeline.1.date": "Maret",
+  "timeline.2.date": "Juni",
+  "timeline.3.date": "September",
+  "timeline.1.text": "Alur sungai dan anak sungai mulai mengering.",
+  "timeline.2.text": "Pemerintah secara resmi mengumumkan kejadian El Niño.",
+  "timeline.3.text": "Badan Meteorologi tetapkan East Sepik siaga kering.",
+  "physics.title": "Gaya apung dan kedalaman air",
+  "physics.body_1": "Benda di dalam air merasakan dorongan ke atas yang disebut gaya apung. Gaya ini melawan gravitasi agar perahu tetap mengapung. Besarnya bergantung pada massa jenis air, gravitasi, dan volume benda yang terendam.",
+  "physics.body_2": "Saat permukaan air turun akibat kekeringan, volume yang terendam menyusut. Hal ini mengurangi gaya apung, membuat perahu berat kandas di dasar.",
+  "physics.equation": "Fb = ρ × g × V",
+  "physics.equation_name": "Persamaan gaya apung",
+  "legend.1.symbol": "Fb",
+  "legend.1.meaning": "gaya apung",
+  "legend.1.unit": "newton (N)",
+  "legend.2.symbol": "ρ",
+  "legend.2.meaning": "massa jenis fluida",
+  "legend.2.unit": "kg/m³",
+  "legend.3.symbol": "g",
+  "legend.3.meaning": "gravitasi",
+  "legend.3.unit": "9,8 m/s²",
+  "legend.4.symbol": "V",
+  "legend.4.meaning": "volume terendam",
+  "legend.4.unit": "m³",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kami berasumsi massa jenis air konstan dan seragam di seluruh wilayah lahan basah yang dangkal.",
+  "example.step_1": "ρ=1000, g=9.8, V=0.5 m³",
+  "example.step_2": "Fb = 1.000 × 9,8 × 0,5",
+  "example.step_3": "Kalikan: Fb = 4.900 N",
+  "example.result": "Fb = 4.900 N",
+  "table.h1": "Kondisi Air",
+  "table.h2": "Volume Terendam (m³)",
+  "table.h3": "Gaya Apung Fb (N)",
+  "table.r1c1": "Tinggi normal",
+  "table.r1c2": "0,5 m³",
+  "table.r1c3": "4.900 N",
+  "table.r2c1": "Kekeringan sebagian",
+  "table.r2c2": "0,3 m³",
+  "table.r2c3": "2.940 N",
+  "table.r3c1": "Kekeringan parah",
+  "table.r3c2": "0,1 m³",
+  "table.r3c3": "980 N",
+  "table.note": "Volume air turun kurangi gaya apung.",
+  "graph.title": "Gaya apung pada berbagai kedalaman air",
+  "graph.1.label": "Normal",
+  "graph.2.label": "Parsial",
+  "graph.3.label": "Parah",
+  "graph.1.value": "4.900 N",
+  "graph.2.value": "2.940 N",
+  "graph.3.value": "980 N",
+  "graph.note": "Kekeringan parah menyisakan gaya apung 980 N saja, membuat perahu kandas.",
+  "physics.tip": "Volume air yang lebih sedikit berarti volume terendam mengecil, yang langsung melemahkan dorongan apung ke atas.",
+  "mission.title": "Misi kekeringan dan perahu",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "What determines the buoyant force on a boat?",
+  "quiz.1.a": "Warna cat perahu",
+  "quiz.1.b": "Volume air terendam",
+  "quiz.1.c": "Kecepatan angin di udara",
+  "quiz.1.d": "Suhu udara sekitar",
+  "quiz.2.question": "Dalam persamaan Fb = ρ × g × V, apa arti ρ?",
+  "quiz.2.a": "Massa jenis fluida",
+  "quiz.2.b": "Kecepatan aliran",
+  "quiz.2.c": "Suhu air",
+  "quiz.2.d": "Massa benda",
+  "quiz.3.question": "Mengapa perahu tersangkut saat kekeringan sungai yang parah?",
+  "quiz.3.a": "Massa jenis air menghilang",
+  "quiz.3.b": "Gravitasi meningkat drastis",
+  "quiz.3.c": "Air surut kurangi gaya apung",
+  "quiz.3.d": "Perahu makin berat",
+  "lab.title": "Uji kedalaman perahu mainan",
+  "lab.step_1": "Letakkan wadah plastik kecil atau mainan perahu di dalam mangkuk berisi air.",
+  "lab.step_2": "Ukur seberapa dalam perahu tenggelam saat mangkuk penuh air.",
+  "lab.step_3": "Kurangi setengah airnya dan amati bagaimana perahu menyentuh dasar.",
+  "lab.question": "Bagaimana penurunan permukaan air mengubah gaya apung?",
+  "badge.name": "Penjelajah Air",
+  "badge.text": "Kamu telah menguasai fisika gaya apung dan kekeringan.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Gaya apung",
+  "glossary.2.term": "El Niño",
+  "glossary.3.term": "Anak sungai",
+  "glossary.1.def": "Gaya dorong ke atas yang diberikan oleh fluida pada suatu objek.",
+  "glossary.2.def": "Pola iklim yang menyebabkan suhu laut hangat dan kekeringan.",
+  "glossary.3.def": "Sungai kecil yang mengalir bermuara ke sungai yang lebih besar.",
+  "label.sources": "Sumber",
+  "source.1": "[1] Mongabay, Drought dries waterways in Papua New Guinea, 30 Nov 2026",
+  "source.2": "[2] NASA Earth Observatory, Taking a Gander at Utah’s Goosenecks, 8 Nov 2026",
+  "source.3": "[3] NASA GRC, Weight and Mass, 9 Nov 2026",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Sampul & cerita: Ilustrasi oleh ELIOS."
+}
