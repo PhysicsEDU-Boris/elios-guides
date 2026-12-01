@@ -1,0 +1,12 @@
+{
+  "rho": 1000,
+  "g": 9.8,
+  "V_normal": 0.5,
+  "V_partial": 0.3,
+  "V_severe": 0.1,
+  "Fb_normal": 4900.0,
+  "Fb_partial": 2940.0,
+  "Fb_severe": 980.0,
+  "cost_multiplier": 5,
+  "water_density_kn": 9.8
+}
