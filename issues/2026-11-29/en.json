@@ -1,9 +1,9 @@
 {
   "_ example": false,
-  "_issue": "14",
+  "_issue": "15",
   "_slug": "coastal-land-subsidence-and-flooding",
   "_theme": "water",
-  "_formula": "hydrostatic-pressure",
+  "_formula": "speed",
   "_keywords": [
     "rob",
     "penurunan",
@@ -32,23 +32,13 @@
     }
   ],
   "_images": {
-    "cover.image": {
-      "file": "cover.jpg",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tsuzoku_Suikoden_Goketsu_Hyakuhachi-nin_no_Hitori_%28108_Heroes_of_%27The_Water_Margin%27_in_Popular_Translation%29_%28BM_1906%2C1220%2C0.1311%29.jpg",
-      "license": "Public domain",
-      "credit": "Print artist: Utagawa Kuniyoshi (歌川国芳) / Wikimedia Commons"
-    },
-    "story.image": {
-      "file": "story.jpg",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Chao_Gai_of_Water_Margin.jpeg",
-      "license": "Public domain",
-      "credit": "Tsukioka Yoshitoshi / Wikimedia Commons"
-    },
+    "cover.image": null,
+    "story.image": null,
     "physics.diagram": null
   },
-  "_graph.1.raw": 3315.8,
-  "_graph.2.raw": 13556.3,
-  "_graph.3.raw": 0,
+  "_graph.1.raw": 5,
+  "_graph.2.raw": 25,
+  "_graph.3.raw": 50,
   "_answers": {
     "1": "b",
     "2": "a",
@@ -56,19 +46,19 @@
   },
   "_quiz_explain": {
     "1": {
-      "why": "Water pressure grows directly with depth and fluid density.",
+      "why": "Speed is distance divided by time: v = s ÷ t.",
       "wrong": {
-        "a": "Air pressure decreases with height.",
-        "c": "Wind speed does not set water pressure.",
-        "d": "Sunlight warms water but does not set pressure."
+        "a": "Multiplying distance by time does not give speed.",
+        "c": "Adding distance and time mixes different units.",
+        "d": "Subtracting time from distance mixes different units."
       }
     },
     "2": {
-      "why": "rho is density of seawater, around 1025 kg/m³.",
+      "why": "v = 33 ÷ 6.6 = 5 cm per year.",
       "wrong": {
-        "b": "Gravity is g.",
-        "c": "Height is h.",
-        "d": "Pressure is p."
+        "b": "0.2 comes from dividing time by distance, the wrong way round.",
+        "c": "40 comes from adding the two numbers.",
+        "d": "218 comes from multiplying the two numbers."
       }
     },
     "3": {
@@ -82,127 +72,105 @@
   },
   "_quiz_pool": [
     {
-      "question": "What does p stand for in p = ρ × g × h?",
+      "question": "What does v stand for in v = s ÷ t?",
       "options": [
-        "Power",
-        "Pressure",
-        "Density",
-        "Period"
+        "Volume",
+        "Speed",
+        "Voltage",
+        "Weight"
       ],
       "answer": 1,
-      "explanation": "p stands for fluid pressure."
+      "explanation": "v is the symbol for speed."
     },
     {
-      "question": "What is the unit of pressure p?",
+      "question": "What does s stand for in v = s ÷ t?",
       "options": [
-        "Newton",
-        "Joule",
-        "Pascal",
-        "Watt"
+        "Distance",
+        "Time",
+        "Speed",
+        "Mass"
       ],
-      "answer": 2,
-      "explanation": "Pressure is measured in pascals (Pa)."
+      "answer": 0,
+      "explanation": "s is the distance travelled."
     },
     {
-      "question": "If water depth doubles, what happens to hydrostatic pressure?",
+      "question": "A car travels 100 m in 20 s. What is its speed?",
       "options": [
-        "It halves",
-        "It stays the same",
+        "2 m/s",
+        "5 m/s",
+        "20 m/s",
+        "120 m/s"
+      ],
+      "answer": 1,
+      "explanation": "v = 100 ÷ 20 = 5 m/s."
+    },
+    {
+      "question": "If time doubles but the distance stays the same, what happens to speed?",
+      "options": [
         "It doubles",
+        "It stays the same",
+        "It halves",
         "It quadruples"
       ],
       "answer": 2,
-      "explanation": "Pressure increases in direct proportion to depth h."
+      "explanation": "Speed = distance ÷ time, so doubling the time halves the speed."
+    },
+    {
+      "question": "Which unit fits the sinking speed of land?",
+      "options": [
+        "cm per year",
+        "kilograms",
+        "pascals",
+        "litres"
+      ],
+      "answer": 0,
+      "explanation": "Sinking speed is a distance per time, such as centimetres per year."
     },
     {
       "question": "Why does Pekalongan face severe tidal flooding?",
       "options": [
-        "Land subsidence and rising sea levels",
+        "Land subsidence and tides",
         "High mountains",
         "Volcanic eruptions",
         "Heavy snowfall"
       ],
       "answer": 0,
-      "explanation": "Coastal land sinking combined with sea tides causes severe rob floods."
-    },
-    {
-      "question": "What is ρ in the hydrostatic pressure equation?",
-      "options": [
-        "Speed",
-        "Density",
-        "Area",
-        "Force"
-      ],
-      "answer": 1,
-      "explanation": "ρ represents the density of the fluid."
-    },
-    {
-      "question": "What is the value of g used in physics calculations?",
-      "options": [
-        "8.9 m/s²",
-        "9.8 m/s²",
-        "10.5 m/s²",
-        "11.2 m/s²"
-      ],
-      "answer": 1,
-      "explanation": "Acceleration due to gravity is approximately 9.8 m/s²."
+      "explanation": "Sinking coastal land and sea tides cause rob floods."
     },
     {
       "question": "What helps protect coastal villages from tides?",
       "options": [
-        "Mangrove forests and seawalls",
+        "Mangroves and seawalls",
         "Pumping groundwater",
         "Cutting down trees",
         "Building heavy roads"
       ],
       "answer": 0,
-      "explanation": "Mangroves absorb wave energy and protect shores."
+      "explanation": "Mangroves and seawalls reduce the damage from tidal floods."
     },
     {
-      "question": "What causes land subsidence in coastal cities?",
+      "question": "What can cause land subsidence in coastal cities?",
       "options": [
-        "Groundwater extraction and soft soil",
+        "Groundwater extraction",
         "Strong winds",
         "Solar panels",
-        "Tidal waves"
+        "Moonlight"
       ],
       "answer": 0,
-      "explanation": "Pumping groundwater causes underground spaces to compact."
-    },
-    {
-      "question": "What does h represent in p = ρ × g × h?",
-      "options": [
-        "Heat",
-        "Height or depth",
-        "Humidity",
-        "Hardness"
-      ],
-      "answer": 1,
-      "explanation": "h is the depth of the fluid column."
-    },
-    {
-      "question": "Seawater density is roughly…",
-      "options": [
-        "1,000 kg/m³",
-        "1,025 kg/m³",
-        "1,300 kg/m³",
-        "2,000 kg/m³"
-      ],
-      "answer": 1,
-      "explanation": "Seawater is slightly denser than pure water at 1,025 kg/m³."
+      "explanation": "Pumping groundwater makes soft ground compact and sink."
     }
   ],
   "_lab_rubric": {
     "must_show": [
-      "a transparent bottle filled with water at different depths",
-      "measuring water depth with a ruler",
-      "observing how water squirts out faster from a lower hole"
+      "two marked lines on the floor with a tape measure",
+      "a toy car rolling between the two lines",
+      "a stopwatch or phone showing the time"
     ],
     "safety": [
       "no hot water, no electricity, no chemicals",
       "only hands in the photo"
     ],
-    "pass_if": "The photos show water squirting from different heights on a bottle, proving pressure grows with depth."
+    "pass_if": "The photos show a marked distance, a rolling toy car and a timer, so speed can be worked out as distance ÷ time."
   },
   "_per_page": [
     {},
@@ -211,119 +179,119 @@
     {}
   ],
   "_replace": {},
-  "guide.issue_date": "#14 · 29 NOV 2026",
+  "guide.issue_date": "#15 · 29 NOV 2026",
   "guide.lang": "EN",
   "guide.xp": "+60 XP",
-  "footer.credit": "ELIOS Guides · Issue 14 · 2026",
+  "footer.credit": "ELIOS Guides · Issue 15 · 2026",
   "cover.title": "Sinking land & coastal floods",
-  "cover.subtitle": "Coastal towns face rising tides and sinking soil. Discover how water depth builds massive pressure beneath the surface.",
-  "cover.image_caption": "Archive photo · water",
+  "cover.subtitle": "Pekalongan's coast sinks a few centimetres every year. See how speed measures a slow, hidden danger.",
+  "cover.image_caption": "ELIOS illustration",
   "cover.news_date": "News: 28 Nov 2026",
   "cover.place": "Pekalongan, Indonesia",
   "cover.topic": "Water and floods",
-  "cover.subject": "Physics · Pressure",
+  "cover.subject": "Physics · Speed",
   "quest.1.desc": "Read about Pekalongan's sinking coast",
-  "quest.2.desc": "Use p = ρ × g × h",
+  "quest.2.desc": "Use v = s ÷ t",
   "quest.3.desc": "Quiz, mini lab and badge",
   "cover.read_time": "12 min read",
   "cover.level": "SMP · grade 7–9",
   "cover.xp_total": "Earn up to 60 XP",
-  "cover.fun_fact": "Water pressure increases with every centimetre of depth.",
+  "cover.fun_fact": "Slow is not small: 5 cm a year adds up to 50 cm in ten years.",
   "story.title": "Sinking soil and rising tides",
   "story.lead": "Coastal areas in Pekalongan face severe tidal floods known as rob [1]. Land subsidence and rising tides threaten homes and fish ponds [1].",
-  "story.image_caption": "Archive photo · Chao Gai of Water Margin",
-  "story.image_credit": "Tsukioka Yoshitoshi / Wikimedia Commons, Public domain",
+  "story.image_caption": "ELIOS illustration",
+  "story.image_credit": "Illustration by ELIOS.",
   "stat.1.value": "33 cm",
-  "stat.2.value": "1.35 m",
-  "stat.3.value": "1,025",
-  "stat.1.label": "land sinking measured over recent years",
+  "stat.2.value": "135 cm",
+  "stat.3.value": "5 cm/yr",
+  "stat.1.label": "land sank from March 2020 to October 2026",
   "stat.2.label": "projected flood depth by 2050",
-  "stat.3.label": "density of seawater in kg/m³",
+  "stat.3.label": "average sinking speed of the land",
   "story.body_1": "Pekalongan's coastal zone has sunk by thirty-three centimetres due to soft soil, heavy buildings, and groundwater extraction [1]. When high tides arrive, sea water floods roads and destroys fish ponds [1].",
-  "story.body_2": "Local communities and governments are building seawalls and planting mangroves [1]. Mangroves act as natural shields that absorb wave energy and protect the shore [2].",
+  "story.body_2": "Local communities and governments are building seawalls and planting mangroves [1]. Mangroves act as natural barriers against tidal floods and erosion [1].",
   "timeline.1.date": "Recent Years",
   "timeline.2.date": "Today",
   "timeline.3.date": "Future",
-  "timeline.1.text": "Groundwater extraction makes soft coastal soil sink.",
+  "timeline.1.text": "Pumping groundwater makes soft coastal soil compact and sink [2].",
   "timeline.2.text": "Tidal floods (rob) submerge roads and fish ponds.",
   "timeline.3.text": "Mangrove restoration and seawalls help protect homes.",
-  "physics.title": "Fluid pressure and depth",
-  "physics.body_1": "As water deepens, it exerts more pressure on everything around it. This is hydrostatic pressure, which depends on fluid density, gravity, and depth [2].",
-  "physics.body_2": "The equation shows that pressure grows directly with depth h. Deeper water means greater force pressing on coastal walls and barriers [2].",
-  "physics.equation": "p = ρ × g × h",
-  "physics.equation_name": "Hydrostatic pressure equation",
-  "legend.1.symbol": "p",
-  "legend.1.meaning": "pressure",
-  "legend.1.unit": "pascal (Pa)",
-  "legend.2.symbol": "ρ",
-  "legend.2.meaning": "fluid density",
-  "legend.2.unit": "kg/m³",
-  "legend.3.symbol": "g",
-  "legend.3.meaning": "gravity",
-  "legend.3.unit": "m/s²",
-  "legend.4.symbol": "h",
-  "legend.4.meaning": "depth",
-  "legend.4.unit": "metre (m)",
+  "physics.title": "Speed of a sinking coast",
+  "physics.body_1": "Speed tells us how far something moves in a given time. The same idea measures how fast land sinks, in centimetres per year [1].",
+  "physics.body_2": "Divide the distance s by the time t. A small speed still matters: it repeats every year, so the land keeps getting lower [1].",
+  "physics.equation": "v = s ÷ t",
+  "physics.equation_name": "Speed equation",
+  "legend.1.symbol": "v",
+  "legend.1.meaning": "speed",
+  "legend.1.unit": "cm/yr",
+  "legend.2.symbol": "s",
+  "legend.2.meaning": "distance",
+  "legend.2.unit": "centimetre (cm)",
+  "legend.3.symbol": "t",
+  "legend.3.meaning": "time",
+  "legend.3.unit": "year (yr)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
   "legend.5.symbol": "",
   "legend.5.meaning": "",
   "legend.5.unit": "",
-  "physics.assumptions": "We assume uniform seawater density and standard gravity.",
-  "example.step_1": "ρ = 1,025, g = 9.8, h = 0.33 m",
-  "example.step_2": "p = 1,025 × 9.8 × 0.33",
-  "example.step_3": "Multiply: p = 3,315.8 Pa",
-  "example.result": "p = 3,315.8 Pa",
-  "table.h1": "Water Depth (h)",
-  "table.h2": "Density (ρ)",
-  "table.h3": "Pressure (p)",
-  "table.r1c1": "0.33 m (current sink)",
-  "table.r1c2": "1,025 kg/m³",
-  "table.r1c3": "3,315.8 Pa",
-  "table.r2c1": "1.35 m (2050 rise)",
-  "table.r2c2": "1,025 kg/m³",
-  "table.r2c3": "13,556.3 Pa",
-  "table.r3c1": "0.00 m",
-  "table.r3c2": "1,025 kg/m³",
-  "table.r3c3": "0 Pa",
-  "table.note": "Pressure increases with water depth [2].",
-  "graph.title": "Pressure at different flood depths",
-  "graph.1.label": "0.33 m",
-  "graph.2.label": "1.35 m",
-  "graph.3.label": "0 m",
-  "graph.1.value": "3,315.8 Pa",
-  "graph.2.value": "13,556 Pa",
-  "graph.3.value": "0 Pa",
-  "graph.note": "Deeper water creates much higher pressure on coastal barriers.",
-  "physics.tip": "Greater depth means higher pressure, which pushes harder against seawalls [2].",
-  "mission.title": "Coastal defense mission",
+  "physics.assumptions": "We assume the land sinks at a steady speed.",
+  "example.step_1": "s = 33 cm, t = 6.6 years",
+  "example.step_2": "v = 33 ÷ 6.6",
+  "example.step_3": "Divide: v = 5 cm per year",
+  "example.result": "v = 5 cm/yr",
+  "table.h1": "Distance (s)",
+  "table.h2": "Time (t)",
+  "table.h3": "Speed (v)",
+  "table.r1c1": "33 cm",
+  "table.r1c2": "6.6 years",
+  "table.r1c3": "5 cm/yr",
+  "table.r2c1": "50 cm",
+  "table.r2c2": "10 years",
+  "table.r2c3": "5 cm/yr",
+  "table.r3c1": "5 cm",
+  "table.r3c2": "1 year",
+  "table.r3c3": "5 cm/yr",
+  "table.note": "At a steady speed, distance grows with time [1].",
+  "graph.title": "Sinking if the speed stays 5 cm/yr",
+  "graph.1.label": "1 year",
+  "graph.2.label": "5 years",
+  "graph.3.label": "10 years",
+  "graph.1.value": "5 cm",
+  "graph.2.value": "25 cm",
+  "graph.3.value": "50 cm",
+  "graph.note": "At a steady speed, the sinking adds up year after year.",
+  "physics.tip": "Divide how far by how long, then check the unit: centimetres per year.",
+  "mission.title": "Sinking speed mission",
   "quiz.answer_key": "Answer key: 1B · 2A · 3C",
-  "quiz.1.question": "What factor determines hydrostatic pressure alongside density and gravity?",
-  "quiz.1.a": "Air temperature",
-  "quiz.1.b": "Depth",
-  "quiz.1.c": "Wind speed",
-  "quiz.1.d": "Sunlight",
-  "quiz.2.question": "In p = ρ × g × h, what does ρ represent?",
-  "quiz.2.a": "Fluid density",
-  "quiz.2.b": "Gravity",
-  "quiz.2.c": "Height",
-  "quiz.2.d": "Pressure",
+  "quiz.1.question": "How do you find speed from distance and time?",
+  "quiz.1.a": "Multiply s by t",
+  "quiz.1.b": "Divide s by t",
+  "quiz.1.c": "Add s and t",
+  "quiz.1.d": "Subtract t from s",
+  "quiz.2.question": "Land sank 33 cm in 6.6 years. What is its speed?",
+  "quiz.2.a": "5 cm per year",
+  "quiz.2.b": "0.2 cm per year",
+  "quiz.2.c": "40 cm per year",
+  "quiz.2.d": "218 cm per year",
   "quiz.3.question": "Which action helps protect coastal areas from rob floods?",
   "quiz.3.a": "Pumping more groundwater",
   "quiz.3.b": "Removing mangroves",
   "quiz.3.c": "Plant mangroves & seawalls",
   "quiz.3.d": "Build heavy houses on soil",
-  "lab.title": "Bottle water pressure test",
-  "lab.step_1": "Poke three holes at different heights in a plastic bottle.",
-  "lab.step_2": "Fill the bottle with water and watch how it flows.",
-  "lab.step_3": "Measure how far the water stream squirts from each hole.",
-  "lab.question": "Which hole squirted water the furthest? Explain why using depth.",
+  "lab.title": "Measure a slow speed",
+  "lab.step_1": "Mark a start line and a finish line 2 metres apart.",
+  "lab.step_2": "Roll a toy car slowly and time it with a phone stopwatch.",
+  "lab.step_3": "Calculate v = s ÷ t. Repeat three times and compare.",
+  "lab.question": "Was the speed the same each time? Explain what changed.",
   "badge.name": "Coastal Guardian",
-  "badge.text": "You explored fluid pressure and coastal floods.",
+  "badge.text": "You measured how fast a coast sinks.",
   "badge.xp": "0 / 60 XP",
   "glossary.1.term": "Land subsidence",
-  "glossary.2.term": "Hydrostatic pressure",
+  "glossary.2.term": "Speed",
   "glossary.3.term": "Rob",
   "glossary.1.def": "The sinking of the Earth's surface.",
-  "glossary.2.def": "Pressure exerted by a fluid at rest due to the force of gravity.",
+  "glossary.2.def": "Distance travelled divided by the time taken.",
   "glossary.3.def": "Tidal flooding in coastal lowland areas.",
   "label.sources": "Sources",
   "source.1": "[1] Mongabay Indonesia, Rob dan Penurunan Tanah Hantui Pesisir Pekalongan, 28 November 2026",

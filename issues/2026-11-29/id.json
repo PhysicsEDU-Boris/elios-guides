@@ -1,9 +1,9 @@
 {
   "_ example": false,
-  "_issue": "14",
+  "_issue": "15",
   "_slug": "coastal-land-subsidence-and-flooding",
   "_theme": "water",
-  "_formula": "hydrostatic-pressure",
+  "_formula": "speed",
   "_keywords": [
     "rob",
     "penurunan",
@@ -32,23 +32,13 @@
     }
   ],
   "_images": {
-    "cover.image": {
-      "file": "cover.jpg",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tsuzoku_Suikoden_Goketsu_Hyakuhachi-nin_no_Hitori_%28108_Heroes_of_%27The_Water_Margin%27_in_Popular_Translation%29_%28BM_1906%2C1220%2C0.1311%29.jpg",
-      "license": "Public domain",
-      "credit": "Print artist: Utagawa Kuniyoshi (歌川国芳) / Wikimedia Commons"
-    },
-    "story.image": {
-      "file": "story.jpg",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Chao_Gai_of_Water_Margin.jpeg",
-      "license": "Public domain",
-      "credit": "Tsukioka Yoshitoshi / Wikimedia Commons"
-    },
+    "cover.image": null,
+    "story.image": null,
     "physics.diagram": null
   },
-  "_graph.1.raw": 3315.8,
-  "_graph.2.raw": 13556.3,
-  "_graph.3.raw": 0,
+  "_graph.1.raw": 5,
+  "_graph.2.raw": 25,
+  "_graph.3.raw": 50,
   "_answers": {
     "1": "b",
     "2": "a",
@@ -56,19 +46,19 @@
   },
   "_quiz_explain": {
     "1": {
-      "why": "Tekanan air meningkat secara langsung dengan kedalaman dan massa jenis fluida.",
+      "why": "Kecepatan adalah jarak dibagi waktu: v = s ÷ t.",
       "wrong": {
-        "a": "Tekanan udara berkurang seiring ketinggian.",
-        "c": "Kecepatan angin tidak menentukan tekanan air.",
-        "d": "Sinar matahari menghangatkan air tetapi tidak menentukan tekanan."
+        "a": "Mengalikan jarak dengan waktu tidak menghasilkan kecepatan.",
+        "c": "Menjumlahkan jarak dan waktu mencampur satuan berbeda.",
+        "d": "Mengurangi waktu dari jarak mencampur satuan berbeda."
       }
     },
     "2": {
-      "why": "ρ adalah massa jenis air laut, sekitar 1.025 kg/m³.",
+      "why": "v = 33 ÷ 6,6 = 5 cm per tahun.",
       "wrong": {
-        "b": "Gravitasi adalah g.",
-        "c": "Kedalaman adalah h.",
-        "d": "Tekanan adalah p."
+        "b": "0,2 berasal dari membagi waktu dengan jarak, terbalik.",
+        "c": "40 berasal dari menjumlahkan kedua angka.",
+        "d": "218 berasal dari mengalikan kedua angka."
       }
     },
     "3": {
@@ -82,127 +72,105 @@
   },
   "_quiz_pool": [
     {
-      "question": "Apa arti p dalam persamaan p = ρ × g × h?",
+      "question": "Apa arti v dalam v = s ÷ t?",
       "options": [
-        "Daya",
-        "Tekanan",
-        "Massa jenis",
-        "Periode"
+        "Volume",
+        "Kecepatan",
+        "Tegangan",
+        "Berat"
       ],
       "answer": 1,
-      "explanation": "p adalah simbol untuk tekanan fluida."
+      "explanation": "v adalah simbol untuk kecepatan."
     },
     {
-      "question": "Apa satuan dari tekanan p?",
+      "question": "Apa arti s dalam v = s ÷ t?",
       "options": [
-        "Newton",
-        "Joule",
-        "Pascal",
-        "Watt"
+        "Jarak",
+        "Waktu",
+        "Kecepatan",
+        "Massa"
       ],
-      "answer": 2,
-      "explanation": "Tekanan diukur dalam satuan pascal (Pa)."
+      "answer": 0,
+      "explanation": "s adalah jarak yang ditempuh."
     },
     {
-      "question": "Jika kedalaman air berlipat ganda, apa yang terjadi pada tekanan hidrostatis?",
+      "question": "Mobil menempuh 100 m dalam 20 s. Berapa kecepatannya?",
       "options": [
-        "Menjadi setengahnya",
+        "2 m/s",
+        "5 m/s",
+        "20 m/s",
+        "120 m/s"
+      ],
+      "answer": 1,
+      "explanation": "v = 100 ÷ 20 = 5 m/s."
+    },
+    {
+      "question": "Jika waktu berlipat dua tetapi jarak tetap, apa yang terjadi pada kecepatan?",
+      "options": [
+        "Berlipat dua",
         "Tetap sama",
-        "Berlipat ganda",
-        "Menjadi empat kali lipat"
+        "Menjadi setengah",
+        "Menjadi empat kali"
       ],
       "answer": 2,
-      "explanation": "Tekanan meningkat sebanding dengan kedalaman h."
+      "explanation": "Kecepatan = jarak ÷ waktu, jadi waktu dua kali lipat membuat kecepatan setengah."
+    },
+    {
+      "question": "Satuan mana yang cocok untuk kecepatan turunnya tanah?",
+      "options": [
+        "cm per tahun",
+        "kilogram",
+        "pascal",
+        "liter"
+      ],
+      "answer": 0,
+      "explanation": "Kecepatan penurunan adalah jarak per waktu, misalnya sentimeter per tahun."
     },
     {
       "question": "Mengapa Pekalongan menghadapi banjir rob yang parah?",
       "options": [
-        "Penurunan muka tanah dan kenaikan air laut",
+        "Penurunan tanah dan pasang laut",
         "Gunung yang tinggi",
         "Letusan gunung berapi",
         "Salju lebat"
       ],
       "answer": 0,
-      "explanation": "Tanah pesisir yang turun dikombinasikan dengan pasang air laut menyebabkan banjir rob parah."
-    },
-    {
-      "question": "Apakah ρ dalam persamaan tekanan hidrostatis?",
-      "options": [
-        "Kecepatan",
-        "Massa jenis",
-        "Luas",
-        "Gaya"
-      ],
-      "answer": 1,
-      "explanation": "ρ merepresentasikan massa jenis fluida."
-    },
-    {
-      "question": "Berapa nilai g yang digunakan dalam perhitungan fisika?",
-      "options": [
-        "8,9 m/s²",
-        "9,8 m/s²",
-        "10,5 m/s²",
-        "11,2 m/s²"
-      ],
-      "answer": 1,
-      "explanation": "Percepatan gravitasi bernilai sekitar 9,8 m/s²."
+      "explanation": "Tanah pesisir yang turun dan pasang laut menyebabkan banjir rob."
     },
     {
       "question": "Apa yang membantu melindungi desa pesisir dari pasang air laut?",
       "options": [
-        "Hutan mangrove dan tanggul laut",
+        "Mangrove dan tanggul laut",
         "Memompa air tanah",
         "Menebang pohon",
         "Membangun jalan berat"
       ],
       "answer": 0,
-      "explanation": "Mangrove meredam energi gelombang dan melindungi pantai."
+      "explanation": "Mangrove dan tanggul laut mengurangi kerusakan akibat banjir rob."
     },
     {
-      "question": "Apa penyebab penurunan muka tanah di kota pesisir?",
+      "question": "Apa yang dapat menyebabkan penurunan tanah di kota pesisir?",
       "options": [
-        "Pengambilan air tanah dan tanah lunak",
+        "Pengambilan air tanah",
         "Angin kencang",
         "Panel surya",
-        "Gelombang pasang"
+        "Cahaya bulan"
       ],
       "answer": 0,
-      "explanation": "Pemompaan air tanah menyebabkan ruang di bawah tanah menyusut."
-    },
-    {
-      "question": "Apa yang direpresentasikan oleh h dalam p = ρ × g × h?",
-      "options": [
-        "Panas",
-        "Kedalaman atau ketinggian",
-        "Kelembapan",
-        "Kekerasan"
-      ],
-      "answer": 1,
-      "explanation": "h adalah kedalaman kolom fluida."
-    },
-    {
-      "question": "Massa jenis air laut kira-kira adalah…",
-      "options": [
-        "1.000 kg/m³",
-        "1.025 kg/m³",
-        "1.300 kg/m³",
-        "2.000 kg/m³"
-      ],
-      "answer": 1,
-      "explanation": "Air laut sedikit lebih padat daripada air tawar yaitu 1.025 kg/m³."
+      "explanation": "Memompa air tanah membuat tanah lunak memadat dan turun."
     }
   ],
   "_lab_rubric": {
     "must_show": [
-      "botol transparan berisi air pada berbagai kedalaman",
-      "mengukur kedalaman air dengan penggaris",
-      "mengamati bagaimana air menyembur lebih cepat dari lubang yang lebih bawah"
+      "dua garis yang ditandai di lantai dengan meteran",
+      "mobil mainan bergulir di antara kedua garis",
+      "stopwatch atau ponsel yang menunjukkan waktu"
     ],
     "safety": [
       "tanpa air panas, tanpa listrik, tanpa bahan kimia",
       "hanya tangan dalam foto"
     ],
-    "pass_if": "Foto menunjukkan air menyembur dari ketinggian berbeda pada botol, membuktikan tekanan bertambah seiring kedalaman."
+    "pass_if": "Foto menunjukkan jarak yang ditandai, mobil mainan bergulir, dan pewaktu, sehingga kecepatan dapat dihitung sebagai jarak ÷ waktu."
   },
   "_per_page": [
     {},
@@ -224,119 +192,119 @@
       ]
     ]
   },
-  "guide.issue_date": "#14 · 29 NOV 2026",
+  "guide.issue_date": "#15 · 29 NOV 2026",
   "guide.lang": "ID",
   "guide.xp": "+60 XP",
-  "footer.credit": "ELIOS Guides · Edisi 14 · 2026",
+  "footer.credit": "ELIOS Guides · Edisi 15 · 2026",
   "cover.title": "Penurunan tanah & banjir rob",
-  "cover.subtitle": "Kawasan pesisir menghadapi pasang air laut dan penurunan tanah. Temukan bagaimana kedalaman air menciptakan tekanan besar di bawah permukaan.",
-  "cover.image_caption": "Foto arsip · water",
+  "cover.subtitle": "Pesisir Pekalongan turun beberapa sentimeter setiap tahun. Lihat bagaimana kecepatan mengukur bahaya yang lambat dan tersembunyi.",
+  "cover.image_caption": "Ilustrasi ELIOS",
   "cover.news_date": "Berita: 28 Nov 2026",
   "cover.place": "Pekalongan, Indonesia",
   "cover.topic": "Air dan banjir",
-  "cover.subject": "Fisika · Tekanan",
+  "cover.subject": "Fisika · Kecepatan",
   "quest.1.desc": "Baca pesisir Pekalongan yang turun",
-  "quest.2.desc": "Gunakan p = ρ × g × h",
+  "quest.2.desc": "Gunakan v = s ÷ t",
   "quest.3.desc": "Kuis, lab mini, dan lencana",
   "cover.read_time": "12 mnt baca",
   "cover.level": "SMP · kelas 7–9",
   "cover.xp_total": "Raih hingga 60 XP",
-  "cover.fun_fact": "Tekanan air meningkat pada setiap sentimeter kedalaman.",
+  "cover.fun_fact": "Lambat bukan berarti kecil: 5 cm setahun jadi 50 cm dalam sepuluh tahun.",
   "story.title": "Tanah turun dan pasang laut",
   "story.lead": "Wilayah pesisir di Pekalongan menghadapi banjir pasang laut atau rob yang parah [1]. Penurunan muka tanah dan air pasang mengancam rumah serta tambak [1].",
-  "story.image_caption": "Foto arsip · Chao Gai of Water Margin",
-  "story.image_credit": "Tsukioka Yoshitoshi / Wikimedia Commons, Public domain",
+  "story.image_caption": "Ilustrasi ELIOS",
+  "story.image_credit": "Ilustrasi oleh ELIOS.",
   "stat.1.value": "33 cm",
-  "stat.2.value": "1,35 m",
-  "stat.3.value": "1.025",
-  "stat.1.label": "tanah turun yang diukur dalam beberapa tahun terakhir",
+  "stat.2.value": "135 cm",
+  "stat.3.value": "5 cm/thn",
+  "stat.1.label": "tanah turun dari Maret 2020 sampai Oktober 2026",
   "stat.2.label": "proyeksi kedalaman genangan pada 2050",
-  "stat.3.label": "massa jenis air laut dalam kg/m³",
+  "stat.3.label": "kecepatan rata-rata penurunan tanah",
   "story.body_1": "Zona pesisir Pekalongan telah turun sejauh tiga puluh tiga sentimeter akibat karakteristik tanah lunak, bangunan berat, dan pengambilan air tanah [1]. Ketika air pasang tiba, air laut membanjiri jalan dan merusak tambak [1].",
-  "story.body_2": "Masyarakat lokal dan pemerintah membangun tanggul laut serta menanam mangrove [1]. Mangrove berfungsi sebagai perisai alami yang menyerap energi gelombang dan melindungi pantai [2].",
+  "story.body_2": "Masyarakat lokal dan pemerintah membangun tanggul laut serta menanam mangrove [1]. Mangrove berfungsi sebagai pelindung alami dari banjir rob dan abrasi [1].",
   "timeline.1.date": "Beberapa Tahun",
   "timeline.2.date": "Hari Ini",
   "timeline.3.date": "Masa Depan",
-  "timeline.1.text": "Pengambilan air tanah membuat tanah pesisir yang lunak turun.",
+  "timeline.1.text": "Memompa air tanah membuat tanah lunak memadat dan turun [2].",
   "timeline.2.text": "Banjir rob merendam jalan raya dan tambak ikan.",
   "timeline.3.text": "Restorasi mangrove dan tanggul membantu melindungi rumah.",
-  "physics.title": "Tekanan fluida dan kedalaman",
-  "physics.body_1": "Semakin dalam air, semakin besar tekanan yang diberikan pada segala hal di sekitarnya. Ini adalah tekanan hidrostatis, yang bergantung pada massa jenis fluida, gravitasi, dan kedalaman [2].",
-  "physics.body_2": "Persamaan menunjukkan bahwa tekanan bertambah sebanding dengan kedalaman h. Air yang lebih dalam berarti gaya yang menekan dinding dan penghalang pesisir semakin besar [2].",
-  "physics.equation": "p = ρ × g × h",
-  "physics.equation_name": "Persamaan tekanan hidrostatis",
-  "legend.1.symbol": "p",
-  "legend.1.meaning": "tekanan",
-  "legend.1.unit": "pascal (Pa)",
-  "legend.2.symbol": "ρ",
-  "legend.2.meaning": "massa jenis fluida",
-  "legend.2.unit": "kg/m³",
-  "legend.3.symbol": "g",
-  "legend.3.meaning": "gravitasi",
-  "legend.3.unit": "m/s²",
-  "legend.4.symbol": "h",
-  "legend.4.meaning": "kedalaman",
-  "legend.4.unit": "meter (m)",
+  "physics.title": "Kecepatan pesisir yang turun",
+  "physics.body_1": "Kecepatan menunjukkan seberapa jauh sesuatu bergerak dalam waktu tertentu. Ide yang sama mengukur seberapa cepat tanah turun, dalam sentimeter per tahun [1].",
+  "physics.body_2": "Bagi jarak s dengan waktu t. Kecepatan kecil tetap penting: terjadi setiap tahun, sehingga tanah terus makin rendah [1].",
+  "physics.equation": "v = s ÷ t",
+  "physics.equation_name": "Persamaan kecepatan",
+  "legend.1.symbol": "v",
+  "legend.1.meaning": "kecepatan",
+  "legend.1.unit": "cm/thn",
+  "legend.2.symbol": "s",
+  "legend.2.meaning": "jarak",
+  "legend.2.unit": "sentimeter (cm)",
+  "legend.3.symbol": "t",
+  "legend.3.meaning": "waktu",
+  "legend.3.unit": "tahun (thn)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
   "legend.5.symbol": "",
   "legend.5.meaning": "",
   "legend.5.unit": "",
-  "physics.assumptions": "Kami berasumsi massa jenis air laut seragam dan gravitasi standar.",
-  "example.step_1": "ρ = 1.025, g = 9,8, h = 0,33 m",
-  "example.step_2": "p = 1.025 × 9,8 × 0,33",
-  "example.step_3": "Kalikan: p = 3.315,8 Pa",
-  "example.result": "p = 3.315,8 Pa",
-  "table.h1": "Kedalaman Air (h)",
-  "table.h2": "Massa Jenis (ρ)",
-  "table.h3": "Tekanan (p)",
-  "table.r1c1": "0,33 m (kini)",
-  "table.r1c2": "1.025 kg/m³",
-  "table.r1c3": "3.315,8 Pa",
-  "table.r2c1": "1,35 m (kenaikan 2050)",
-  "table.r2c2": "1.025 kg/m³",
-  "table.r2c3": "13.556,3 Pa",
-  "table.r3c1": "0,00 m",
-  "table.r3c2": "1.025 kg/m³",
-  "table.r3c3": "0 Pa",
-  "table.note": "Tekanan bertambah seiring kedalaman air [2].",
-  "graph.title": "Tekanan pada berbagai kedalaman genangan",
-  "graph.1.label": "0,33 m",
-  "graph.2.label": "1,35 m",
-  "graph.3.label": "0 m",
-  "graph.1.value": "3.315,8 Pa",
-  "graph.2.value": "13.556 Pa",
-  "graph.3.value": "0 Pa",
-  "graph.note": "Air yang lebih dalam menciptakan tekanan jauh lebih besar pada pelindung pantai.",
-  "physics.tip": "Kedalaman yang lebih besar berarti tekanan lebih tinggi, yang mendorong tanggul lebih kuat [2].",
-  "mission.title": "Misi pertahanan pesisir",
+  "physics.assumptions": "Kami berasumsi tanah turun dengan kecepatan tetap.",
+  "example.step_1": "s = 33 cm, t = 6,6 tahun",
+  "example.step_2": "v = 33 ÷ 6,6",
+  "example.step_3": "Bagi: v = 5 cm per tahun",
+  "example.result": "v = 5 cm/thn",
+  "table.h1": "Jarak (s)",
+  "table.h2": "Waktu (t)",
+  "table.h3": "Kecepatan (v)",
+  "table.r1c1": "33 cm",
+  "table.r1c2": "6,6 tahun",
+  "table.r1c3": "5 cm/thn",
+  "table.r2c1": "50 cm",
+  "table.r2c2": "10 tahun",
+  "table.r2c3": "5 cm/thn",
+  "table.r3c1": "5 cm",
+  "table.r3c2": "1 tahun",
+  "table.r3c3": "5 cm/thn",
+  "table.note": "Pada kecepatan tetap, jarak bertambah seiring waktu [1].",
+  "graph.title": "Turunnya tanah jika kecepatan 5 cm/thn",
+  "graph.1.label": "1 tahun",
+  "graph.2.label": "5 tahun",
+  "graph.3.label": "10 tahun",
+  "graph.1.value": "5 cm",
+  "graph.2.value": "25 cm",
+  "graph.3.value": "50 cm",
+  "graph.note": "Pada kecepatan tetap, penurunan menumpuk dari tahun ke tahun.",
+  "physics.tip": "Bagi seberapa jauh dengan berapa lama, lalu cek satuannya: sentimeter per tahun.",
+  "mission.title": "Misi kecepatan penurunan",
   "quiz.answer_key": "Kunci: 1B · 2A · 3C",
-  "quiz.1.question": "Faktor apa yang menentukan tekanan hidrostatis selain massa jenis dan gravitasi?",
-  "quiz.1.a": "Suhu udara",
-  "quiz.1.b": "Kedalaman",
-  "quiz.1.c": "Kecepatan angin",
-  "quiz.1.d": "Sinar matahari",
-  "quiz.2.question": "Dalam p = ρ × g × h, apakah ρ itu?",
-  "quiz.2.a": "Massa jenis fluida",
-  "quiz.2.b": "Gravitasi",
-  "quiz.2.c": "Ketinggian",
-  "quiz.2.d": "Tekanan",
+  "quiz.1.question": "Bagaimana mencari kecepatan dari jarak dan waktu?",
+  "quiz.1.a": "Kalikan s dengan t",
+  "quiz.1.b": "Bagi s dengan t",
+  "quiz.1.c": "Jumlahkan s dan t",
+  "quiz.1.d": "Kurangi s dengan t",
+  "quiz.2.question": "Tanah turun 33 cm dalam 6,6 tahun. Berapa kecepatannya?",
+  "quiz.2.a": "5 cm per tahun",
+  "quiz.2.b": "0,2 cm per tahun",
+  "quiz.2.c": "40 cm per tahun",
+  "quiz.2.d": "218 cm per tahun",
   "quiz.3.question": "Tindakan apa yang membantu melindungi wilayah pesisir dari banjir rob?",
   "quiz.3.a": "Memompa lebih banyak air tanah",
   "quiz.3.b": "Menghilangkan mangrove",
   "quiz.3.c": "Tanam mangrove & tanggul",
   "quiz.3.d": "Bangun rumah di tanah lunak",
-  "lab.title": "Uji tekanan air botol",
-  "lab.step_1": "Buat tiga lubang pada ketinggian berbeda di botol plastik.",
-  "lab.step_2": "Isi botol dengan air dan amati bagaimana air mengalir.",
-  "lab.step_3": "Ukur seberapa jauh semburan air dari setiap lubang.",
-  "lab.question": "Lubang mana yang menyemburkan air paling jauh? Jelaskan mengapa menggunakan kedalaman.",
+  "lab.title": "Ukur kecepatan yang lambat",
+  "lab.step_1": "Tandai garis awal dan garis akhir sejauh 2 meter.",
+  "lab.step_2": "Gulirkan mobil mainan pelan dan catat waktunya dengan stopwatch ponsel.",
+  "lab.step_3": "Hitung v = s ÷ t. Ulangi tiga kali dan bandingkan.",
+  "lab.question": "Apakah kecepatannya sama setiap kali? Jelaskan apa yang berubah.",
   "badge.name": "Penjaga Pesisir",
-  "badge.text": "Kamu telah menjelajahi tekanan fluida dan banjir pesisir.",
+  "badge.text": "Kamu mengukur seberapa cepat pesisir turun.",
   "badge.xp": "0 / 60 XP",
   "glossary.1.term": "Penurunan tanah",
-  "glossary.2.term": "Tekanan hidrostatis",
+  "glossary.2.term": "Kecepatan",
   "glossary.3.term": "Rob",
   "glossary.1.def": "Turunnya permukaan tanah bumi.",
-  "glossary.2.def": "Tekanan yang diberikan oleh fluida diam akibat gaya gravitasi.",
+  "glossary.2.def": "Jarak yang ditempuh dibagi waktu yang dibutuhkan.",
   "glossary.3.def": "Banjir pasang laut di wilayah dataran rendah pesisir.",
   "label.sources": "Sumber",
   "source.1": "[1] Mongabay Indonesia, Rob dan Penurunan Tanah Hantui Pesisir Pekalongan, 28 November 2026",
