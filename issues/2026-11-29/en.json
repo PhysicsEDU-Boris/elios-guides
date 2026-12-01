@@ -1,0 +1,303 @@
+{
+  "_ example": false,
+  "_issue": "15",
+  "_slug": "coastal-land-subsidence-and-flooding",
+  "_theme": "water",
+  "_formula": "speed",
+  "_keywords": [
+    "rob",
+    "penurunan",
+    "tanah",
+    "pekalongan",
+    "banjir"
+  ],
+  "_date": "2026-11-29",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay Indonesia",
+      "title": "Rob dan Penurunan Tanah Hantui Pesisir Pekalongan",
+      "date": "2026-11-28",
+      "url": "https://mongabay.co.id/2026/11/28/rob-dan-penurunan-tanah-hantui-pesisir-pekalongan",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "USGS",
+      "title": "Land Subsidence",
+      "date": "2026-09-17",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/land-subsidence",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 5,
+  "_graph.2.raw": 25,
+  "_graph.3.raw": 50,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Speed is distance divided by time: v = s ÷ t.",
+      "wrong": {
+        "a": "Multiplying distance by time does not give speed.",
+        "c": "Adding distance and time mixes different units.",
+        "d": "Subtracting time from distance mixes different units."
+      }
+    },
+    "2": {
+      "why": "v = 33 ÷ 6.6 = 5 cm per year.",
+      "wrong": {
+        "b": "0.2 comes from dividing time by distance, the wrong way round.",
+        "c": "40 comes from adding the two numbers.",
+        "d": "218 comes from multiplying the two numbers."
+      }
+    },
+    "3": {
+      "why": "Mangroves and seawalls help protect coastal land from tidal flooding.",
+      "wrong": {
+        "a": "Pumping more groundwater makes land sink faster.",
+        "b": "Removing mangroves increases wave impact.",
+        "d": "Building heavy houses on soft soil worsens sinking."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does v stand for in v = s ÷ t?",
+      "options": [
+        "Volume",
+        "Speed",
+        "Voltage",
+        "Weight"
+      ],
+      "answer": 1,
+      "explanation": "v is the symbol for speed."
+    },
+    {
+      "question": "What does s stand for in v = s ÷ t?",
+      "options": [
+        "Distance",
+        "Time",
+        "Speed",
+        "Mass"
+      ],
+      "answer": 0,
+      "explanation": "s is the distance travelled."
+    },
+    {
+      "question": "A car travels 100 m in 20 s. What is its speed?",
+      "options": [
+        "2 m/s",
+        "5 m/s",
+        "20 m/s",
+        "120 m/s"
+      ],
+      "answer": 1,
+      "explanation": "v = 100 ÷ 20 = 5 m/s."
+    },
+    {
+      "question": "If time doubles but the distance stays the same, what happens to speed?",
+      "options": [
+        "It doubles",
+        "It stays the same",
+        "It halves",
+        "It quadruples"
+      ],
+      "answer": 2,
+      "explanation": "Speed = distance ÷ time, so doubling the time halves the speed."
+    },
+    {
+      "question": "Which unit fits the sinking speed of land?",
+      "options": [
+        "cm per year",
+        "kilograms",
+        "pascals",
+        "litres"
+      ],
+      "answer": 0,
+      "explanation": "Sinking speed is a distance per time, such as centimetres per year."
+    },
+    {
+      "question": "Why does Pekalongan face severe tidal flooding?",
+      "options": [
+        "Land subsidence and tides",
+        "High mountains",
+        "Volcanic eruptions",
+        "Heavy snowfall"
+      ],
+      "answer": 0,
+      "explanation": "Sinking coastal land and sea tides cause rob floods."
+    },
+    {
+      "question": "What helps protect coastal villages from tides?",
+      "options": [
+        "Mangroves and seawalls",
+        "Pumping groundwater",
+        "Cutting down trees",
+        "Building heavy roads"
+      ],
+      "answer": 0,
+      "explanation": "Mangroves and seawalls reduce the damage from tidal floods."
+    },
+    {
+      "question": "What can cause land subsidence in coastal cities?",
+      "options": [
+        "Groundwater extraction",
+        "Strong winds",
+        "Solar panels",
+        "Moonlight"
+      ],
+      "answer": 0,
+      "explanation": "Pumping groundwater makes soft ground compact and sink."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "two marked lines on the floor with a tape measure",
+      "a toy car rolling between the two lines",
+      "a stopwatch or phone showing the time"
+    ],
+    "safety": [
+      "no hot water, no electricity, no chemicals",
+      "only hands in the photo"
+    ],
+    "pass_if": "The photos show a marked distance, a rolling toy car and a timer, so speed can be worked out as distance ÷ time."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#15 · 29 NOV 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 15 · 2026",
+  "cover.title": "Sinking land & coastal floods",
+  "cover.subtitle": "Pekalongan's coast sinks a few centimetres every year. See how speed measures a slow, hidden danger.",
+  "cover.image_caption": "ELIOS illustration",
+  "cover.news_date": "News: 28 Nov 2026",
+  "cover.place": "Pekalongan, Indonesia",
+  "cover.topic": "Water and floods",
+  "cover.subject": "Physics · Speed",
+  "quest.1.desc": "Read about Pekalongan's sinking coast",
+  "quest.2.desc": "Use v = s ÷ t",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Slow is not small: 5 cm a year adds up to 50 cm in ten years.",
+  "story.title": "Sinking soil and rising tides",
+  "story.lead": "Coastal areas in Pekalongan face severe tidal floods known as rob [1]. Land subsidence and rising tides threaten homes and fish ponds [1].",
+  "story.image_caption": "ELIOS illustration",
+  "story.image_credit": "Illustration by ELIOS.",
+  "stat.1.value": "33 cm",
+  "stat.2.value": "135 cm",
+  "stat.3.value": "5 cm/yr",
+  "stat.1.label": "land sank from March 2020 to October 2026",
+  "stat.2.label": "projected flood depth by 2050",
+  "stat.3.label": "average sinking speed of the land",
+  "story.body_1": "Pekalongan's coastal zone has sunk by thirty-three centimetres due to soft soil, heavy buildings, and groundwater extraction [1]. When high tides arrive, sea water floods roads and destroys fish ponds [1].",
+  "story.body_2": "Local communities and governments are building seawalls and planting mangroves [1]. Mangroves act as natural barriers against tidal floods and erosion [1].",
+  "timeline.1.date": "Recent Years",
+  "timeline.2.date": "Today",
+  "timeline.3.date": "Future",
+  "timeline.1.text": "Pumping groundwater makes soft coastal soil compact and sink [2].",
+  "timeline.2.text": "Tidal floods (rob) submerge roads and fish ponds.",
+  "timeline.3.text": "Mangrove restoration and seawalls help protect homes.",
+  "physics.title": "Speed of a sinking coast",
+  "physics.body_1": "Speed tells us how far something moves in a given time. The same idea measures how fast land sinks, in centimetres per year [1].",
+  "physics.body_2": "Divide the distance s by the time t. A small speed still matters: it repeats every year, so the land keeps getting lower [1].",
+  "physics.equation": "v = s ÷ t",
+  "physics.equation_name": "Speed equation",
+  "legend.1.symbol": "v",
+  "legend.1.meaning": "speed",
+  "legend.1.unit": "cm/yr",
+  "legend.2.symbol": "s",
+  "legend.2.meaning": "distance",
+  "legend.2.unit": "centimetre (cm)",
+  "legend.3.symbol": "t",
+  "legend.3.meaning": "time",
+  "legend.3.unit": "year (yr)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We assume the land sinks at a steady speed.",
+  "example.step_1": "s = 33 cm, t = 6.6 years",
+  "example.step_2": "v = 33 ÷ 6.6",
+  "example.step_3": "Divide: v = 5 cm per year",
+  "example.result": "v = 5 cm/yr",
+  "table.h1": "Distance (s)",
+  "table.h2": "Time (t)",
+  "table.h3": "Speed (v)",
+  "table.r1c1": "33 cm",
+  "table.r1c2": "6.6 years",
+  "table.r1c3": "5 cm/yr",
+  "table.r2c1": "50 cm",
+  "table.r2c2": "10 years",
+  "table.r2c3": "5 cm/yr",
+  "table.r3c1": "5 cm",
+  "table.r3c2": "1 year",
+  "table.r3c3": "5 cm/yr",
+  "table.note": "At a steady speed, distance grows with time [1].",
+  "graph.title": "Sinking if the speed stays 5 cm/yr",
+  "graph.1.label": "1 year",
+  "graph.2.label": "5 years",
+  "graph.3.label": "10 years",
+  "graph.1.value": "5 cm",
+  "graph.2.value": "25 cm",
+  "graph.3.value": "50 cm",
+  "graph.note": "At a steady speed, the sinking adds up year after year.",
+  "physics.tip": "Divide how far by how long, then check the unit: centimetres per year.",
+  "mission.title": "Sinking speed mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "How do you find speed from distance and time?",
+  "quiz.1.a": "Multiply s by t",
+  "quiz.1.b": "Divide s by t",
+  "quiz.1.c": "Add s and t",
+  "quiz.1.d": "Subtract t from s",
+  "quiz.2.question": "Land sank 33 cm in 6.6 years. What is its speed?",
+  "quiz.2.a": "5 cm per year",
+  "quiz.2.b": "0.2 cm per year",
+  "quiz.2.c": "40 cm per year",
+  "quiz.2.d": "218 cm per year",
+  "quiz.3.question": "Which action helps protect coastal areas from rob floods?",
+  "quiz.3.a": "Pumping more groundwater",
+  "quiz.3.b": "Removing mangroves",
+  "quiz.3.c": "Plant mangroves & seawalls",
+  "quiz.3.d": "Build heavy houses on soil",
+  "lab.title": "Measure a slow speed",
+  "lab.step_1": "Mark a start line and a finish line 2 metres apart.",
+  "lab.step_2": "Roll a toy car slowly and time it with a phone stopwatch.",
+  "lab.step_3": "Calculate v = s ÷ t. Repeat three times and compare.",
+  "lab.question": "Was the speed the same each time? Explain what changed.",
+  "badge.name": "Coastal Guardian",
+  "badge.text": "You measured how fast a coast sinks.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Land subsidence",
+  "glossary.2.term": "Speed",
+  "glossary.3.term": "Rob",
+  "glossary.1.def": "The sinking of the Earth's surface.",
+  "glossary.2.def": "Distance travelled divided by the time taken.",
+  "glossary.3.def": "Tidal flooding in coastal lowland areas.",
+  "label.sources": "Sources",
+  "source.1": "[1] Mongabay Indonesia, Rob dan Penurunan Tanah Hantui Pesisir Pekalongan, 28 November 2026",
+  "source.2": "[2] USGS, Land Subsidence, 17 September 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Pictures: Illustration by ELIOS."
+}
