@@ -1,0 +1,72 @@
+[
+  {
+    "item": "Land sinking",
+    "claim": "Pekalongan's land sank 33 cm between March 2020 and October 2026.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 (Bapperida Kota Pekalongan, quoted): accumulated subsidence March 2020 to October 2026 reached 33 cm."
+  },
+  {
+    "item": "Sinking speed",
+    "claim": "The average sinking speed is about 5 cm per year.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 states an average rate of 5-6 cm per year; 33 cm over 6.6 years is 5.0 cm per year."
+  },
+  {
+    "item": "Projected flood depth",
+    "claim": "Maximum flood depth is projected to reach 135 cm by 2050 on the coast.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1: maximum inundation depth projected at 135 centimetres in 2050."
+  },
+  {
+    "item": "Causes of sinking",
+    "claim": "Soft young soil, building load and groundwater extraction cause the sinking.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 names young soft soil, civil building load and groundwater extraction as the main causes."
+  },
+  {
+    "item": "Seawalls and mangroves",
+    "claim": "Seawalls and mangrove planting are used against rob floods.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 describes a 700 m sea wall by the Central Java province and mangrove nurseries and planting as barriers against rob and erosion."
+  },
+  {
+    "item": "Groundwater compaction",
+    "claim": "Pumping groundwater makes soft coastal ground compact and sink.",
+    "source": "2",
+    "pass": true,
+    "note": "Source 2 (USGS): subsidence occurs when large amounts of groundwater are withdrawn from fine-grained sediments, which compact."
+  },
+  {
+    "item": "Speed calculation",
+    "claim": "33 cm divided by 6.6 years equals 5 cm per year.",
+    "source": "calc",
+    "pass": true,
+    "note": "calc.py: 33 / 6.6 = 5.0."
+  },
+  {
+    "item": "Distance table and graph",
+    "claim": "At 5 cm per year the distance is 5 cm in 1 year, 25 cm in 5 years and 50 cm in 10 years.",
+    "source": "calc",
+    "pass": true,
+    "note": "calc.py: 5.0 x 1 = 5.0, 5.0 x 5 = 25.0, 5.0 x 10 = 50.0."
+  },
+  {
+    "item": "Quiz answers",
+    "claim": "Answers are 1B (divide s by t), 2A (5 cm per year), 3C (mangroves and seawalls).",
+    "source": "calc",
+    "pass": true,
+    "note": "Q1 speed is distance divided by time; Q2 33 / 6.6 = 5; Q3 matches source 1 and source 2. Wrong options are explained correctly."
+  },
+  {
+    "item": "Bilingual agreement",
+    "claim": "English and Indonesian files give the same numbers, answers and meaning.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Numbers (33 cm, 6.6 years, 5 cm/yr, 135 cm, 50 cm), answer key and sources are identical; Indonesian uses decimal commas and the labels POS and hlm."
+  }
+]
