@@ -1,1 +1,68 @@
-{"updated": null, "guides": []}
+{
+  "updated": "2026-12-01T08:23:50+07:00",
+  "guides": [
+    {
+      "revision": "893133501ca3901db540a9e52ff891bd255a9337b292fcbb10b913ef46526a22",
+      "date": "2026-11-29",
+      "issue": "15",
+      "slug": "coastal-land-subsidence-and-flooding",
+      "xp": 60,
+      "title": {
+        "en": "Sinking land & coastal floods",
+        "id": "Penurunan tanah & banjir rob"
+      },
+      "topic": {
+        "en": "Water and floods",
+        "id": "Air dan banjir"
+      },
+      "cover": {
+        "en": "issues/2026-11-29/elios-guide-15-coastal-land-subsidence-and-flooding-cover-en.png",
+        "id": "issues/2026-11-29/elios-guide-15-coastal-land-subsidence-and-flooding-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-11-29/elios-guide-15-coastal-land-subsidence-and-flooding-en.pdf",
+        "id": "issues/2026-11-29/elios-guide-15-coastal-land-subsidence-and-flooding-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-11-29/en.json",
+        "id": "issues/2026-11-29/id.json"
+      },
+      "schema": 2,
+      "theme": "water",
+      "photo": null,
+      "content_sha": {
+        "en": "bc8cbbf1f5e96045ffe168388db57d7b8ced20cdc2ed8f5d04e7af7cb072bfc6",
+        "id": "a9c1ebd5cce4ae111fab2bfc7acc043aaf4ccc6a7dede0ed4ca9dce4fc090d97"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "speed",
+      "sources": [
+        "mongabay.co.id/2026/11/28/rob-dan-penurunan-tanah-hantui-pesisir-pekalongan",
+        "usgs.gov/special-topics/water-science-school/science/land-subsidence"
+      ],
+      "terms": [
+        "banjir",
+        "coastal",
+        "flood",
+        "flooding",
+        "land",
+        "pekalongan",
+        "penurunan",
+        "rising",
+        "rob",
+        "sinking",
+        "soil",
+        "subsidence",
+        "tanah",
+        "tide",
+        "water"
+      ],
+      "pages": 4
+    }
+  ]
+}
