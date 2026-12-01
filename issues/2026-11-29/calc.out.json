@@ -1,0 +1,12 @@
+{
+  "rho": 1025,
+  "g": 9.8,
+  "h_current": 0.33,
+  "h_projected": 1.35,
+  "h_surface": 0,
+  "p_current": 3314.9,
+  "p_projected": 13560.8,
+  "p_surface": 0,
+  "year": 2050,
+  "zero": 0
+}

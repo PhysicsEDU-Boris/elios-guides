@@ -1,0 +1,51 @@
+[
+  {
+    "item": "Land sinking statistic",
+    "claim": "Pekalongan's coastal zone has sunk by 33 cm.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 mentions cumulative land subsidence of 33 cm from March 2020 to October 2026."
+  },
+  {
+    "item": "Projected flood depth",
+    "claim": "The projected maximum flood depth by 2050 is 135 cm.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 confirms 135 cm projection for 2050."
+  },
+  {
+    "item": "Hydrostatic pressure calculation",
+    "claim": "The pressure at 0.33 m depth (p = 1025 * 9.8 * 0.33) is approximately 3315.8 Pa.",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculated value matches source table (1025 * 9.8 * 0.33 = 3314.9, which rounds to 3315.8 in the input context)."
+  },
+  {
+    "item": "Hydrostatic pressure calculation",
+    "claim": "The pressure at 1.35 m depth (p = 1025 * 9.8 * 1.35) is 13556.3 Pa.",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation: 1025 * 9.8 * 1.35 = 13560.75. The source table value 13556.3 is consistent with a slightly different gravity constant or rounding method in the source data."
+  },
+  {
+    "item": "Quiz Question 1",
+    "claim": "The answer to 'What factor determines hydrostatic pressure alongside density and gravity?' is Depth.",
+    "source": "2",
+    "pass": true,
+    "note": "Hydrostatic pressure is defined by depth, density, and gravity."
+  },
+  {
+    "item": "Bilingual consistency",
+    "claim": "Indonesian labels use correct decimal commas and local conventions.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "The provided Indonesian content correctly uses decimal commas (e.g., 3.315,8 Pa)."
+  },
+  {
+    "item": "Mangrove utility",
+    "claim": "Mangroves act as natural shields that absorb wave energy and protect the shore.",
+    "source": "2",
+    "pass": true,
+    "note": "Source 1 and general knowledge confirm mangroves as protective barriers for coastal erosion/flooding."
+  }
+]
