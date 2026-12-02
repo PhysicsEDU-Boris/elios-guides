@@ -1,0 +1,290 @@
+{
+  "_issue": "16",
+  "_slug": "pvc-plastic-upcycling-and-lubricants",
+  "_theme": "waste",
+  "_formula": "efficiency",
+  "_keywords": [
+    "plastic",
+    "recycling",
+    "pvc",
+    "waste",
+    "lubricant"
+  ],
+  "_date": "2026-12-02",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ScienceDaily",
+      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+      "date": "27 Nov 2026",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "Nature",
+      "title": "Upcycling of polyvinyl chloride into polyalphaolefin lubricants",
+      "date": "2026",
+      "url": "https://www.nature.com/articles/s41586-026-10867-z",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Plastic_Pollution_in_Ghana.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Muntaka Chasant / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Plastic_pollution.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mandeiya flower / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 85,
+  "_graph.2.raw": 40,
+  "_graph.3.raw": 20,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "The symbol η stands for efficiency, measuring useful output versus input.",
+      "wrong": {
+        "a": "Total energy is represented by other variables.",
+        "c": "Input force is measured in newtons.",
+        "d": "Mass is m."
+      }
+    },
+    "2": {
+      "why": "85 divided by 100 times 100% gives 85%.",
+      "wrong": {
+        "b": "15% is the lost share, not efficiency.",
+        "c": "100% means zero loss, which rarely happens.",
+        "d": "1.17% results from inverted division."
+      }
+    },
+    "3": {
+      "why": "Chlorine content and additives make PVC difficult to process with normal recycling.",
+      "wrong": {
+        "a": "PVC does not melt at room temperature.",
+        "b": "PVC is plastic, not wood pulp.",
+        "d": "Floating ability does not affect recycling difficulty."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does η stand for in the efficiency equation?",
+      "options": [
+        "Total energy",
+        "Efficiency",
+        "Input force",
+        "Mass"
+      ],
+      "answer": 1,
+      "explanation": "η represents efficiency."
+    },
+    {
+      "question": "If Ein is 100 J and Eout is 85 J, what is the efficiency?",
+      "options": [
+        "85%",
+        "15%",
+        "100%",
+        "1.17%"
+      ],
+      "answer": 0,
+      "explanation": "85 divided by 100 times 100% is 85%."
+    },
+    {
+      "question": "Why is PVC hard to recycle conventionally?",
+      "options": [
+        "It melts too easily",
+        "It is made of wood",
+        "It contains chlorine and additives",
+        "It floats on water"
+      ],
+      "answer": 2,
+      "explanation": "Chlorine and chemical additives hinder traditional recycling."
+    },
+    {
+      "question": "What is polyalphaolefin used for?",
+      "options": [
+        "Building walls",
+        "Synthetic engine oil and lubricants",
+        "Making paper",
+        "Growing plants"
+      ],
+      "answer": 1,
+      "explanation": "It is a key ingredient in synthetic engine oils."
+    },
+    {
+      "question": "What does Eout represent?",
+      "options": [
+        "Energy in",
+        "Useful energy out",
+        "Total mass",
+        "Temperature change"
+      ],
+      "answer": 1,
+      "explanation": "Eout is useful output energy."
+    },
+    {
+      "question": "A higher efficiency means...",
+      "options": [
+        "more waste",
+        "less waste and better resource use",
+        "higher temperature",
+        "more friction"
+      ],
+      "answer": 1,
+      "explanation": "Higher efficiency means less waste."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "an insulated cup with warm water",
+      "a thermometer or temperature check over time",
+      "temperature difference calculation"
+    ],
+    "safety": [
+      "no flame, no kettle, no mains electricity",
+      "only hands in the photo"
+    ],
+    "pass_if": "The photos show temperature checks and the student calculates heat retention."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#16 · 2 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 16 · 2026-12-02",
+  "cover.title": "Turning plastic waste into oil",
+  "cover.subtitle": "Polyvinyl chloride is one of the hardest plastics to recycle. Discover how scientists upcycle it into high-performance lubricants.",
+  "cover.image_caption": "Archive photo · waste",
+  "cover.news_date": "News: 27 Nov 2026",
+  "cover.place": "Blacksburg, VA",
+  "cover.topic": "Waste and recycling",
+  "cover.subject": "Physics · Efficiency",
+  "quest.1.desc": "Read about plastic upcycling",
+  "quest.2.desc": "Use η = Eout ÷ Ein × 100%",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Polyvinyl chloride contains chlorine and additives, making it one of the toughest plastics to recycle.",
+  "story.title": "Giving stubborn plastic a second life",
+  "story.lead": "Scientists announced a breakthrough in turning hard-to-recycle plastics into useful industrial lubricants [1]. This new chemical process transforms discarded plastic waste into valuable resources [2].",
+  "story.image_caption": "Archive photo · Plastic pollution",
+  "story.image_credit": "Mandeiya flower / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "158",
+  "stat.2.value": "3",
+  "stat.3.value": "85",
+  "stat.1.label": "degrees Fahrenheit used in heating",
+  "stat.2.label": "hours of heating reaction time",
+  "stat.3.label": "percent efficiency of conversion",
+  "story.body_1": "Polyvinyl chloride, known as PVC, is widely used in plumbing pipes, window frames, and credit cards. Because of its chlorine content and chemical additives, it resists traditional recycling methods [1]. Discarded PVC often ends up in landfills or pollutes the environment.",
+  "story.body_2": "Researchers at Virginia Tech developed a chemical method using a solvent, aluminum trichloride, and alpha-olefins. By heating the mixture, they successfully convert tough PVC waste into polyalphaolefin, a primary ingredient in high-performance engine oils and lubricants [2].",
+  "timeline.1.date": "Collection",
+  "timeline.2.date": "Reaction",
+  "timeline.3.date": "Upcycling",
+  "timeline.1.text": "PVC plastic waste like old pipes is gathered and sorted.",
+  "timeline.2.text": "The plastic is mixed with solvents and heated for three hours.",
+  "timeline.3.text": "High-performance lubricating oil is successfully produced.",
+  "physics.title": "Efficiency in energy and conversion",
+  "physics.body_1": "Whenever energy or materials are transformed from one form to another, some energy or material is always lost as heat or waste. Efficiency tells us how much useful output we get compared to what we put in.",
+  "physics.body_2": "Efficiency is calculated as useful energy output divided by total energy input, multiplied by 100%. A higher efficiency means less waste and better resource use.",
+  "physics.equation": "η = Eout ÷ Ein × 100%",
+  "physics.equation_name": "Efficiency equation",
+  "legend.1.symbol": "η",
+  "legend.1.meaning": "efficiency",
+  "legend.1.unit": "%",
+  "legend.2.symbol": "Eout",
+  "legend.2.meaning": "useful energy out",
+  "legend.2.unit": "joule (J)",
+  "legend.3.symbol": "Ein",
+  "legend.3.meaning": "energy in",
+  "legend.3.unit": "joule (J)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We assume ideal measurement conditions and account for all input and output energy.",
+  "example.step_1": "Ein = 100 J, Eout = 85 J",
+  "example.step_2": "η = 85 ÷ 100 × 100%",
+  "example.step_3": "Multiply and divide: η = 85%",
+  "example.result": "η = 85%",
+  "table.h1": "Process",
+  "table.h2": "Ein (J)",
+  "table.h3": "Eout (J)",
+  "table.r1c1": "Chemical upcycling",
+  "table.r1c2": "100",
+  "table.r1c3": "85",
+  "table.r2c1": "Traditional recycling",
+  "table.r2c2": "100",
+  "table.r2c3": "40",
+  "table.r3c1": "Basic melting",
+  "table.r3c2": "100",
+  "table.r3c3": "20",
+  "table.note": "Upcycling achieves higher efficiency than older methods.",
+  "graph.title": "Conversion efficiency comparison",
+  "graph.1.label": "Upcycled",
+  "graph.2.label": "Trad rec",
+  "graph.3.label": "Melting",
+  "graph.1.value": "85%",
+  "graph.2.value": "40%",
+  "graph.3.value": "20%",
+  "graph.note": "Upcycling converts more input into useful product.",
+  "physics.tip": "Higher efficiency means less waste and smarter use of energy and materials.",
+  "mission.title": "Plastic upcycling mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "What does η represent in the efficiency equation?",
+  "quiz.1.a": "Total energy",
+  "quiz.1.b": "Efficiency",
+  "quiz.1.c": "Input force",
+  "quiz.1.d": "Mass",
+  "quiz.2.question": "If Ein is 100 J and Eout is 85 J, what is the efficiency?",
+  "quiz.2.a": "85%",
+  "quiz.2.b": "15%",
+  "quiz.2.c": "100%",
+  "quiz.2.d": "1.17%",
+  "quiz.3.question": "Why is PVC hard to recycle conventionally?",
+  "quiz.3.a": "It melts at room temp",
+  "quiz.3.b": "Made of wood pulp",
+  "quiz.3.c": "Contains chlorine & additives",
+  "quiz.3.d": "It floats on water too well",
+  "lab.title": "Energy transfer test",
+  "lab.step_1": "Pour warm water into a cup and measure temperature drop for 15 minutes.",
+  "lab.step_2": "Compare the final temperature with the starting temperature.",
+  "lab.step_3": "Calculate how well heat was retained in the cup.",
+  "lab.question": "How much heat energy was kept inside the cup?",
+  "badge.name": "Waste Transformer",
+  "badge.text": "You learned how efficiency measures resource upcycling.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Upcycling",
+  "glossary.2.term": "Efficiency",
+  "glossary.3.term": "Polyalphaolefin",
+  "glossary.1.def": "Turning waste materials into new, higher-value products.",
+  "glossary.2.def": "Ratio of useful output to total input.",
+  "glossary.3.def": "Synthetic oil used in high-performance lubricants.",
+  "label.sources": "Sources",
+  "source.1": "[1] ScienceDaily, Scientists turn hard-to-recycle plastic into oil, 27 Nov 2026",
+  "source.2": "[2] Nature, Upcycling of polyvinyl chloride into polyalphaolefin lubricants, 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Cover: Illustration by ELIOS. Other pictures: Illustration by ELIOS."
+}

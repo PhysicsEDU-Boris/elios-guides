@@ -1,0 +1,333 @@
+{
+  "_issue": "16",
+  "_slug": "pvc-plastic-upcycling-and-lubricants",
+  "_theme": "waste",
+  "_formula": "efficiency",
+  "_keywords": [
+    "plastic",
+    "recycling",
+    "pvc",
+    "waste",
+    "lubricant",
+    "plastik",
+    "daur ulang",
+    "limbah"
+  ],
+  "_date": "2026-12-02",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ScienceDaily",
+      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+      "date": "27 Nov 2026",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "Nature",
+      "title": "Upcycling of polyvinyl chloride into polyalphaolefin lubricants",
+      "date": "2026",
+      "url": "https://www.nature.com/articles/s41586-026-10867-z",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Plastic_Pollution_in_Ghana.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Muntaka Chasant / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Plastic_pollution.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mandeiya flower / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 85,
+  "_graph.2.raw": 40,
+  "_graph.3.raw": 20,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Simbol η melambangkan efisiensi, mengukur hasil berguna versus masukan.",
+      "wrong": {
+        "a": "Total energi diwakili oleh variabel lain.",
+        "c": "Gaya masukan diukur dalam newton.",
+        "d": "Massa adalah m."
+      }
+    },
+    "2": {
+      "why": "85 dibagi 100 dikali 100% menghasilkan 85%.",
+      "wrong": {
+        "b": "15% adalah bagian yang hilang, bukan efisiensi.",
+        "c": "100% berarti nol kerugian, yang jarang terjadi.",
+        "d": "1,17% hasil dari pembagian terbalik."
+      }
+    },
+    "3": {
+      "why": "Kandungan klorin dan aditif membuat PVC sulit diproses dengan daur ulang biasa.",
+      "wrong": {
+        "a": "PVC tidak meleleh pada suhu kamar.",
+        "b": "PVC adalah plastik, bukan bubur kayu.",
+        "d": "Kemampuan mengapung tidak memengaruhi kesulitan daur ulang."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti η dalam persamaan efisiensi?",
+      "options": [
+        "Total energi",
+        "Efisiensi",
+        "Gaya masukan",
+        "Massa"
+      ],
+      "answer": 1,
+      "explanation": "η melambangkan efisiensi."
+    },
+    {
+      "question": "Jika Ein adalah 100 J dan Eout adalah 85 J, berapa efisiensinya?",
+      "options": [
+        "85%",
+        "15%",
+        "100%",
+        "1,17%"
+      ],
+      "answer": 0,
+      "explanation": "85 dibagi 100 dikali 100% adalah 85%."
+    },
+    {
+      "question": "Mengapa PVC sulit didaur ulang secara konvensional?",
+      "options": [
+        "Meleleh terlalu mudah",
+        "Terbuat dari kayu",
+        "Mengandung klorin dan aditif",
+        "Mengapung di air"
+      ],
+      "answer": 2,
+      "explanation": "Klorin dan aditif kimia menghambat daur ulang tradisional."
+    },
+    {
+      "question": "Untuk apa polialfaolefin digunakan?",
+      "options": [
+        "Membangun dinding",
+        "Oli mesin sintetis dan pelumas",
+        "Membuat kertas",
+        "Menanam tanaman"
+      ],
+      "answer": 1,
+      "explanation": "Ini adalah bahan utama dalam oli mesin sintetis."
+    },
+    {
+      "question": "Apa yang dimaksud dengan Eout?",
+      "options": [
+        "Energi masuk",
+        "Energi berguna keluar",
+        "Total massa",
+        "Perubahan suhu"
+      ],
+      "answer": 1,
+      "explanation": "Eout adalah energi keluaran berguna."
+    },
+    {
+      "question": "Efisiensi yang lebih tinggi berarti...",
+      "options": [
+        "lebih banyak limbah",
+        "lebih sedikit limbah dan penggunaan sumber daya yang lebih baik",
+        "suhu lebih tinggi",
+        "gesekan lebih besar"
+      ],
+      "answer": 1,
+      "explanation": "Efisiensi lebih tinggi berarti lebih sedikit limbah."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "cangkir terisolasi dengan air hangat",
+      "pemeriksaan suhu atau termometer seiring waktu",
+      "perhitungan perbedaan suhu"
+    ],
+    "safety": [
+      "tanpa nyala api, tanpa ketel, tanpa listrik utama",
+      "hanya tangan di dalam foto"
+    ],
+    "pass_if": "Foto menunjukkan pemeriksaan suhu dan siswa menghitung retensi panas."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#16 · 2 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 16 · 2026-12-02",
+  "cover.title": "Mengubah limbah plastik jadi oli",
+  "cover.subtitle": "Polivinil klorida adalah salah satu plastik paling sulit didaur ulang. Temukan bagaimana ilmuwan mengubahnya menjadi pelumas berkualitas tinggi.",
+  "cover.image_caption": "Foto arsip · waste",
+  "cover.news_date": "Berita: 27 Nov 2026",
+  "cover.place": "Blacksburg, VA, AS",
+  "cover.topic": "Limbah dan daur ulang",
+  "cover.subject": "Fisika · Efisiensi",
+  "quest.1.desc": "Baca tentang daur ulang plastik",
+  "quest.2.desc": "Gunakan η = Eout ÷ Ein × 100%",
+  "quest.3.desc": "Kuis, lab mini, dan lencana",
+  "cover.read_time": "12 mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Polivinil klorida mengandung klorin dan aditif, menjadikannya salah satu plastik paling tangguh untuk didaur ulang.",
+  "story.title": "Memberi plastik keras kesempatan kedua",
+  "story.lead": "Ilmuwan mengumumkan terobosan dalam mengubah plastik yang sulit didaur ulang menjadi pelumas industri yang berguna [1]. Proses kimia baru ini mengubah limbah plastik buangan menjadi sumber daya berharga [2].",
+  "story.image_caption": "Foto arsip · Plastic pollution",
+  "story.image_credit": "Mandeiya flower / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "158",
+  "stat.2.value": "3",
+  "stat.3.value": "85",
+  "stat.1.label": "derajat Fahrenheit suhu pemanasan",
+  "stat.2.label": "jam waktu reaksi pemanasan",
+  "stat.3.label": "persen efisiensi konversi",
+  "story.body_1": "Polivinil klorida, dikenal sebagai PVC, banyak digunakan pada pipa ledeng, kusen jendela, dan kartu kredit. Karena kandungan klorin dan aditif kimianya, bahan ini menolak metode daur ulang tradisional [1]. Limbah PVC sering berakhir di tempat pembuangan atau mencemari lingkungan.",
+  "story.body_2": "Peneliti di Virginia Tech mengembangkan metode kimia menggunakan pelarut, aluminium triklorida, dan alfa-olefin. Dengan memanaskan campuran tersebut, mereka berhasil mengubah limbah PVC tangguh menjadi polialfaolefin, bahan utama oli mesin dan pelumas berkinerja tinggi [2].",
+  "timeline.1.date": "Pengumpulan",
+  "timeline.2.date": "Reaksi",
+  "timeline.3.date": "Peningkatan",
+  "timeline.1.text": "Limbah plastik PVC seperti pipa lama dikumpulkan dan dipilah.",
+  "timeline.2.text": "Plastik dicampur pelarut dan dipanaskan selama tiga jam.",
+  "timeline.3.text": "Minyak pelumas berkinerja tinggi berhasil diproduksi.",
+  "physics.title": "Efisiensi dalam energi dan konversi",
+  "physics.body_1": "Setiap kali energi atau bahan diubah dari satu bentuk ke bentuk lain, sebagian energi atau bahan selalu hilang sebagai panas atau limbah. Efisiensi memberi tahu kita berapa banyak hasil berguna yang kita dapatkan dibandingkan dengan apa yang kita masukkan.",
+  "physics.body_2": "Efisiensi dihitung sebagai energi berguna keluar dibagi total energi masuk, dikalikan 100%. Efisiensi yang lebih tinggi berarti lebih sedikit limbah dan penggunaan sumber daya yang lebih baik.",
+  "physics.equation": "η = Eout ÷ Ein × 100%",
+  "physics.equation_name": "Persamaan efisiensi",
+  "legend.1.symbol": "η",
+  "legend.1.meaning": "efisiensi",
+  "legend.1.unit": "%",
+  "legend.2.symbol": "Eout",
+  "legend.2.meaning": "energi berguna keluar",
+  "legend.2.unit": "joule (J)",
+  "legend.3.symbol": "Ein",
+  "legend.3.meaning": "energi masuk",
+  "legend.3.unit": "joule (J)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kami mengasumsikan kondisi pengukuran ideal dan memperhitungkan semua energi masuk dan keluar.",
+  "example.step_1": "Ein = 100 J, Eout = 85 J",
+  "example.step_2": "η = 85 ÷ 100 × 100%",
+  "example.step_3": "Kalikan dan bagi: η = 85%",
+  "example.result": "η = 85%",
+  "table.h1": "Proses",
+  "table.h2": "Ein (J)",
+  "table.h3": "Eout (J)",
+  "table.r1c1": "Peningkatan kimia",
+  "table.r1c2": "100",
+  "table.r1c3": "85",
+  "table.r2c1": "Daur ulang tradisional",
+  "table.r2c2": "100",
+  "table.r2c3": "40",
+  "table.r3c1": "Peleburan dasar",
+  "table.r3c2": "100",
+  "table.r3c3": "20",
+  "table.note": "Peningkatan lebih efisien dari metode lama.",
+  "graph.title": "Perbandingan efisiensi konversi",
+  "graph.1.label": "Kimia",
+  "graph.2.label": "Trad",
+  "graph.3.label": "Leleh",
+  "graph.1.value": "85%",
+  "graph.2.value": "40%",
+  "graph.3.value": "20%",
+  "graph.note": "Peningkatan mengubah lebih banyak masukan menjadi produk berguna.",
+  "physics.tip": "Efisiensi lebih tinggi berarti lebih sedikit limbah dan penggunaan energi serta bahan yang lebih cerdas.",
+  "mission.title": "Misi peningkatan plastik",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Apa arti η dalam persamaan efisiensi?",
+  "quiz.1.a": "Total energi",
+  "quiz.1.b": "Efisiensi",
+  "quiz.1.c": "Gaya masukan",
+  "quiz.1.d": "Massa",
+  "quiz.2.question": "Jika Ein adalah 100 J dan Eout adalah 85 J, berapa efisiensinya?",
+  "quiz.2.a": "85%",
+  "quiz.2.b": "15%",
+  "quiz.2.c": "100%",
+  "quiz.2.d": "1,17%",
+  "quiz.3.question": "Mengapa PVC sulit didaur ulang secara konvensional?",
+  "quiz.3.a": "Meleleh pada suhu kamar",
+  "quiz.3.b": "Terbuat dari bubur kayu",
+  "quiz.3.c": "Mengandung klorin dan aditif",
+  "quiz.3.d": "Mudah mengapung di air",
+  "lab.title": "Uji perpindahan panas",
+  "lab.step_1": "Tuang air hangat ke cangkir dan ukur penurunan suhu selama 15 menit.",
+  "lab.step_2": "Bandingkan suhu akhir dengan suhu awal.",
+  "lab.step_3": "Hitung seberapa baik panas tertahan di dalam cangkir.",
+  "lab.question": "Berapa banyak energi panas yang tertahan di dalam cangkir?",
+  "badge.name": "Ahli Daur Ulang",
+  "badge.text": "Kamu belajar efisiensi peningkatan sumber daya.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Peningkatan",
+  "glossary.2.term": "Efisiensi",
+  "glossary.3.term": "Polialfaolefin",
+  "glossary.1.def": "Mengubah bahan limbah menjadi produk baru bernilai lebih tinggi.",
+  "glossary.2.def": "Rasio hasil berguna terhadap total masukan.",
+  "glossary.3.def": "Minyak sintetis yang digunakan dalam pelumas berkinerja tinggi.",
+  "label.sources": "Sumber",
+  "source.1": "[1] ScienceDaily, Scientists turn hard-to-recycle plastic into oil, 27 Nov 2026",
+  "source.2": "[2] Nature, Upcycling of polyvinyl chloride into polyalphaolefin lubricants, 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Sampul: Ilustrasi oleh ELIOS. Gambar lain: Ilustrasi oleh ELIOS.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu"
+}
