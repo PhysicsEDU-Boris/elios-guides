@@ -1,0 +1,350 @@
+{
+  "_example": false,
+  "_issue": "16",
+  "_slug": "aceh-sumatra-landslide-risks-newton-second-law",
+  "_theme": "water",
+  "_formula": "newton-second-law",
+  "_keywords": [
+    "landslide",
+    "longsor",
+    "bnpb",
+    "sumatra",
+    "aceh",
+    "water",
+    "pressure"
+  ],
+  "_date": "2026-12-04",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA News",
+      "title": "BNPB warns Aceh, N Sumatra of peak December landslide risks",
+      "date": "2026-12-03",
+      "url": "https://en.antaranews.com/news/447283/bnpb-warns-aceh-n-sumatra-of-peak-december-landslide-risks",
+      "primary": true
+    },
+    {
+      "n": 2,
+      "publisher": "USGS",
+      "title": "Landslide Hazards Overview and Science",
+      "date": "2026-01-01",
+      "url": "https://www.usgs.gov/natural-hazards/landslide-hazards",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Landslide_on_Kentucky_Route_8.jpg",
+      "license": "CC0",
+      "credit": "CaseGrillot / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Nefyn_marine_landslide_-_coastal_erosion_as_a_result_of_Climate_Change_-_Wales_19_April_2021_16.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "ClwydianRanger / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 4900,
+  "_graph.2.raw": 9800,
+  "_graph.3.raw": 14700,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Water adds massive weight and gravitational force to soil on steep slopes.",
+      "wrong": {
+        "a": "Dry soil is less prone to sudden heavy mass failure.",
+        "c": "Cold temperatures do not directly increase slope force.",
+        "d": "Wind affects trees but not deep soil mass."
+      }
+    },
+    "2": {
+      "why": "In F = m × a, m stands for mass.",
+      "wrong": {
+        "b": "Motion is not represented by m.",
+        "c": "Moisture is not represented by m.",
+        "d": "Momentum is not m."
+      }
+    },
+    "3": {
+      "why": "Avoiding steep slope cutting and monitoring cracks prevents landslide disasters.",
+      "wrong": {
+        "a": "Cutting slopes makes them steeper and more unstable.",
+        "b": "Ignoring soil cracks delays safe evacuation.",
+        "d": "Building heavy homes near cliffs increases risk."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does m stand for in F = m × a?",
+      "options": [
+        "Mass",
+        "Motion",
+        "Moisture",
+        "Momentum"
+      ],
+      "answer": 0,
+      "explanation": "m stands for mass in kilograms (kg)."
+    },
+    {
+      "question": "Why does heavy December rainfall trigger landslides?",
+      "options": [
+        "Water adds weight and increases force",
+        "Rain cools the rocks",
+        "Water makes soil magnetic",
+        "Rain stops gravity"
+      ],
+      "answer": 0,
+      "explanation": "Rainwater saturates soil, raising mass and gravitational force."
+    },
+    {
+      "question": "What is the unit of force F?",
+      "options": [
+        "Newton",
+        "Joule",
+        "Pascal",
+        "Watt"
+      ],
+      "answer": 0,
+      "explanation": "Force is measured in newtons (N)."
+    },
+    {
+      "question": "If you double the soil mass m, the force...",
+      "options": [
+        "halves",
+        "stays the same",
+        "doubles",
+        "quadruples"
+      ],
+      "answer": 2,
+      "explanation": "Force is directly proportional to mass m."
+    },
+    {
+      "question": "What is acceleration a approximately on Earth?",
+      "options": [
+        "1.5 m/s²",
+        "9.8 m/s²",
+        "50 m/s²",
+        "300 m/s²"
+      ],
+      "answer": 1,
+      "explanation": "Gravitational acceleration a is about 9.8 m/s²."
+    },
+    {
+      "question": "Which agency issued the December landslide warning in Indonesia?",
+      "options": [
+        "BMKG",
+        "BNPB",
+        "NASA",
+        "WMO"
+      ],
+      "answer": 1,
+      "explanation": "BNPB issued the landslide warning for Aceh and North Sumatra."
+    },
+    {
+      "question": "An early warning sign of a landslide is...",
+      "options": [
+        "ground cracks and tilting trees",
+        "clear blue skies",
+        "strong cold winds",
+        "dry spring water"
+      ],
+      "answer": 0,
+      "explanation": "Ground cracks and tilting trees show soil movement."
+    },
+    {
+      "question": "What does a represent in Newton's second law?",
+      "options": [
+        "Acceleration",
+        "Area",
+        "Angle",
+        "Altitude"
+      ],
+      "answer": 0,
+      "explanation": "a is acceleration in m/s²."
+    },
+    {
+      "question": "Saturated soil mass can exert huge...",
+      "options": [
+        "magnetic pull",
+        "downward force",
+        "sound waves",
+        "electric current"
+      ],
+      "answer": 1,
+      "explanation": "Heavy saturated soil creates massive downward sliding force."
+    },
+    {
+      "question": "What should residents do near steep slopes during prolonged rain?",
+      "options": [
+        "Ignore it",
+        "Cut more slope",
+        "Avoid area and monitor cracks",
+        "Build a campfire"
+      ],
+      "answer": 2,
+      "explanation": "Staying away from unstable slopes and monitoring signs saves lives."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a tray with dry soil or sand",
+      "adding water to observe soil sliding",
+      "hands showing the model safely"
+    ],
+    "safety": [
+      "no flame, no chemicals, no mains electricity",
+      "only hands in the photo"
+    ],
+    "pass_if": "The photos show how adding water to soil increases sliding force."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#16 · 4 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 16 · 2026",
+  "cover.title": "Landslide risks & soil force",
+  "cover.subtitle": "Heavy December rains test hill slopes in Aceh and North Sumatra. Discover how mass and gravity create powerful sliding forces.",
+  "cover.image_caption": "Archive photo · water",
+  "cover.news_date": "News: 3 Dec 2026",
+  "cover.place": "Aceh & N Sumatra, ID",
+  "cover.topic": "Water and landslides",
+  "cover.subject": "Physics · Force",
+  "quest.1.desc": "Read BNPB landslide warnings",
+  "quest.2.desc": "Use F = m × a",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Rain-soaked soil adds massive weight, increasing gravitational force that pushes slopes to slide.",
+  "story.title": "Peak December landslide risks",
+  "story.lead": "Indonesia's National Disaster Mitigation Agency (BNPB) urged residents in Aceh and North Sumatra to stay alert as peak December rainfall raises landslide risks [1].",
+  "story.image_caption": "Archive photo · Nefyn marine landslide coastal erosion as a result of Climate Change Wales April",
+  "story.image_credit": "ClwydianRanger / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "322",
+  "stat.2.value": "224",
+  "stat.3.value": "61",
+  "stat.1.label": "subdistricts vulnerable in North Sumatra",
+  "stat.2.label": "subdistricts vulnerable in Aceh",
+  "stat.3.label": "fatalities in North Sumatra between 2021 and 2025",
+  "story.body_1": "Geological assessments show that hundreds of subdistricts across North Sumatra and Aceh face moderate-to-high risks of ground movement and flash floods [1]. Heavy monsoon rains saturate sloping terrain, adding massive weight and downward force underground [2].",
+  "story.body_2": "Authorities advise communities to avoid cutting steep slopes and to watch for early warning signs such as ground cracks, tilting trees, and sudden muddy spring water [1].",
+  "timeline.1.date": "Rainfall",
+  "timeline.2.date": "Saturation",
+  "timeline.3.date": "Slide",
+  "timeline.1.text": "Heavy December monsoon rains pour onto steep mountain slopes.",
+  "timeline.2.text": "Water saturates soil layers, greatly increasing total mass.",
+  "timeline.3.text": "Mass and gravity create strong sliding forces leading to landslides.",
+  "physics.title": "Mass, acceleration and force",
+  "physics.body_1": "When rain soaks into soil, water fills tiny gaps and adds massive weight. Gravity accelerates this heavy mass downward along the slope.",
+  "physics.body_2": "Force depends on mass and acceleration (F = m × a). More mass or steeper slope acceleration produces greater sliding force.",
+  "physics.equation": "F = m × a",
+  "physics.equation_name": "Newton's second law",
+  "legend.1.symbol": "F",
+  "legend.1.meaning": "net force",
+  "legend.1.unit": "newton (N)",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "mass",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "a",
+  "legend.3.meaning": "acceleration",
+  "legend.3.unit": "m/s²",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We assume a sliding soil mass of 1,000 kg and acceleration of 9.8 m/s².",
+  "example.step_1": "m = 1,000 kg, a = 9.8 m/s²",
+  "example.step_2": "F = 1,000 × 9.8",
+  "example.step_3": "Multiply: F = 9,800 N",
+  "example.result": "F = 9,800 N",
+  "table.h1": "Mass m",
+  "table.h2": "Accel a",
+  "table.h3": "Force F",
+  "table.r1c1": "500",
+  "table.r1c2": "9.8",
+  "table.r1c3": "4,900 N",
+  "table.r2c1": "1,000",
+  "table.r2c2": "9.8",
+  "table.r2c3": "9,800 N",
+  "table.r3c1": "1,500",
+  "table.r3c2": "9.8",
+  "table.r3c3": "14,700 N",
+  "table.note": "Force grows directly with sliding soil mass.",
+  "graph.title": "Force rise with soil mass",
+  "graph.1.label": "500 kg",
+  "graph.2.label": "1,000 kg",
+  "graph.3.label": "1,500 kg",
+  "graph.1.value": "4,900 N",
+  "graph.2.value": "9,800 N",
+  "graph.3.value": "14,700 N",
+  "graph.note": "Force doubles as soil mass doubles from 500 kg to 1,000 kg.",
+  "physics.tip": "Heavier soil mass and steeper slopes produce massive downward forces during rain.",
+  "mission.title": "Landslide safety mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "Why do heavy rains increase landslide force on steep slopes?",
+  "quiz.1.a": "Rain cools the rocks",
+  "quiz.1.b": "Water adds mass and force",
+  "quiz.1.c": "Rain makes soil magnetic",
+  "quiz.1.d": "Water stops gravity",
+  "quiz.2.question": "In F = m × a, what does m stand for?",
+  "quiz.2.a": "Mass",
+  "quiz.2.b": "Motion",
+  "quiz.2.c": "Moisture",
+  "quiz.2.d": "Momentum",
+  "quiz.3.question": "Which action helps prevent landslide disasters?",
+  "quiz.3.a": "Cutting steep slopes",
+  "quiz.3.b": "Ignoring soil cracks",
+  "quiz.3.c": "Monitor cracks & avoid cuts",
+  "quiz.3.d": "Build homes on cliffs",
+  "lab.title": "Slope model with water and soil",
+  "lab.step_1": "Build a small soil slope in a tray or container.",
+  "lab.step_2": "Pour water slowly to soak the soil slope.",
+  "lab.step_3": "Observe how wet soil slumps or slides down.",
+  "lab.question": "Why did adding water cause the soil to slide down?",
+  "badge.name": "Slope Watcher",
+  "badge.text": "You mastered landslide physics and safety.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Landslide",
+  "glossary.2.term": "Force",
+  "glossary.3.term": "Mass",
+  "glossary.1.def": "Downward movement of soil and rock on a slope.",
+  "glossary.2.def": "A push or pull acting on an object (F = m × a).",
+  "glossary.3.def": "The amount of matter in an object, measured in kg.",
+  "label.sources": "Sources",
+  "source.1": "[1] ANTARA News, BNPB warns Aceh, N Sumatra of peak December landslide risks, 3 Dec 2026",
+  "source.2": "[2] USGS, Landslide Hazards Overview and Science, 1 Jan 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Cover and pictures: Illustration by ELIOS."
+}
