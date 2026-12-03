@@ -1,0 +1,363 @@
+{
+  "_example": false,
+  "_issue": "16",
+  "_slug": "aceh-sumatra-landslide-risks-newton-second-law",
+  "_theme": "water",
+  "_formula": "newton-second-law",
+  "_keywords": [
+    "longsor",
+    "bnpb",
+    "sumatera",
+    "aceh",
+    "air",
+    "gaya",
+    "tanah"
+  ],
+  "_date": "2026-12-04",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA News",
+      "title": "BNPB warns Aceh, N Sumatra of peak December landslide risks",
+      "date": "2026-12-03",
+      "url": "https://en.antaranews.com/news/447283/bnpb-warns-aceh-n-sumatra-of-peak-december-landslide-risks",
+      "primary": true
+    },
+    {
+      "n": 2,
+      "publisher": "USGS",
+      "title": "Landslide Hazards Overview and Science",
+      "date": "2026-01-01",
+      "url": "https://www.usgs.gov/natural-hazards/landslide-hazards",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Landslide_on_Kentucky_Route_8.jpg",
+      "license": "CC0",
+      "credit": "CaseGrillot / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Nefyn_marine_landslide_-_coastal_erosion_as_a_result_of_Climate_Change_-_Wales_19_April_2021_16.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "ClwydianRanger / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 4900,
+  "_graph.2.raw": 9800,
+  "_graph.3.raw": 14700,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Air menambah berat besar dan gaya gravitasi pada tanah di lereng curam.",
+      "wrong": {
+        "a": "Tanah kering lebih stabil dan jarang runtuh mendadak.",
+        "c": "Suhu dingin tidak langsung menaikkan gaya lereng.",
+        "d": "Angin mempengaruhi pohon tetapi bukan massa tanah."
+      }
+    },
+    "2": {
+      "why": "Dalam F = m × a, m adalah lambang massa.",
+      "wrong": {
+        "b": "Gerakan bukan dilambangkan oleh m.",
+        "c": "Kelembapan bukan dilambangkan oleh m.",
+        "d": "Momentum bukan m."
+      }
+    },
+    "3": {
+      "why": "Menghindari pemotongan lereng curam dan memantau retakan mencegah longsor.",
+      "wrong": {
+        "a": "Memotong lereng membuatnya semakin curam dan tidak stabil.",
+        "b": "Mengabaikan retakan menunda evakuasi aman.",
+        "d": "Membangun rumah di tebing rawan memperbesar risiko."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti lambang m dalam persamaan F = m × a?",
+      "options": [
+        "Massa",
+        "Gerakan",
+        "Kelembapan",
+        "Momentum"
+      ],
+      "answer": 0,
+      "explanation": "m adalah lambang massa dalam satuan kilogram (kg)."
+    },
+    {
+      "question": "Mengapa hujan lebat Desember memicu longsor?",
+      "options": [
+        "Air menambah berat dan gaya",
+        "Hujan mendinginkan batu",
+        "Air membuat tanah magnet",
+        "Hujan menghentikan gravitasi"
+      ],
+      "answer": 0,
+      "explanation": "Air hujan menjenuhkan tanah, menaikkan massa dan gaya gravitasi."
+    },
+    {
+      "question": "Berapakah satuan untuk gaya F?",
+      "options": [
+        "Newton",
+        "Joule",
+        "Pascal",
+        "Watt"
+      ],
+      "answer": 0,
+      "explanation": "Gaya diukur dalam satuan newton (N)."
+    },
+    {
+      "question": "Jika massa tanah m berlipat ganda, gayanya...",
+      "options": [
+        "setengahnya",
+        "tetap sama",
+        "menjadi dua kali lipat",
+        "menjadi empat kali lipat"
+      ],
+      "answer": 2,
+      "explanation": "Gaya berbanding lurus dengan massa m."
+    },
+    {
+      "question": "Berapakah nilai percepatan a di Bumi?",
+      "options": [
+        "1,5 m/s²",
+        "9,8 m/s²",
+        "50 m/s²",
+        "300 m/s²"
+      ],
+      "answer": 1,
+      "explanation": "Percepatan gravitasi a bernilai sekitar 9,8 m/s²."
+    },
+    {
+      "question": "Lembaga manakah yang mengeluarkan peringatan longsor di Aceh dan Sumatra Utara?",
+      "options": [
+        "BMKG",
+        "BNPB",
+        "NASA",
+        "WMO"
+      ],
+      "answer": 1,
+      "explanation": "BNPB mengeluarkan peringatan dini longsor untuk Aceh dan Sumatra Utara."
+    },
+    {
+      "question": "Salah satu tanda awal terjadinya tanah longsor adalah...",
+      "options": [
+        "retakan tanah dan pohon miring",
+        "langit cerah berawan",
+        "angin kencang dingin",
+        "mata air yang mengering"
+      ],
+      "answer": 0,
+      "explanation": "Retakan tanah dan pohon miring menunjukkan pergerakan tanah."
+    },
+    {
+      "question": "Apa arti lambang a dalam hukum kedua Newton?",
+      "options": [
+        "Percepatan",
+        "Luas",
+        "Sudut",
+        "Ketinggian"
+      ],
+      "answer": 0,
+      "explanation": "a adalah percepatan dalam satuan m/s²."
+    },
+    {
+      "question": "Massa tanah jenuh air dapat menghasilkan...",
+      "options": [
+        "tarikan magnet",
+        "gaya turun besar",
+        "gelombang bunyi",
+        "arus listrik"
+      ],
+      "answer": 1,
+      "explanation": "Tanah jenuh yang berat menciptakan gaya dorong turun yang besar."
+    },
+    {
+      "question": "Apa yang harus dilakukan warga di dekat lereng saat hujan panjang?",
+      "options": [
+        "Mengabaikannya",
+        "Memotong tebing",
+        "Jauhi area & pantau retak",
+        "Membuat unggun api"
+      ],
+      "answer": 2,
+      "explanation": "Menjauhi lereng tidak stabil dan memantau tanda bahaya menyelamatkan jiwa."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "wadah berisi tanah atau pasir",
+      "menambahkan air untuk melihat pergerakan tanah",
+      "tangan menunjukkan model dengan aman"
+    ],
+    "safety": [
+      "tanpa nyala api, tanpa bahan kimia, tanpa listrik",
+      "hanya tangan dalam foto"
+    ],
+    "pass_if": "Foto menunjukkan bagaimana penambahan air pada tanah menaikkan gaya longsor."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#16 · 4 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 16 · 2026",
+  "cover.title": "Risiko longsor & gaya tanah",
+  "cover.subtitle": "Hujan deras Desember menguji lereng di Aceh dan Sumatra Utara. Pelajari bagaimana massa dan gravitasi menciptakan gaya dorong kuat.",
+  "cover.image_caption": "Foto arsip · water",
+  "cover.news_date": "Berita: 3 Des 2026",
+  "cover.place": "Aceh & N Sumatra, ID",
+  "cover.topic": "Air dan tanah longsor",
+  "cover.subject": "Fisika · Gaya",
+  "quest.1.desc": "Baca peringatan longsor BNPB",
+  "quest.2.desc": "Gunakan F = m × a",
+  "quest.3.desc": "Kuis, lab mini, dan lencana",
+  "cover.read_time": "12 menit baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Tanah jenuh hujan menambah berat besar, menaikkan gaya gravitasi yang mendorong lereng runtuh.",
+  "story.title": "Puncak risiko longsor Desember",
+  "story.lead": "Badan Nasional Penanggulangan Bencana (BNPB) mengimbau warga di Aceh dan Sumatra Utara untuk waspada seiring puncak curah hujan Desember yang menaikkan risiko longsor [1].",
+  "story.image_caption": "Foto arsip · Nefyn marine landslide coastal erosion as a result of Climate Change Wales April",
+  "story.image_credit": "ClwydianRanger / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "322",
+  "stat.2.value": "224",
+  "stat.3.value": "61",
+  "stat.1.label": "kecamatan rawan di Sumatra Utara",
+  "stat.2.label": "kecamatan rawan di Aceh",
+  "stat.3.label": "korban jiwa di Sumatra Utara tahun 2021–2025",
+  "story.body_1": "Kajian geologi menunjukkan ratusan kecamatan di Sumatra Utara dan Aceh menghadapi potensi pergerakan tanah dan banjir bandang dengan kerawanan sedang hingga tinggi [1]. Hujan monsun yang lebat menjenuhkan tanah di lereng, menambah beban dan gaya dorong ke bawah [2].",
+  "story.body_2": "Pihak berwenang menyarankan masyarakat menghindari pemotongan lereng curam serta memantau tanda awal seperti retakan tanah, pohon miring, dan mata air keruh [1].",
+  "timeline.1.date": "Hujan",
+  "timeline.2.date": "Jenuh",
+  "timeline.3.date": "Longsor",
+  "timeline.1.text": "Hujan monsun Desember turun lebat membasahi lereng pegunungan.",
+  "timeline.2.text": "Air meresap dan menjenuhkan tanah, menaikkan massa total.",
+  "timeline.3.text": "Massa dan gravitasi ciptakan gaya dorong kuat memicu longsor.",
+  "physics.title": "Massa, percepatan dan gaya",
+  "physics.body_1": "Saat air meresap ke tanah, air mengisi celah dan menambah berat besar. Gravitasi mempercepat massa berat ini ke arah bawah lereng.",
+  "physics.body_2": "Gaya bergantung pada massa dan percepatan (F = m × a). Massa lebih besar atau percepatan lereng lebih curam menghasilkan gaya lebih kuat.",
+  "physics.equation": "F = m × a",
+  "physics.equation_name": "Hukum kedua Newton",
+  "legend.1.symbol": "F",
+  "legend.1.meaning": "gaya neto",
+  "legend.1.unit": "newton (N)",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "massa",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "a",
+  "legend.3.meaning": "percepatan",
+  "legend.3.unit": "m/s²",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kita asumsikan massa tanah longsor 1.000 kg dan percepatan 9,8 m/s².",
+  "example.step_1": "m = 1.000 kg, a = 9,8 m/s²",
+  "example.step_2": "F = 1.000 × 9,8",
+  "example.step_3": "Kalikan: F = 9.800 N",
+  "example.result": "F = 9.800 N",
+  "table.h1": "Massa m",
+  "table.h2": "Percep a",
+  "table.h3": "Gaya F",
+  "table.r1c1": "500",
+  "table.r1c2": "9,8",
+  "table.r1c3": "4.900 N",
+  "table.r2c1": "1.000",
+  "table.r2c2": "9,8",
+  "table.r2c3": "9.800 N",
+  "table.r3c1": "1.500",
+  "table.r3c2": "9,8",
+  "table.r3c3": "14.700 N",
+  "table.note": "Gaya tumbuh seiring bertambahnya massa tanah longsor.",
+  "graph.title": "Kenaikan gaya terhadap massa tanah",
+  "graph.1.label": "500 kg",
+  "graph.2.label": "1.000 kg",
+  "graph.3.label": "1.500 kg",
+  "graph.1.value": "4.900 N",
+  "graph.2.value": "9.800 N",
+  "graph.3.value": "14.700 N",
+  "graph.note": "Gaya melipat dua saat massa tanah naik dari 500 kg ke 1.000 kg.",
+  "physics.tip": "Massa tanah lebih berat dan lereng curam menghasilkan gaya turun sangat besar saat hujan.",
+  "mission.title": "Misi siaga longsor",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Mengapa hujan lebat menaikkan gaya longsor di lereng curam?",
+  "quiz.1.a": "Hujan mendinginkan batu",
+  "quiz.1.b": "Air menambah massa & gaya",
+  "quiz.1.c": "Hujan membuat tanah magnet",
+  "quiz.1.d": "Air menghentikan gravitasi",
+  "quiz.2.question": "Dalam F = m × a, apakah arti m?",
+  "quiz.2.a": "Massa",
+  "quiz.2.b": "Gerakan",
+  "quiz.2.c": "Kelembapan",
+  "quiz.2.d": "Momentum",
+  "quiz.3.question": "Tindakan apa yang mencegah bencana tanah longsor?",
+  "quiz.3.a": "Memotong lereng curam",
+  "quiz.3.b": "Mengabaikan retakan",
+  "quiz.3.c": "Pantau retak & hindari potong",
+  "quiz.3.d": "Bangun rumah di tebing",
+  "lab.title": "Model lereng air dan tanah",
+  "lab.step_1": "Buat model lereng tanah di dalam wadah.",
+  "lab.step_2": "Tuang air perlahan untuk membasahi lereng tanah.",
+  "lab.step_3": "Amati bagaimana tanah basah merosot atau runtuh.",
+  "lab.question": "Mengapa penambahan air menyebabkan tanah merosot turun?",
+  "badge.name": "Pengamat Lereng",
+  "badge.text": "Anda menguasai fisika dan keselamatan longsor.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Tanah longsor",
+  "glossary.2.term": "Gaya",
+  "glossary.3.term": "Massa",
+  "glossary.1.def": "Pergerakan ke bawah tanah dan batuan pada lereng.",
+  "glossary.2.def": "Dorongan atau tarikan yang bekerja pada benda (F = m × a).",
+  "glossary.3.def": "Jumlah materi dalam suatu benda, diukur dalam kg.",
+  "label.sources": "Sumber",
+  "source.1": "[1] ANTARA News, BNPB warns Aceh, N Sumatra of peak December landslide risks, 3 Dec 2026",
+  "source.2": "[2] USGS, Landslide Hazards Overview and Science, 1 Jan 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Sampul dan gambar: Ilustrasi oleh ELIOS."
+}
