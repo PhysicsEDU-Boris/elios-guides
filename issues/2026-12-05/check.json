@@ -1,0 +1,51 @@
+[
+  {
+    "item": "Tropical Cyclone Bertrand Location",
+    "claim": "Tropical Cyclone Bertrand developed in the Indian Ocean southwest of Bengkulu.",
+    "source": "1",
+    "pass": true,
+    "note": "The source confirms the position as Indian Ocean southwest of Bengkulu province as of Friday."
+  },
+  {
+    "item": "Wave height warning",
+    "claim": "Tropical Cyclone Bertrand triggered potential sea waves of 1.25 to 2.5 meters in the waters west of Lampung.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 states the cyclone triggers potential sea waves of 1.25 to 2.5 meters in the waters west of Lampung."
+  },
+  {
+    "item": "Tropical Cyclone 92W location",
+    "claim": "Tropical Cyclone 92W formed in the Sulu Sea north of Kalimantan island.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 states the emergence of tropical cyclone 92W in the Sulu Sea, north of Kalimantan island."
+  },
+  {
+    "item": "Shallow water speed calculation",
+    "claim": "v = 4.95 m/s for a depth of 2.5 m using g = 9.8 m/s².",
+    "source": "calc",
+    "pass": true,
+    "note": "sqrt(9.8 * 2.5) = sqrt(24.5) ≈ 4.9497, rounded to 4.95."
+  },
+  {
+    "item": "Shallow water speed calculation",
+    "claim": "v = 3.50 m/s for a depth of 1.25 m using g = 9.8 m/s².",
+    "source": "calc",
+    "pass": true,
+    "note": "sqrt(9.8 * 1.25) = sqrt(12.25) = 3.5."
+  },
+  {
+    "item": "Shallow water speed calculation",
+    "claim": "v = 4.43 m/s for a depth of 2.0 m using g = 9.8 m/s².",
+    "source": "calc",
+    "pass": true,
+    "note": "sqrt(9.8 * 2.0) = sqrt(19.6) ≈ 4.427, rounded to 4.43."
+  },
+  {
+    "item": "Bilingual agreement",
+    "claim": "Indonesian labels use commas for decimals (e.g., 9,8).",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Verified across labels and example values."
+  }
+]
