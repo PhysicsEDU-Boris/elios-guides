@@ -1,6 +1,78 @@
 {
   "guides": [
     {
+      "revision": "c055820ed408fa59e64004f2e5e38f22cab8b34f67f6779953977a9df1cb295a",
+      "date": "2026-12-06",
+      "issue": "16",
+      "slug": "el-niino-ocean-heat-and-temperature",
+      "xp": 60,
+      "title": {
+        "en": "The strongest El Niño on record",
+        "id": "El Niño terkuat sepanjang sejarah"
+      },
+      "topic": {
+        "en": "Ocean Temperature",
+        "id": "Suhu Samudra"
+      },
+      "cover": {
+        "en": "issues/2026-12-06/elios-guide-16-el-niino-ocean-heat-and-temperature-cover-en.png",
+        "id": "issues/2026-12-06/elios-guide-16-el-niino-ocean-heat-and-temperature-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-12-06/elios-guide-16-el-niino-ocean-heat-and-temperature-en.pdf",
+        "id": "issues/2026-12-06/elios-guide-16-el-niino-ocean-heat-and-temperature-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-12-06/en.json",
+        "id": "issues/2026-12-06/id.json"
+      },
+      "schema": 2,
+      "theme": "heat",
+      "photo": {
+        "src": "issues/2026-12-06/photo.jpg",
+        "thumb": "issues/2026-12-06/photo-800.jpg",
+        "w": 2000,
+        "h": 1125,
+        "caption": {
+          "en": "Archive photo · heat",
+          "id": "Foto arsip · heat"
+        },
+        "credit": "Alisdare Hickson / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Tourists_Brave_the_Heat_at_the_London_Eye._%2855295739102%29.jpg"
+      },
+      "content_sha": {
+        "en": "3473fb479409951fded26f725740a6370b3d8dcdae687daf795e7cf1920eca4c",
+        "id": "eeeecb8570464cb6a11ec6b37f2e8b3fa9ec8740c2959f8d6549aa284012bc47"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "heat-energy",
+      "sources": [
+        "news.un.org/en/story/2026/12/1168922",
+        "wmo.int/topics/climate"
+      ],
+      "terms": [
+        "equatorial",
+        "heat",
+        "niino",
+        "niño",
+        "ocean",
+        "pacific",
+        "record",
+        "strongest",
+        "suhu",
+        "temperature",
+        "territory",
+        "uncharted"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "893133501ca3901db540a9e52ff891bd255a9337b292fcbb10b913ef46526a22",
       "date": "2026-11-29",
       "issue": "15",
@@ -957,5 +1029,5 @@
       }
     }
   ],
-  "updated": "2026-12-01T08:25:57+07:00"
+  "updated": "2026-12-06T08:45:29+07:00"
 }
