@@ -1,0 +1,375 @@
+{
+  "_example": false,
+  "_issue": "16",
+  "_slug": "el-niino-ocean-heat-and-temperature",
+  "_theme": "heat",
+  "_formula": "heat-energy",
+  "_keywords": [
+    "el niño",
+    "ocean",
+    "heat",
+    "temperature",
+    "suhu"
+  ],
+  "_date": "2026-12-06",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "UN News",
+      "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+      "date": "2026-12-03",
+      "url": "https://news.un.org/en/story/2026/12/1168922",
+      "primary": true
+    },
+    {
+      "n": 2,
+      "publisher": "WMO",
+      "title": "World Meteorological Organization",
+      "date": "2026-12-03",
+      "url": "https://wmo.int/topics/climate",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Tourists_Brave_the_Heat_at_the_London_Eye._%2855295739102%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Alisdare Hickson / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Charting_the_Exceptional%2C_Unexpected_Heat_of_2023_and_2024_%28153588%29.jpg",
+      "license": "Public domain",
+      "credit": "NASA Earth Observatory map and charts by Michala Garrison, based on data from th / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 14763000,
+  "_graph.2.raw": 31920000,
+  "_graph.3.raw": 10374000,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "El Niño membawa air yang sangat hangat ke Samudra Pasifik ekuator tengah dan timur.",
+      "wrong": {
+        "a": "Air dingin adalah La Niña.",
+        "c": "Badai salju tidak terjadi di pemanasan Pasifik ekuator.",
+        "d": "Es laut ditemukan di kutub."
+      }
+    },
+    "2": {
+      "why": "c menyatakan kalor jenis, menunjukkan berapa banyak energi yang dibutuhkan 1 kg untuk naik 1 °C.",
+      "wrong": {
+        "b": "Kecepatan arus bukan c.",
+        "c": "Celsius adalah satuan suhu.",
+        "d": "Massa jenis disimbolkan ρ."
+      }
+    },
+    "3": {
+      "why": "Air memiliki kalor jenis yang besar, sehingga menyimpan banyak energi panas sebelum suhunya naik.",
+      "wrong": {
+        "a": "Massa kecil akan cepat panas.",
+        "b": "Pembekuan tidak terkait penyerapan panas.",
+        "d": "Air menyerap banyak sinar matahari."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Pola cuaca apa yang membawa air hangat ke Pasifik ekuator?",
+      "options": [
+        "La Niña",
+        "El Niño",
+        "Muson",
+        "Topan"
+      ],
+      "answer": 1,
+      "explanation": "El Niño menyebabkan penumpukan air hangat di Pasifik ekuator."
+    },
+    {
+      "question": "Apa arti c dalam Q = m × c × ΔT?",
+      "options": [
+        "Kecepatan cahaya",
+        "Kalor jenis",
+        "Celsius",
+        "Kuat arus"
+      ],
+      "answer": 1,
+      "explanation": "c adalah kalor jenis."
+    },
+    {
+      "question": "Apa satuan energi panas Q?",
+      "options": [
+        "Watt",
+        "Newton",
+        "Joule",
+        "Kelvin"
+      ],
+      "answer": 2,
+      "explanation": "Energi Q diukur dalam joule (J)."
+    },
+    {
+      "question": "Jika massa m digandakan, energi Q yang dibutuhkan untuk ΔT yang sama…",
+      "options": [
+        "setengahnya",
+        "tetap sama",
+        "dua kali lipat",
+        "empat kali lipat"
+      ],
+      "answer": 2,
+      "explanation": "Q berbanding lurus dengan massa m."
+    },
+    {
+      "question": "Mengapa air menyimpan energi termal yang sangat besar?",
+      "options": [
+        "Memiliki kalor jenis yang tinggi",
+        "Air dalam keadaan es",
+        "Memantulkan semua cahaya",
+        "Massanya nol"
+      ],
+      "answer": 0,
+      "explanation": "Kalor jenis air yang besar membuatnya menyimpan banyak energi panas."
+    },
+    {
+      "question": "ΔT dalam persamaan kalor berarti…",
+      "options": [
+        "suhu akhir",
+        "perubahan suhu",
+        "selang waktu",
+        "kedalaman air"
+      ],
+      "answer": 1,
+      "explanation": "ΔT adalah perubahan suhu."
+    },
+    {
+      "question": "Ketika suhu permukaan laut meningkat, energi termal samudra…",
+      "options": [
+        "menurun",
+        "tetap nol",
+        "meningkat",
+        "hilang"
+      ],
+      "answer": 2,
+      "explanation": "Suhu yang lebih tinggi berarti lebih banyak energi termal tersimpan."
+    },
+    {
+      "question": "1 MJ (megajoule) setara dengan…",
+      "options": [
+        "1.000 J",
+        "10.000 J",
+        "1.000.000 J",
+        "1.000.000.000 J"
+      ],
+      "answer": 2,
+      "explanation": "Mega berarti satu juta."
+    },
+    {
+      "question": "WMO adalah singkatan dari…",
+      "options": [
+        "World Meteorological Organization",
+        "Water Management Office",
+        "World Mapping Organisation",
+        "Weather Movement Organization"
+      ],
+      "answer": 0,
+      "explanation": "WMO adalah Organisasi Meteorologi Dunia."
+    },
+    {
+      "question": "Satuan kalor jenis adalah…",
+      "options": [
+        "J/kg·°C",
+        "N/m",
+        "kg/m³",
+        "W/m²"
+      ],
+      "answer": 0,
+      "explanation": "c diukur dalam J/kg·°C."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "dua cangkir identik dengan air sama",
+      "menambahkan air hangat atau mengukur suhu",
+      "mengukur perubahan sebelum dan sesudah"
+    ],
+    "safety": [
+      "tanpa nyala api, tanpa listrik utama",
+      "hanya tangan dalam foto"
+    ],
+    "pass_if": "Foto menunjukkan pengukuran suhu air dan siswa menjelaskan perpindahan energi."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#16 · 6 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 16 · 2026",
+  "cover.title": "El Niño terkuat sepanjang sejarah",
+  "cover.subtitle": "Suhu permukaan laut di Pasifik melonjak ke tingkat rekor. Temukan bagaimana air samudra menyimpan energi panas yang besar.",
+  "cover.image_caption": "Foto arsip · heat",
+  "cover.news_date": "Berita: 3 Des 2026",
+  "cover.place": "Pasifik Ekuator",
+  "cover.topic": "Suhu Samudra",
+  "cover.subject": "Fisika · Energi kalor",
+  "quest.1.desc": "Baca tentang kehangatan rekor El Niño",
+  "quest.2.desc": "Gunakan Q = m×c×ΔT untuk panas samudra",
+  "quest.3.desc": "Kuis, lab mini, dan lencana",
+  "cover.read_time": "12 mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Menghangatkan 1.000 kg air laut sebesar 3,7 °C butuh 14.763.000 J (c = 3.990 J/kg·°C).",
+  "story.title": "Suhu samudra di wilayah baru",
+  "story.lead": "Organisasi Meteorologi Dunia memperingatkan bahwa El Niño terkuat sejak 1950 mendorong suhu global ke wilayah yang belum pernah terjadi sebelumnya [1]. Suhu permukaan laut melonjak tinggi [2].",
+  "story.image_caption": "Foto arsip · Charting the Exceptional, Unexpected Heat of and",
+  "story.image_credit": "NASA Earth Observatory map and charts by Michala Garrison, based on data from th / Wikimedia Commons, Public d",
+  "stat.1.value": "3,7 °C",
+  "stat.2.value": "8,0 °C",
+  "stat.3.value": "1950",
+  "stat.1.label": "suhu permukaan laut di atas normal",
+  "stat.2.label": "suhu bawah permukaan di atas rata-rata",
+  "stat.3.label": "pencatatan dimulai pada tahun ini",
+  "story.body_1": "El Niño adalah pola iklim di mana air hangat menumpuk di Samudra Pasifik ekuator tengah dan timur. Perairan permukaan diperkirakan rata-rata 3,7 °C di atas normal antara Desember dan Februari [1]. Di bawah permukaan, beberapa wilayah lebih hangat 8 °C di atas rata-rata [1].",
+  "story.body_2": "Pemanasan besar ini menyimpan energi termal dalam jumlah sangat besar di samudra. Hal ini memengaruhi cuaca di seluruh dunia, memicu krisis air bagi hampir 55.000 orang di Fiji dan ancaman pertanian di berbagai wilayah [1].",
+  "timeline.1.date": "Desember",
+  "timeline.2.date": "Februari",
+  "timeline.3.date": "Maret 2027",
+  "timeline.1.text": "Suhu permukaan laut melonjak di seluruh Pasifik ekuator.",
+  "timeline.2.text": "Puncak pemanasan mencapai 3,7 °C di atas tingkat normal.",
+  "timeline.3.text": "El Niño bertahan dengan probabilitas hampir 100% hingga musim semi.",
+  "physics.title": "Bagaimana air menyimpan energi panas",
+  "physics.body_1": "Saat Matahari dan angin hangat memanaskan samudra, air menyerap energi termal. Jumlah panas yang tersimpan bergantung pada massa air, kalor jenisnya, dan perubahan suhu.",
+  "physics.body_2": "Air laut memiliki kalor jenis yang tinggi, artinya air dapat menyerap energi yang sangat besar sebelum suhunya berubah. Persamaan Q = m × c × ΔT menunjukkan hubungan ini.",
+  "physics.equation": "Q = m × c × ΔT",
+  "physics.equation_name": "Persamaan energi kalor",
+  "legend.1.symbol": "Q",
+  "legend.1.meaning": "energi kalor",
+  "legend.1.unit": "joule (J)",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "massa",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "c",
+  "legend.3.meaning": "kalor jenis",
+  "legend.3.unit": "J/kg·°C",
+  "legend.4.symbol": "ΔT",
+  "legend.4.meaning": "perubahan suhu",
+  "legend.4.unit": "°C",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kami berasumsi pencampuran merata di lapisan air dan kalor jenis konstan.",
+  "example.step_1": "m = 1.000 kg, air, ΔT = 3,7 °C",
+  "example.step_2": "Q = 1.000 × 3.990 × 3,7",
+  "example.step_3": "Kalikan: Q = 14.763.000 J",
+  "example.result": "Q = 14.763.000 J",
+  "table.h1": "Kondisi",
+  "table.h2": "ΔT (°C)",
+  "table.h3": "Energi Kalor Q (J)",
+  "table.r1c1": "Puncak Permukaan",
+  "table.r1c2": "3,7",
+  "table.r1c3": "14.763.000",
+  "table.r2c1": "Bawah Permukaan",
+  "table.r2c2": "8,0",
+  "table.r2c3": "31.920.000",
+  "table.r3c1": "Puncak Lalu",
+  "table.r3c2": "2,6",
+  "table.r3c3": "10.374.000",
+  "table.note": "Dihitung untuk 1.000 kg air laut (c = 3.990 J/kg·°C).",
+  "graph.title": "Energi panas dalam 1.000 kg air laut",
+  "graph.1.label": "Permuka",
+  "graph.2.label": "Bawah",
+  "graph.3.label": "2015-16",
+  "graph.1.value": "14,76 MJ",
+  "graph.2.value": "31,92 MJ",
+  "graph.3.value": "10,37 MJ",
+  "graph.note": "Perubahan suhu yang lebih tinggi menyimpan lebih banyak energi panas di samudra.",
+  "physics.tip": "Kalor jenis yang besar berarti air menyimpan panas dalam jumlah besar tanpa mendidih.",
+  "mission.title": "Misi El Niño dan panas samudra",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Apa yang dibawa oleh El Niño ke Samudra Pasifik ekuator?",
+  "quiz.1.a": "Air yang sangat dingin",
+  "quiz.1.b": "Air permukaan laut hangat",
+  "quiz.1.c": "Badai salju lebat",
+  "quiz.1.d": "Es laut beku",
+  "quiz.2.question": "Dalam Q = m × c × ΔT, apa arti c?",
+  "quiz.2.a": "Kalor jenis",
+  "quiz.2.b": "Kecepatan arus",
+  "quiz.2.c": "Skala Celsius",
+  "quiz.2.d": "Massa jenis air",
+  "quiz.3.question": "Mengapa air butuh banyak energi untuk menjadi hangat?",
+  "quiz.3.a": "Massanya sangat kecil",
+  "quiz.3.b": "Air mudah membeku",
+  "quiz.3.c": "Kalor jenisnya sangat tinggi",
+  "quiz.3.d": "Tidak menyerap cahaya matahari",
+  "lab.title": "Uji air hangat di rumah",
+  "lab.step_1": "Isi dua cangkir identik dengan jumlah air suhu ruang yang sama.",
+  "lab.step_2": "Tambah air hangat ke cangkir A dan air dingin ke cangkir B, lalu ukur suhunya.",
+  "lab.step_3": "Bandingkan berapa banyak energi termal yang ditambahkan atau dikurangi.",
+  "lab.question": "Cangkir mana yang menyimpan energi panas lebih banyak? Jelaskan dengan Q = m × c × ΔT.",
+  "badge.name": "Ahli Panas Samudra",
+  "badge.text": "Kamu menguasai bagaimana El Niño menyimpan panas di samudra.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "El Niño",
+  "glossary.2.term": "Energi termal",
+  "glossary.3.term": "Kalor jenis",
+  "glossary.1.def": "Pola iklim dengan air samudra yang luar biasa hangat di Pasifik.",
+  "glossary.2.def": "Energi yang berasal dari panas di dalam suatu zat.",
+  "glossary.3.def": "Energi yang dibutuhkan untuk menghangatkan 1 kg zat sebesar 1 °C.",
+  "label.sources": "Sumber",
+  "source.1": "[1] UN News, Strongest El Niño on record pushes temperatures into uncharted territory, UN warns, 3 Des 2026",
+  "source.2": "[2] WMO, World Meteorological Organization, 3 Des 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Sampul: Ilustrasi oleh ELIOS. Gambar lain: Ilustrasi oleh ELIOS.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu"
+}
