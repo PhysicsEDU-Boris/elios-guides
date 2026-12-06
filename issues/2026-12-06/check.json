@@ -1,0 +1,58 @@
+[
+  {
+    "item": "El Niño intensity",
+    "claim": "The current El Niño is the strongest on record since measurements began in 1950.",
+    "source": "1",
+    "pass": true,
+    "note": "UN News and WMO confirm this El Niño is the strongest since 1950."
+  },
+  {
+    "item": "Surface temperature forecast",
+    "claim": "Sea surface temperatures in the central equatorial Pacific are forecast to be 3.7 °C above normal.",
+    "source": "1",
+    "pass": true,
+    "note": "The UN News source explicitly cites 3.7 °C as the forecast peak."
+  },
+  {
+    "item": "Subsurface temperature",
+    "claim": "Some parts of the equatorial Pacific are more than 8 °C warmer than average beneath the surface.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 states temperatures in parts of the equatorial Pacific are more than 8 °C above average."
+  },
+  {
+    "item": "Heat energy calculation",
+    "claim": "For 1,000 kg of sea water with a specific heat capacity of 3,990 J/kg·°C, a 3.7 °C rise requires 14,763,000 J.",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation: 1,000 * 3,990 * 3.7 = 14,763,000."
+  },
+  {
+    "item": "Fiji water shortage",
+    "claim": "Nearly 55,000 people were reported to be affected by water shortages in Fiji as of 20 November.",
+    "source": "1",
+    "pass": true,
+    "note": "Verified by UN News reporting dated 3 December 2026."
+  },
+  {
+    "item": "Quiz Answer 1 (English)",
+    "claim": "El Niño brings unusually warm water to the central and eastern equatorial Pacific.",
+    "source": "1",
+    "pass": true,
+    "note": "Confirmed by source 1 describing El Niño as characterized by warming ocean temperatures."
+  },
+  {
+    "item": "Quiz Answer 2 (English)",
+    "claim": "In Q = m × c × ΔT, c represents specific heat capacity.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Standard physics terminology confirmed."
+  },
+  {
+    "item": "Quiz Answer 3 (English)",
+    "claim": "Water stores immense thermal energy due to high specific heat capacity.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Confirmed by physical properties of water mentioned in physics section."
+  }
+]
