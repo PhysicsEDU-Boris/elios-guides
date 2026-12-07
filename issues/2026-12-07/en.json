@@ -1,0 +1,306 @@
+{
+  "_example": false,
+  "_issue": "17",
+  "_slug": "global-renewable-energy-growth",
+  "_theme": "energy",
+  "_formula": "energy-used",
+  "_keywords": [
+    "renewable",
+    "energy",
+    "solar",
+    "wind",
+    "power"
+  ],
+  "_date": "2026-12-07",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay",
+      "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+      "date": "2026-12-04",
+      "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "WMO",
+      "title": "Energy",
+      "date": "2026",
+      "url": "https://wmo.int/topics/energy",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Aufkleber-des-solarenergie-foerderverein-deutschland-auf-basis-des-logo-renewable-energy-by-melanie-maecker-tursun-v3-4c.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Melanie Maecker-Tursun / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Renewable_energy_projects_%2853649246964%29.jpg",
+      "license": "Public domain",
+      "credit": "blmcalifornia / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 0.36,
+  "_graph.2.raw": 1.8,
+  "_graph.3.raw": 7.2,
+  "_answers": {
+    "1": "a",
+    "2": "b",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "P stands for power, measured in watts.",
+      "wrong": {
+        "b": "Pressure is p.",
+        "c": "Period is T.",
+        "d": "Potential is Ep."
+      }
+    },
+    "2": {
+      "why": "Energy is measured in joules (J).",
+      "wrong": {
+        "a": "Watt is power.",
+        "c": "Newton is force.",
+        "d": "Volt is voltage."
+      }
+    },
+    "3": {
+      "why": "Energy is power times time (E = P × t), so doubling time doubles energy.",
+      "wrong": {
+        "a": "Energy grows with time, it does not halve.",
+        "b": "More time means more energy produced.",
+        "d": "It multiplies by 2, not 4."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does P stand for in E = P × t?",
+      "options": [
+        "Power",
+        "Pressure",
+        "Period",
+        "Voltage"
+      ],
+      "answer": 0,
+      "explanation": "P stands for power in watts."
+    },
+    {
+      "question": "What is the unit of energy E?",
+      "options": [
+        "Watt",
+        "Joule",
+        "Newton",
+        "Pascal"
+      ],
+      "answer": 1,
+      "explanation": "Energy is measured in joules."
+    },
+    {
+      "question": "If power is 100 W and time is 10 s, energy is...",
+      "options": [
+        "10 J",
+        "100 J",
+        "1,000 J",
+        "10,000 J"
+      ],
+      "answer": 2,
+      "explanation": "100 W × 10 s = 1,000 J."
+    },
+    {
+      "question": "Which of these is a renewable energy source?",
+      "options": [
+        "Coal",
+        "Solar power",
+        "Natural gas",
+        "Diesel"
+      ],
+      "answer": 1,
+      "explanation": "Solar power comes from sunlight and never runs out."
+    },
+    {
+      "question": "What does t stand for in E = P × t?",
+      "options": [
+        "Temperature",
+        "Time",
+        "Thickness",
+        "Tension"
+      ],
+      "answer": 1,
+      "explanation": "t stands for time in seconds."
+    },
+    {
+      "question": "1 kilojoule (kJ) is equal to...",
+      "options": [
+        "10 J",
+        "100 J",
+        "1,000 J",
+        "1,000,000 J"
+      ],
+      "answer": 2,
+      "explanation": "Kilo means one thousand."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a solar gadget or flashlight",
+      "a stopwatch or clock measuring time",
+      "a student recording data in a notebook"
+    ],
+    "safety": [
+      "no mains electricity",
+      "no chemicals",
+      "only hands in photo"
+    ],
+    "pass_if": "The photos show a timing device and a clean energy device being tested."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Cover"
+    },
+    {
+      "guide.stop_label": "Post 1 · Story",
+      "section.label": "POST 1 · THE STORY",
+      "section.xp": "+10 XP TO READ"
+    },
+    {
+      "guide.stop_label": "Post 2 · Physics",
+      "section.label": "POST 2 · THE PHYSICS",
+      "section.xp": "+20 XP TO ANSWER"
+    },
+    {
+      "guide.stop_label": "Post 3 · Mission",
+      "section.label": "POST 3 · YOUR MISSION",
+      "section.xp": "+30 XP TO ACHIEVE"
+    }
+  ],
+  "_replace": {},
+  "guide.issue_date": "#17 · 7 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 17 · 7 Dec 2026",
+  "cover.title": "Global renewable energy growth",
+  "cover.subtitle": "Wind and solar power are expanding worldwide despite climate talk hurdles. Learn how clean energy is calculated using power and time.",
+  "cover.image_caption": "Archive photo · energy",
+  "cover.news_date": "News: 4 Dec 2026",
+  "cover.place": "Global",
+  "cover.topic": "Renewable energy",
+  "cover.subject": "Physics · Energy",
+  "quest.1.desc": "Read about clean energy growth",
+  "quest.2.desc": "Use E = P × t",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Wind and solar farms can generate millions of joules of clean energy every single hour.",
+  "story.title": "Surging renewable power",
+  "story.lead": "Global interest in wind and solar energy is surging despite recent climate talk challenges [1]. Clean power installations continue to expand rapidly [2].",
+  "story.image_caption": "Archive photo · Renewable energy projects",
+  "story.image_credit": "blmcalifornia / Wikimedia Commons, Public domain",
+  "stat.1.value": "500,000",
+  "stat.2.value": "3,600",
+  "stat.3.value": "1.8",
+  "stat.1.label": "watts of power from a clean energy generator",
+  "stat.2.label": "seconds in one hour of operation",
+  "stat.3.label": "gigajoules of energy produced (E = P × t)",
+  "story.body_1": "Renewable energy sources like solar panels and wind turbines capture natural power from the sun and wind. Last year, renewables surpassed coal globally for electricity generation. Even when climate negotiations face hurdles, clean energy adoption continues to climb [1].",
+  "story.body_2": "Generating electricity requires harnessing natural flows efficiently. Weather monitoring and climate science help nations plan where to build new clean energy farms [2].",
+  "timeline.1.date": "Morning",
+  "timeline.2.date": "Afternoon",
+  "timeline.3.date": "Night",
+  "timeline.1.text": "Sunlight hits solar panels to start producing electrical power.",
+  "timeline.2.text": "Strong winds turn wind turbines at peak generation capacity.",
+  "timeline.3.text": "Storage systems hold clean energy ready for night use.",
+  "physics.title": "Energy, power and time",
+  "physics.body_1": "To know how much total energy a power generator produces, we multiply its power output by how long it runs.",
+  "physics.body_2": "Power is the rate of energy production per second, measured in watts. When power is multiplied by time in seconds, we get total energy in joules.",
+  "physics.equation": "E = P × t",
+  "physics.equation_name": "Energy used equation",
+  "legend.1.symbol": "E",
+  "legend.1.meaning": "energy",
+  "legend.1.unit": "joule (J)",
+  "legend.2.symbol": "P",
+  "legend.2.meaning": "power",
+  "legend.2.unit": "watt (W)",
+  "legend.3.symbol": "t",
+  "legend.3.meaning": "time",
+  "legend.3.unit": "second (s)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We assume steady power output and constant operation speed during the time period.",
+  "example.step_1": "P = 500,000 W, t = 3,600 s",
+  "example.step_2": "E = 500,000 × 3,600",
+  "example.step_3": "Multiply: E = 1,800,000,000 J",
+  "example.result": "E = 1.8 GJ",
+  "table.h1": "Source",
+  "table.h2": "Power (W)",
+  "table.h3": "Energy in 1 hour (GJ)",
+  "table.r1c1": "Small Wind Turbine",
+  "table.r1c2": "100,000",
+  "table.r1c3": "0.36 GJ",
+  "table.r2c1": "Solar Farm Unit",
+  "table.r2c2": "500,000",
+  "table.r2c3": "1.80 GJ",
+  "table.r3c1": "Large Wind Farm",
+  "table.r3c2": "2,000,000",
+  "table.r3c3": "7.20 GJ",
+  "table.note": "Different power outputs produce varying energy.",
+  "graph.title": "Energy produced by power sources in 1 hour",
+  "graph.1.label": "Small",
+  "graph.2.label": "Solar",
+  "graph.3.label": "Large",
+  "graph.1.value": "0.36 GJ",
+  "graph.2.value": "1.80 GJ",
+  "graph.3.value": "7.20 GJ",
+  "graph.note": "More power produces more energy in the same amount of time.",
+  "physics.tip": "Power tells you how fast energy flows. Total energy is power multiplied by time!",
+  "mission.title": "Clean energy mission",
+  "quiz.answer_key": "Answer key: 1A · 2B · 3C",
+  "quiz.1.question": "What does P stand for in E = P × t?",
+  "quiz.1.a": "Power",
+  "quiz.1.b": "Pressure",
+  "quiz.1.c": "Period",
+  "quiz.1.d": "Potential",
+  "quiz.2.question": "What is the unit of energy E?",
+  "quiz.2.a": "Watt",
+  "quiz.2.b": "Joule",
+  "quiz.2.c": "Newton",
+  "quiz.2.d": "Volt",
+  "quiz.3.question": "If you double the operating time while keeping power the same, the total energy produced…",
+  "quiz.3.a": "halves",
+  "quiz.3.b": "stays the same",
+  "quiz.3.c": "doubles",
+  "quiz.3.d": "quadruples",
+  "lab.title": "Measuring clean energy timing",
+  "lab.step_1": "Time how long a small solar gadget operates using a stopwatch.",
+  "lab.step_2": "Record the time duration and observe when generation is strongest.",
+  "lab.step_3": "Note how operating time affects total energy work.",
+  "lab.question": "How does time affect the total energy delivered by the device?",
+  "badge.name": "Energy Hero",
+  "badge.text": "You learned how power and time generate clean energy.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Power",
+  "glossary.2.term": "Renewable energy",
+  "glossary.3.term": "Joule",
+  "glossary.1.def": "The rate of energy transfer or production per second.",
+  "glossary.2.def": "Energy from natural sources that never run out.",
+  "glossary.3.def": "The SI unit for measuring energy.",
+  "label.sources": "Sources",
+  "source.1": "[1] Mongabay, Renewable energy is still growing globally, despite collapse of UN climate talks, 4 Dec 2026",
+  "source.2": "[2] WMO, Energy, 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Cover: Carioca / Wikimedia Commons, CC BY-SA 3.0. Story: BLM / Wikimedia Commons, Public domain."
+}

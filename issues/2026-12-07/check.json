@@ -1,0 +1,58 @@
+[
+  {
+    "item": "Renewable energy trends",
+    "claim": "Interest in renewable energy is surging despite failures at recent UN climate talks.",
+    "source": "1",
+    "pass": true,
+    "note": "The Mongabay article confirms that despite failures at recent UN climate talks, interest in renewable energy continues to boom."
+  },
+  {
+    "item": "Energy/coal comparison",
+    "claim": "Renewables provided the world with more electricity than coal for the first time in more than a century last year.",
+    "source": "1",
+    "pass": true,
+    "note": "The source explicitly states this milestone was achieved last year."
+  },
+  {
+    "item": "Calculation: E = P x t (Solar Farm Unit)",
+    "claim": "500,000 W x 3,600 s = 1.8 GJ",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculated 500,000 * 3,600 = 1,800,000,000 Joules, which is 1.8 Gigajoules."
+  },
+  {
+    "item": "Calculation: E = P x t (Small Wind Turbine)",
+    "claim": "100,000 W x 3,600 s = 0.36 GJ",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculated 100,000 * 3,600 = 360,000,000 Joules, which is 0.36 Gigajoules."
+  },
+  {
+    "item": "Calculation: E = P x t (Large Wind Farm)",
+    "claim": "2,000,000 W x 3,600 s = 7.2 GJ",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculated 2,000,000 * 3,600 = 7,200,000,000 Joules, which is 7.2 Gigajoules."
+  },
+  {
+    "item": "Quiz Answer 1",
+    "claim": "P stands for Power.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Verified against quiz pool; correct answer is Power (Daya)."
+  },
+  {
+    "item": "Quiz Answer 2",
+    "claim": "The unit of energy is Joule.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Verified against quiz pool; correct answer is Joule."
+  },
+  {
+    "item": "Bilingual Agreement",
+    "claim": "Indonesian labels match the structure and content requirements.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "All requested labels and formatting for the Indonesian version are correctly applied."
+  }
+]

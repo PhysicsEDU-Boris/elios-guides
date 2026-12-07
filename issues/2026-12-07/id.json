@@ -1,0 +1,332 @@
+{
+  "_example": false,
+  "_issue": "17",
+  "_slug": "global-renewable-energy-growth",
+  "_theme": "energy",
+  "_formula": "energy-used",
+  "_keywords": [
+    "renewable",
+    "energy",
+    "solar",
+    "wind",
+    "power"
+  ],
+  "_date": "2026-12-07",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay",
+      "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+      "date": "2026-12-04",
+      "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "WMO",
+      "title": "Energy",
+      "date": "2026",
+      "url": "https://wmo.int/topics/energy",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Aufkleber-des-solarenergie-foerderverein-deutschland-auf-basis-des-logo-renewable-energy-by-melanie-maecker-tursun-v3-4c.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Melanie Maecker-Tursun / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Renewable_energy_projects_%2853649246964%29.jpg",
+      "license": "Public domain",
+      "credit": "blmcalifornia / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 0.36,
+  "_graph.2.raw": 1.8,
+  "_graph.3.raw": 7.2,
+  "_answers": {
+    "1": "a",
+    "2": "b",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "P adalah daya (power), diukur dalam watt.",
+      "wrong": {
+        "b": "Tekanan adalah p.",
+        "c": "Periode adalah T.",
+        "d": "Potensial adalah Ep."
+      }
+    },
+    "2": {
+      "why": "Energi diukur dalam satuan joule (J).",
+      "wrong": {
+        "a": "Watt adalah satuan daya.",
+        "c": "Newton adalah gaya.",
+        "d": "Volt adalah tegangan."
+      }
+    },
+    "3": {
+      "why": "Energi adalah daya dikali waktu (E = P × t), jadi menggandakan waktu menggandakan energi.",
+      "wrong": {
+        "a": "Energi bertambah seiring waktu, tidak berkurang.",
+        "b": "Waktu lebih lama menghasilkan lebih banyak energi.",
+        "d": "Dikalikan 2, bukan 4."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti lambang P dalam persamaan E = P × t?",
+      "options": [
+        "Daya (Power)",
+        "Tekanan",
+        "Periode",
+        "Tegangan"
+      ],
+      "answer": 0,
+      "explanation": "P adalah daya dalam satuan watt."
+    },
+    {
+      "question": "Apa satuan dari energi E?",
+      "options": [
+        "Watt",
+        "Joule",
+        "Newton",
+        "Pascal"
+      ],
+      "answer": 1,
+      "explanation": "Energi diukur dalam joule."
+    },
+    {
+      "question": "Jika daya 100 W and waktu 10 s, energinya adalah...",
+      "options": [
+        "10 J",
+        "100 J",
+        "1.000 J",
+        "10.000 J"
+      ],
+      "answer": 2,
+      "explanation": "100 W × 10 s = 1.000 J."
+    },
+    {
+      "question": "Manakah yang merupakan sumber energi terbarukan?",
+      "options": [
+        "Batu bara",
+        "Tenaga surya",
+        "Gas alam",
+        "Solar"
+      ],
+      "answer": 1,
+      "explanation": "Tenaga surya berasal dari matahari dan tidak akan habis."
+    },
+    {
+      "question": "Apa arti lambang t dalam persamaan E = P × t?",
+      "options": [
+        "Suhu",
+        "Waktu",
+        "Ketebalan",
+        "Tegangan"
+      ],
+      "answer": 1,
+      "explanation": "t adalah waktu dalam sekon."
+    },
+    {
+      "question": "1 kilojoule (kJ) setara dengan...",
+      "options": [
+        "10 J",
+        "100 J",
+        "1.000 J",
+        "1.000.000 J"
+      ],
+      "answer": 2,
+      "explanation": "Kilo berarti seribu."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "gawai surya atau senter",
+      "stopwatch atau jam pengukur waktu",
+      "catatan data siswa di buku"
+    ],
+    "safety": [
+      "tanpa listrik dari stopkontak",
+      "tanpa bahan kimia",
+      "hanya tangan di foto"
+    ],
+    "pass_if": "Foto menunjukkan perangkat waktu dan perangkat energi bersih yang sedang diuji."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#17 · 7 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 17 · 7 Des 2026",
+  "cover.title": "Pertumbuhan energi terbarukan",
+  "cover.subtitle": "Tenaga surya dan angin berkembang di seluruh dunia meskipun ada kendala iklim. Pelajari cara menghitung energi dari daya dan waktu.",
+  "cover.image_caption": "Foto arsip · energy",
+  "cover.news_date": "Berita: 4 Des 2026",
+  "cover.place": "Global",
+  "cover.topic": "Energi terbarukan",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca tentang pertumbuhan energi bersih",
+  "quest.2.desc": "Gunakan E = P × t",
+  "quest.3.desc": "Kuis, lab mini dan lencana",
+  "cover.read_time": "12 mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Ladang surya dan angin menghasilkan jutaan joule energi bersih setiap jamnya.",
+  "story.title": "Lonjakan energi terbarukan",
+  "story.lead": "Minat global terhadap tenaga angin dan surya melonjak meskipun ada kendala dalam perundingan iklim [1]. Instalasi daya bersih terus berkembang pesat [2].",
+  "story.image_caption": "Foto arsip · Renewable energy projects",
+  "story.image_credit": "blmcalifornia / Wikimedia Commons, Public domain",
+  "stat.1.value": "500.000",
+  "stat.2.value": "3.600",
+  "stat.3.value": "1,8",
+  "stat.1.label": "watt daya dari generator energi bersih",
+  "stat.2.label": "sekon dalam satu jam operasi",
+  "stat.3.label": "gigajoule energi yang dihasilkan (E = P × t)",
+  "story.body_1": "Sumber energi terbarukan seperti panel surya dan turbin angin menangkap daya alami dari matahari dan angin. Tahun lalu, energi terbarukan melampaui batu bara secara global untuk pembangkitan listrik. Meskipun perundingan iklim menghadapi tantangan, adopsi energi bersih terus meningkat [1].",
+  "story.body_2": "Menghasilkan listrik memerlukan pemanfaatan aliran alami secara efisien. Pemantauan cuaca dan sains iklim membantu negara merencanakan lokasi pembangunan ladang energi bersih baru [2].",
+  "timeline.1.date": "Pagi",
+  "timeline.2.date": "Siang",
+  "timeline.3.date": "Malam",
+  "timeline.1.text": "Sinar matahari mengenai panel surya untuk hasilkan daya.",
+  "timeline.2.text": "Angin kencang memutar turbin angin pada kapasitas generasi puncak.",
+  "timeline.3.text": "Sistem penyimpanan menahan energi bersih untuk malam hari.",
+  "physics.title": "Energi, daya dan waktu",
+  "physics.body_1": "Untuk mengetahui berapa banyak total energi yang dihasilkan oleh generator daya, kita mengalikan daya keluaran dengan berapa lama waktu beroperasinya.",
+  "physics.body_2": "Daya adalah laju produksi energi per detik, diukur dalam watt. Ketika daya dikalikan dengan waktu dalam sekon, kita mendapatkan total energi dalam joule.",
+  "physics.equation": "E = P × t",
+  "physics.equation_name": "Persamaan energi",
+  "legend.1.symbol": "E",
+  "legend.1.meaning": "energi",
+  "legend.1.unit": "joule (J)",
+  "legend.2.symbol": "P",
+  "legend.2.meaning": "daya",
+  "legend.2.unit": "watt (W)",
+  "legend.3.symbol": "t",
+  "legend.3.meaning": "waktu",
+  "legend.3.unit": "sekon (s)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kami mengasumsikan keluaran daya yang stabil dan kecepatan operasi yang konstan selama periode waktu tersebut.",
+  "example.step_1": "P = 500.000 W, t = 3.600 s",
+  "example.step_2": "E = 500.000 × 3.600",
+  "example.step_3": "Kalikan: E = 1.800.000.000 J",
+  "example.result": "E = 1,8 GJ",
+  "table.h1": "Sumber",
+  "table.h2": "Daya (W)",
+  "table.h3": "Energi 1 jam (GJ)",
+  "table.r1c1": "Turbin Angin Kecil",
+  "table.r1c2": "100.000",
+  "table.r1c3": "0,36 GJ",
+  "table.r2c1": "Unit Ladang Surya",
+  "table.r2c2": "500.000",
+  "table.r2c3": "1,80 GJ",
+  "table.r3c1": "Ladang Angin Besar",
+  "table.r3c2": "2.000.000",
+  "table.r3c3": "7,20 GJ",
+  "table.note": "Keluaran daya berbeda menghasilkan energi berbeda.",
+  "graph.title": "Energi sumber daya dalam 1 jam",
+  "graph.1.label": "Kecil",
+  "graph.2.label": "Surya",
+  "graph.3.label": "Besar",
+  "graph.1.value": "0,36 GJ",
+  "graph.2.value": "1,80 GJ",
+  "graph.3.value": "7,20 GJ",
+  "graph.note": "Daya lebih besar menghasilkan lebih banyak energi dalam waktu yang sama.",
+  "physics.tip": "Daya memberi tahu seberapa cepat energi mengalir. Total energi adalah daya dikalikan waktu!",
+  "mission.title": "Misi energi bersih",
+  "quiz.answer_key": "Kunci: 1A · 2B · 3C",
+  "quiz.1.question": "Apa arti lambang P dalam persamaan E = P × t?",
+  "quiz.1.a": "Daya (Power)",
+  "quiz.1.b": "Tekanan",
+  "quiz.1.c": "Periode",
+  "quiz.1.d": "Potensial",
+  "quiz.2.question": "Apa satuan dari energi E?",
+  "quiz.2.a": "Watt",
+  "quiz.2.b": "Joule",
+  "quiz.2.c": "Newton",
+  "quiz.2.d": "Volt",
+  "quiz.3.question": "Jika waktu operasi digandakan sementara daya tetap sama, total energi yang dihasilkan...",
+  "quiz.3.a": "menjadi setengahnya",
+  "quiz.3.b": "tetap sama",
+  "quiz.3.c": "menjadi dua kali lipat",
+  "quiz.3.d": "menjadi empat kali lipat",
+  "lab.title": "Mengukur waktu kerja energi bersih",
+  "lab.step_1": "Gunakan stopwatch untuk ukur waktu operasional perangkat surya.",
+  "lab.step_2": "Catat durasi waktu dan amati saat pembangkitan paling kuat.",
+  "lab.step_3": "Catat bagaimana waktu operasi memengaruhi total kerja energi.",
+  "lab.question": "Bagaimana waktu memengaruhi total energi yang disalurkan perangkat?",
+  "badge.name": "Pahlawan Energi",
+  "badge.text": "Anda belajar bagaimana daya hasilkan energi bersih.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Daya",
+  "glossary.2.term": "Energi terbarukan",
+  "glossary.3.term": "Joule",
+  "glossary.1.def": "Laju transfer atau produksi energi per detik.",
+  "glossary.2.def": "Energi dari sumber alam yang tidak akan habis.",
+  "glossary.3.def": "Satuan SI untuk mengukur energi.",
+  "label.sources": "Sumber",
+  "source.1": "[1] Mongabay, Renewable energy is still growing globally, despite collapse of UN climate talks, 4 Des 2026",
+  "source.2": "[2] WMO, Energy, 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Sampul: Carioca / Wikimedia Commons, CC BY-SA 3.0. Gambar lain: BLM / Wikimedia Commons, Public domain.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu"
+}
