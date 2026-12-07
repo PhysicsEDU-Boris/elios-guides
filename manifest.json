@@ -1,1 +1,73 @@
-{"updated": null, "guides": []}
+{
+  "updated": "2026-12-07T08:54:47+07:00",
+  "guides": [
+    {
+      "revision": "4a2c43a00ef9580eacb080546f15f3cc0d6cb91a0b2e8211475e551a5a43287f",
+      "date": "2026-12-07",
+      "issue": "17",
+      "slug": "global-renewable-energy-growth",
+      "xp": 60,
+      "title": {
+        "en": "Global renewable energy growth",
+        "id": "Pertumbuhan energi terbarukan"
+      },
+      "topic": {
+        "en": "Renewable energy",
+        "id": "Energi terbarukan"
+      },
+      "cover": {
+        "en": "issues/2026-12-07/elios-guide-17-global-renewable-energy-growth-cover-en.png",
+        "id": "issues/2026-12-07/elios-guide-17-global-renewable-energy-growth-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-12-07/elios-guide-17-global-renewable-energy-growth-en.pdf",
+        "id": "issues/2026-12-07/elios-guide-17-global-renewable-energy-growth-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-12-07/en.json",
+        "id": "issues/2026-12-07/id.json"
+      },
+      "schema": 2,
+      "theme": "energy",
+      "photo": {
+        "src": "issues/2026-12-07/photo.jpg",
+        "thumb": "issues/2026-12-07/photo-800.jpg",
+        "w": 2000,
+        "h": 1990,
+        "caption": {
+          "en": "Archive photo · energy",
+          "id": "Foto arsip · energy"
+        },
+        "credit": "Melanie Maecker-Tursun / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Aufkleber-des-solarenergie-foerderverein-deutschland-auf-basis-des-logo-renewable-energy-by-melanie-maecker-tursun-v3-4c.jpg"
+      },
+      "content_sha": {
+        "en": "3ad3f409035e54dbc649aadf5b6e2d02ea40a93663d4804a79b491ebc7a8a530",
+        "id": "a82c3c9e15376b43487f798a1a0c936089cae894d13a964db7026d5efda14719"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "energy-used",
+      "sources": [
+        "news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks",
+        "wmo.int/topics/energy"
+      ],
+      "terms": [
+        "energy",
+        "global",
+        "growth",
+        "power",
+        "renewable",
+        "solar",
+        "surging",
+        "wind"
+      ],
+      "pages": 4
+    }
+  ]
+}
