@@ -1,0 +1,317 @@
+{
+  "_example": false,
+  "_issue": "18",
+  "_slug": "myanmar-mining-pollution-and-water",
+  "_theme": "water",
+  "_formula": "buoyancy",
+  "_keywords": [
+    "mining pollution",
+    "arsenic",
+    "sungai",
+    "transboundary"
+  ],
+  "_date": "2026-12-08",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay",
+      "title": "Myanmar mining pollution sparks protests and policy shifts in Thailand",
+      "date": "2026-12-07",
+      "url": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "WHO",
+      "title": "Arsenic",
+      "date": "2022-12-07",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/arsenic",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Mine_water_pollution_-_geograph.org.uk_-_8185201.jpg",
+      "license": "CC BY-SA 2.0",
+      "credit": "Alan Hughes / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Mine_water_pollution_-_geograph.org.uk_-_8185061.jpg",
+      "license": "CC BY-SA 2.0",
+      "credit": "Alan Hughes / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 1960,
+  "_graph.2.raw": 2009,
+  "_graph.3.raw": 2254,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "ρ melambangkan massa jenis fluida.",
+      "wrong": {
+        "a": "Tekanan adalah p.",
+        "c": "Panjang lintasan tidak ada di persamaan ini.",
+        "d": "Daya adalah P."
+      }
+    },
+    "2": {
+      "why": "Fb = ρ × g × V, jadi ρ yang lebih besar berarti gaya ke atas lebih besar.",
+      "wrong": {
+        "b": "Massa jenis dan gaya ke atas bergerak sejalan, bukan berlawanan.",
+        "c": "Tidak tetap jika massa jenis berubah.",
+        "d": "Tidak turun kecuali volume nol."
+      }
+    },
+    "3": {
+      "why": "Air sungai yang tercemar mengancam air minum dan keselamatan pertanian bagi ribuan keluarga.",
+      "wrong": {
+        "a": "Logam berat tidak mendinginkan udara.",
+        "b": "Logam berat tidak membuat air bercahaya.",
+        "d": "Polusi tidak membantu kapal."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa satuan dari gaya ke atas Fb?",
+      "options": [
+        "Kilogram",
+        "Newton",
+        "Joule",
+        "Pascal"
+      ],
+      "answer": 1,
+      "explanation": "Gaya diukur dalam newton (N)."
+    },
+    {
+      "question": "Apa arti g dalam Fb = ρ × g × V?",
+      "options": [
+        "Konstanta gas",
+        "Gravitasi",
+        "Gram",
+        "Gradien"
+      ],
+      "answer": 1,
+      "explanation": "g adalah percepatan gravitasi (9,8 m/s²)."
+    },
+    {
+      "question": "Jika volume tercelup V digandakan, gaya ke atas…",
+      "options": [
+        "menjadi setengah",
+        "tetap",
+        "berlipat ganda",
+        "menjadi empat kali"
+      ],
+      "answer": 2,
+      "explanation": "Gaya ke atas tumbuh sejalan dengan V."
+    },
+    {
+      "question": "Lembaga utama mana yang menetapkan pedoman kesehatan kualitas air minum dan arsenik?",
+      "options": [
+        "NASA",
+        "WHO",
+        "FIFA",
+        "IOC"
+      ],
+      "answer": 1,
+      "explanation": "Organisasi Kesehatan Dunia (WHO) memberikan pedoman kesehatan global."
+    },
+    {
+      "question": "Logam berat apa yang terdeteksi 25 kali lipat batas aman dalam pengujian Sungai Sai?",
+      "options": [
+        "Besi",
+        "Arsenik",
+        "Emas",
+        "Perak"
+      ],
+      "answer": 1,
+      "explanation": "Kadar arsenik mencapai 0,25 mg/L."
+    },
+    {
+      "question": "Menambahkan mineral terlarut ke dalam air akan meningkatkan…",
+      "options": [
+        "massa jenis",
+        "suhu",
+        "warna saja",
+        "kecepatan suara"
+      ],
+      "answer": 0,
+      "explanation": "Mineral terlarut dan sedimen meningkatkan massa jenis fluida ρ."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "segelas air tawar dengan benda",
+      "menambahkan garam untuk menaikkan massa jenis air",
+      "benda mengapung lebih tinggi dalam air garam"
+    ],
+    "safety": [
+      "tanpa nyala api, tanpa bahan kimia selain garam dapur",
+      "hanya tangan dalam foto"
+    ],
+    "pass_if": "Foto menunjukkan benda di air tawar dan mengapung lebih tinggi setelah garam ditambahkan."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#18 · 8 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 18 · 2026",
+  "cover.title": "Polusi tambang sungai perbatasan",
+  "cover.subtitle": "Penambangan liar di seberang perbatasan mengalirkan logam berat ke sungai lintas batas, mengancam keamanan air dan warga.",
+  "cover.image_caption": "Foto arsip · water",
+  "cover.news_date": "Berita: 7 Des 2026",
+  "cover.place": "Chiang Rai, Thailand",
+  "cover.topic": "Polusi air",
+  "cover.subject": "Fisika · Air",
+  "quest.1.desc": "Baca tentang polusi sungai lintas batas",
+  "quest.2.desc": "Pelajari massa jenis dan gaya ke atas",
+  "quest.3.desc": "Kuis, lab uji air, dan lencana",
+  "cover.read_time": "12 hlm baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Air yang membawa mineral terlarut memiliki massa jenis lebih tinggi daripada air bersih, mengubah gaya ke atas.",
+  "story.title": "Limbah beracun di sungai perbatasan",
+  "story.lead": "Penambangan tanpa izin di Myanmar mengalirkan logam berat ke sungai lintas batas di Thailand [1]. Uji air menemukan kadar arsenik jauh di atas batas aman [1], [2].",
+  "story.image_caption": "Foto arsip · Mine water pollution geograph org uk",
+  "story.image_credit": "Alan Hughes / Wikimedia Commons, CC BY-SA 2.0",
+  "stat.1.value": "0,25 mg/L",
+  "stat.2.value": "25 ×",
+  "stat.3.value": "1.025",
+  "stat.1.label": "kadar arsenik dalam uji Sungai Sai",
+  "stat.2.label": "lebih tinggi dari batas aman resmi",
+  "stat.3.label": "massa jenis air sungai bermineral (kg/m³)",
+  "story.body_1": "Kegiatan penambangan di seberang perbatasan melepaskan logam berat ke enam sungai lintas batas, termasuk Sungai Sai dan Kok [1]. Uji oleh pihak berwenang menunjukkan arsenik 0,25 mg/L, yaitu 25 kali batas aman Thailand [1]. Pencemaran ini mengancam air minum ribuan keluarga [1].",
+  "story.body_2": "Warga dan kelompok pelajar telah berunjuk rasa menuntut tindakan nyata [1]. Sebagai tanggapan, pemerintah melarang ekspor bahan kimia melintasi wilayah perbatasan dan meminta perundingan diplomatik [1]. Memahami massa jenis air dan gaya ke atas membantu ilmuwan menguji kualitas air [2].",
+  "timeline.1.date": "6 Des 2026",
+  "timeline.2.date": "22 Des 2026",
+  "timeline.3.date": "1 Des 2026",
+  "timeline.1.text": "Pusat Pengendalian Polusi mempublikasikan hasil uji arsenik [1].",
+  "timeline.2.text": "Warga berunjuk rasa di distrik Mae Sai menuntut keamanan air [1].",
+  "timeline.3.text": "Thailand melarang ekspor empat bahan kimia di distrik perbatasan [1].",
+  "physics.title": "Gaya ke atas dalam air kaya mineral",
+  "physics.body_1": "Ketika air membawa sedimen dan mineral dari tambang, massa jenisnya meningkat. Objek dalam air yang lebih padat merasakan gaya ke atas yang lebih besar daripada di air bersih.",
+  "physics.body_2": "Gaya ke atas bergantung pada massa jenis fluida, gravitasi, dan volume benda yang tercelup. Massa jenis lebih tinggi berarti dorongan ke atas lebih kuat untuk volume yang sama.",
+  "physics.equation": "Fb = ρ × g × V",
+  "physics.equation_name": "Persamaan gaya ke atas",
+  "legend.1.symbol": "Fb",
+  "legend.1.meaning": "gaya ke atas",
+  "legend.1.unit": "newton (N)",
+  "legend.2.symbol": "ρ",
+  "legend.2.meaning": "massa jenis fluida",
+  "legend.2.unit": "kg/m³",
+  "legend.3.symbol": "g",
+  "legend.3.meaning": "gravitasi",
+  "legend.3.unit": "9,8 m/s²",
+  "legend.4.symbol": "V",
+  "legend.4.meaning": "volume tercelup",
+  "legend.4.unit": "m³",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kami mengasumsikan massa jenis air seragam dan mengabaikan tegangan permukaan serta turbulensi.",
+  "example.step_1": "ρ = 1.025 kg/m³, V = 0,2 m³",
+  "example.step_2": "Fb = 1.025 × 9,8 × 0,2",
+  "example.step_3": "Kalikan: Fb = 2.009 N",
+  "example.result": "Fb = 2.009 N",
+  "table.h1": "Jenis Air",
+  "table.h2": "Massa Jenis ρ (kg/m³)",
+  "table.h3": "Gaya ke Atas Fb (N)",
+  "table.r1c1": "Air bersih",
+  "table.r1c2": "1.000",
+  "table.r1c3": "1.960 N",
+  "table.r2c1": "Sungai tercemar",
+  "table.r2c2": "1.025",
+  "table.r2c3": "2.009 N",
+  "table.r3c1": "Lumpur mineral",
+  "table.r3c2": "1.150",
+  "table.r3c3": "2.254 N",
+  "table.note": "Massa jenis air lebih besar memperbesar gaya ke atas.",
+  "graph.title": "Gaya ke atas pada berbagai massa jenis air",
+  "graph.1.label": "Bersih",
+  "graph.2.label": "Tercemar",
+  "graph.3.label": "Lumpur",
+  "graph.1.value": "1.960 N",
+  "graph.2.value": "2.009 N",
+  "graph.3.value": "2.254 N",
+  "graph.note": "Air padat bermineral mendorong objek ke atas dengan gaya lebih besar.",
+  "physics.tip": "Massa jenis fluida ρ yang lebih besar berarti gaya ke atas Fb pada objek yang tercelup menjadi lebih kuat.",
+  "mission.title": "Misi pelindung sungai kita",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Apa arti ρ dalam persamaan gaya ke atas?",
+  "quiz.1.a": "Tekanan",
+  "quiz.1.b": "Massa jenis fluida",
+  "quiz.1.c": "Panjang lintasan",
+  "quiz.1.d": "Daya",
+  "quiz.2.question": "Jika massa jenis fluida meningkat sedangkan volume tercelup tetap, gaya ke atas…",
+  "quiz.2.a": "meningkat",
+  "quiz.2.b": "menurun",
+  "quiz.2.c": "tetap",
+  "quiz.2.d": "turun ke nol",
+  "quiz.3.question": "Mengapa polusi logam berat di sungai lintas batas menjadi masalah serius?",
+  "quiz.3.a": "Mendinginkan udara",
+  "quiz.3.b": "Membuat air bercahaya",
+  "quiz.3.c": "Merusak air minum & pertanian",
+  "quiz.3.d": "Mempercepat kapal",
+  "lab.title": "Uji benda mengapung di air garam",
+  "lab.step_1": "Isi gelas dengan air tawar dan masukkan benda kecil (seperti telur/anggur).",
+  "lab.step_2": "Larutkan beberapa sendok garam ke dalam air untuk menaikkan massa jenisnya.",
+  "lab.step_3": "Amati bagaimana benda mengapung lebih tinggi saat massa jenis air bertambah.",
+  "lab.question": "Mengapa penambahan garam membuat benda mengapung lebih tinggi? Hubungkan dengan ρ.",
+  "badge.name": "Penjaga Sungai",
+  "badge.text": "Kamu telah menjelajahi massa jenis air dan sains polusi.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Lintas batas",
+  "glossary.2.term": "Gaya ke atas",
+  "glossary.3.term": "Arsenik",
+  "glossary.1.def": "Sungai atau polusi yang melintasi batas antarnegara.",
+  "glossary.2.def": "Dorongan ke atas oleh fluida pada benda yang tercelup.",
+  "glossary.3.def": "Logam berat beracun yang ditemukan dalam air tercemar.",
+  "label.sources": "Sumber",
+  "source.1": "[1] Mongabay, Myanmar mining pollution sparks protests and policy shifts in Thailand, 7 Des 2026",
+  "source.2": "[2] WHO, Arsenic, 7 Des 2022",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Sampul: Ilustrasi oleh ELIOS. Gambar lain: Ilustrasi oleh ELIOS."
+}
