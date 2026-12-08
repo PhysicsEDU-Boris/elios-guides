@@ -1,0 +1,290 @@
+{
+  "_example": false,
+  "_issue": "18",
+  "_slug": "myanmar-mining-pollution-and-water",
+  "_theme": "water",
+  "_formula": "buoyancy",
+  "_keywords": [
+    "mining pollution",
+    "arsenic",
+    "sungai",
+    "transboundary"
+  ],
+  "_date": "2026-12-08",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay",
+      "title": "Myanmar mining pollution sparks protests and policy shifts in Thailand",
+      "date": "2026-12-07",
+      "url": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "WHO",
+      "title": "Arsenic",
+      "date": "2022-12-07",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/arsenic",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Mine_water_pollution_-_geograph.org.uk_-_8185201.jpg",
+      "license": "CC BY-SA 2.0",
+      "credit": "Alan Hughes / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Mine_water_pollution_-_geograph.org.uk_-_8185061.jpg",
+      "license": "CC BY-SA 2.0",
+      "credit": "Alan Hughes / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 1960,
+  "_graph.2.raw": 2009,
+  "_graph.3.raw": 2254,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "ρ represents the density of the fluid.",
+      "wrong": {
+        "a": "Pressure is p.",
+        "c": "Path length is not in this equation.",
+        "d": "Power is P."
+      }
+    },
+    "2": {
+      "why": "Fb = ρ × g × V, so higher ρ means a larger upward force.",
+      "wrong": {
+        "b": "Density and buoyant force move together, not opposite.",
+        "c": "It does not stay the same if density changes.",
+        "d": "It does not drop unless volume is zero."
+      }
+    },
+    "3": {
+      "why": "Contaminated river water threatens drinking water and food safety for thousands of households.",
+      "wrong": {
+        "a": "Heavy metals do not cool the air.",
+        "b": "Heavy metals do not make water glow.",
+        "d": "Pollution does not help boats."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What is the unit of buoyant force Fb?",
+      "options": [
+        "Kilogram",
+        "Newton",
+        "Joule",
+        "Pascal"
+      ],
+      "answer": 1,
+      "explanation": "Force is measured in newtons (N)."
+    },
+    {
+      "question": "What does g stand for in Fb = ρ × g × V?",
+      "options": [
+        "Gas constant",
+        "Gravity",
+        "Gram",
+        "Gradient"
+      ],
+      "answer": 1,
+      "explanation": "g is acceleration due to gravity (9.8 m/s²)."
+    },
+    {
+      "question": "If you double the submerged volume V, the buoyant force…",
+      "options": [
+        "halves",
+        "stays the same",
+        "doubles",
+        "quadruples"
+      ],
+      "answer": 2,
+      "explanation": "Buoyant force grows in step with V."
+    },
+    {
+      "question": "What primary agency sets health guidelines for drinking water quality and arsenic?",
+      "options": [
+        "NASA",
+        "WHO",
+        "FIFA",
+        "IOC"
+      ],
+      "answer": 1,
+      "explanation": "The World Health Organization (WHO) provides global health guidelines."
+    },
+    {
+      "question": "What heavy metal was detected at 25 times safety limits in Sai River tests?",
+      "options": [
+        "Iron",
+        "Arsenic",
+        "Gold",
+        "Silver"
+      ],
+      "answer": 1,
+      "explanation": "Arsenic levels reached 0.25 mg/L."
+    },
+    {
+      "question": "Adding dissolved minerals to water increases its…",
+      "options": [
+        "density",
+        "temperature",
+        "color only",
+        "sound speed"
+      ],
+      "answer": 0,
+      "explanation": "Dissolved minerals and suspended silt increase fluid density ρ."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a glass of fresh water with an object",
+      "adding salt to increase water density",
+      "the object floating higher in salt water"
+    ],
+    "safety": [
+      "no flame, no chemicals beyond table salt",
+      "only hands in the photo"
+    ],
+    "pass_if": "The photos show the object in fresh water and floating higher after salt is added."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#18 · 8 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 18 · 2026",
+  "cover.title": "Mining pollution in border rivers",
+  "cover.subtitle": "Unregulated mining across the border sends heavy metals into transboundary rivers, threatening water safety and communities.",
+  "cover.image_caption": "Archive photo · water",
+  "cover.news_date": "News: 7 Dec 2026",
+  "cover.place": "Chiang Rai, Thailand",
+  "cover.topic": "Water pollution",
+  "cover.subject": "Physics · Water",
+  "quest.1.desc": "Read about transboundary river pollution",
+  "quest.2.desc": "Learn fluid density and buoyant force",
+  "quest.3.desc": "Quiz, water test lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Water carrying dissolved minerals and silt has a higher density than clean river water, changing buoyant force.",
+  "story.title": "Toxic runoff in border rivers",
+  "story.lead": "Unregulated mining in Myanmar has sent heavy metals into transboundary rivers in Thailand [1]. Water tests found arsenic levels far above safety limits [1], [2].",
+  "story.image_caption": "Archive photo · Mine water pollution geograph org uk",
+  "story.image_credit": "Alan Hughes / Wikimedia Commons, CC BY-SA 2.0",
+  "stat.1.value": "0.25 mg/L",
+  "stat.2.value": "25 ×",
+  "stat.3.value": "1,025",
+  "stat.1.label": "arsenic level found in Sai River tests",
+  "stat.2.label": "higher than the official safety limit",
+  "stat.3.label": "density of mineral-rich river water (kg/m³)",
+  "story.body_1": "Mining operations across the border release heavy metals into six transboundary rivers, including the Sai and Kok rivers [1]. Tests by authorities revealed arsenic at 0.25 mg/L, which is 25 times Thailand's safety limit [1]. This contamination threatens drinking water for thousands of households [1].",
+  "story.body_2": "Residents and student groups have protested and called for immediate action [1]. In response, authorities banned the export of chemical inputs across border districts and requested diplomatic talks [1]. Understanding how water density and buoyant force work helps scientists test water quality [2].",
+  "timeline.1.date": "Nov 6, 2026",
+  "timeline.2.date": "Nov 22, 2026",
+  "timeline.3.date": "Dec 1, 2026",
+  "timeline.1.text": "Pollution agency publishes toxic arsenic water test results [1].",
+  "timeline.2.text": "Residents protest in Mae Sai district over water safety [1].",
+  "timeline.3.text": "Thailand bans four key mining chemicals across border districts [1].",
+  "physics.title": "Buoyant force in mineral-rich water",
+  "physics.body_1": "When water carries suspended minerals and sediment from mining, its density increases. An object in denser water experiences a greater upward buoyant force than in clean water.",
+  "physics.body_2": "The buoyant force depends on fluid density, gravity, and the submerged volume. Higher density means stronger push upward for the same volume.",
+  "physics.equation": "Fb = ρ × g × V",
+  "physics.equation_name": "Buoyant force equation",
+  "legend.1.symbol": "Fb",
+  "legend.1.meaning": "buoyant force",
+  "legend.1.unit": "newton (N)",
+  "legend.2.symbol": "ρ",
+  "legend.2.meaning": "fluid density",
+  "legend.2.unit": "kg/m³",
+  "legend.3.symbol": "g",
+  "legend.3.meaning": "gravity",
+  "legend.3.unit": "9.8 m/s²",
+  "legend.4.symbol": "V",
+  "legend.4.meaning": "submerged volume",
+  "legend.4.unit": "m³",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We assume uniform water density and ignore minor surface tension and flow turbulence.",
+  "example.step_1": "ρ = 1,025 kg/m³, V = 0.2 m³",
+  "example.step_2": "Fb = 1,025 × 9.8 × 0.2",
+  "example.step_3": "Multiply: Fb = 2,009 N",
+  "example.result": "Fb = 2,009 N",
+  "table.h1": "Water Type",
+  "table.h2": "Density ρ (kg/m³)",
+  "table.h3": "Buoyant Force Fb (N)",
+  "table.r1c1": "Clean water",
+  "table.r1c2": "1,000",
+  "table.r1c3": "1,960 N",
+  "table.r2c1": "Polluted river",
+  "table.r2c2": "1,025",
+  "table.r2c3": "2,009 N",
+  "table.r3c1": "Mineral sludge",
+  "table.r3c2": "1,150",
+  "table.r3c3": "2,254 N",
+  "table.note": "Higher water density increases the upward buoyant force.",
+  "graph.title": "Buoyant force in different water densities",
+  "graph.1.label": "Clean",
+  "graph.2.label": "Polluted",
+  "graph.3.label": "Sludge",
+  "graph.1.value": "1,960 N",
+  "graph.2.value": "2,009 N",
+  "graph.3.value": "2,254 N",
+  "graph.note": "Dense water with dissolved minerals pushes objects up with greater force.",
+  "physics.tip": "Bigger fluid density ρ means a stronger upward buoyant force Fb on the same submerged object.",
+  "mission.title": "Protect our rivers mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "What does ρ stand for in the buoyant force equation?",
+  "quiz.1.a": "Pressure",
+  "quiz.1.b": "Fluid density",
+  "quiz.1.c": "Path length",
+  "quiz.1.d": "Power",
+  "quiz.2.question": "If fluid density increases while submerged volume stays the same, buoyant force…",
+  "quiz.2.a": "increases",
+  "quiz.2.b": "decreases",
+  "quiz.2.c": "stays the same",
+  "quiz.2.d": "drops to zero",
+  "quiz.3.question": "Why is heavy metal pollution in transboundary rivers a serious concern?",
+  "quiz.3.a": "It cools the air",
+  "quiz.3.b": "It makes water glow",
+  "quiz.3.c": "Harms drinking water safety",
+  "quiz.3.d": "It speeds up boats",
+  "lab.title": "Test object float in salt water",
+  "lab.step_1": "Fill a glass with water and place a small object (like an egg or grape) in it.",
+  "lab.step_2": "Dissolve several spoons of salt into the water to increase its density.",
+  "lab.step_3": "Observe how the object floats higher as water density increases.",
+  "lab.question": "Why did adding salt make the object float higher? Connect it to ρ.",
+  "badge.name": "River Guardian",
+  "badge.text": "You explored water density and pollution science.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Transboundary",
+  "glossary.2.term": "Buoyant force",
+  "glossary.3.term": "Arsenic",
+  "glossary.1.def": "Rivers or pollution crossing international borders.",
+  "glossary.2.def": "Upward push exerted by a fluid on a submerged object.",
+  "glossary.3.def": "A toxic heavy metal found in contaminated water.",
+  "label.sources": "Sources",
+  "source.1": "[1] Mongabay, Myanmar mining pollution sparks protests and policy shifts in Thailand, 7 Dec 2026",
+  "source.2": "[2] WHO, Arsenic, 7 Dec 2022",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Cover: Illustration by ELIOS. Other pictures: Illustration by ELIOS."
+}

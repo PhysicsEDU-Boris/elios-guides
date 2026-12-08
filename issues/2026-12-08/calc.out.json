@@ -1,0 +1,10 @@
+{
+  "rho_clean": 1000,
+  "rho_polluted": 1025,
+  "rho_sludge": 1150,
+  "g": 9.8,
+  "V": 0.2,
+  "Fb_clean": 1960.0,
+  "Fb_polluted": 2009.0,
+  "Fb_sludge": 2254.0
+}
