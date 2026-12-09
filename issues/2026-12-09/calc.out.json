@@ -1,0 +1,14 @@
+{
+  "capacity_mw": 3.77,
+  "generation_mln": 5.31,
+  "emissions_t": 4410,
+  "e_in_solar": 95.58,
+  "e_out_solar": 19.12,
+  "eta_solar": 20.0,
+  "e_in_standard": 106.2,
+  "e_out_standard": 19.12,
+  "eta_standard": 18.0,
+  "e_in_high_end": 79.65,
+  "e_out_high_end": 19.12,
+  "eta_high_end": 24.0
+}

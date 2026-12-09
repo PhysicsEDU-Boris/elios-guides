@@ -1,0 +1,65 @@
+[
+  {
+    "item": "Rooftop solar project capacity",
+    "claim": "J&V Energy completed a 3.77 MW rooftop solar project in Indonesia.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 confirms the 3.77 MW capacity."
+  },
+  {
+    "item": "Year one electricity generation",
+    "claim": "The system is expected to generate approximately 5.31 million kWh in its first year.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 explicitly states 5.31 million kWh."
+  },
+  {
+    "item": "Carbon emissions avoided",
+    "claim": "The project is expected to avoid approximately 4,410 metric tons of carbon emissions annually.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 confirms 4,410 metric tons."
+  },
+  {
+    "item": "Coal dependence in Indonesia",
+    "claim": "Coal accounts for around two-thirds of Indonesia's electricity generation.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 explicitly mentions this figure."
+  },
+  {
+    "item": "Efficiency calculation (Rooftop Solar)",
+    "claim": "η = 19.12 / 95.58 * 100% = 20.0%",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation matches provided formula and table data (19.12 / 95.58 = 0.20)."
+  },
+  {
+    "item": "Efficiency calculation (Standard Panel)",
+    "claim": "η = 19.12 / 106.20 * 100% = 18.0%",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation matches provided formula and table data (19.12 / 106.20 = 0.1800...)."
+  },
+  {
+    "item": "Efficiency calculation (High-End Cell)",
+    "claim": "η = 19.12 / 79.65 * 100% = 24.0%",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation matches provided formula and table data (19.12 / 79.65 = 0.2400...)."
+  },
+  {
+    "item": "Quiz Answer 1",
+    "claim": "Efficiency measures useful energy out divided by energy in.",
+    "source": "2",
+    "pass": true,
+    "note": "Reflects the physics definition mentioned in physics.body_2 and Source 2 context."
+  },
+  {
+    "item": "Bilingual agreement (Indonesian labels)",
+    "claim": "The Indonesian translation uses decimal commas and correct thousands separators.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "The document correctly uses '3,77 MW' and '5,31 jt' with appropriate localized formatting."
+  }
+]

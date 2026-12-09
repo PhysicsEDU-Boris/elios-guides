@@ -1,0 +1,290 @@
+{
+  "_example": false,
+  "_issue": "18",
+  "_slug": "indonesia-rooftop-solar-energy",
+  "_theme": "energy",
+  "_formula": "efficiency",
+  "_keywords": [
+    "solar",
+    "energy",
+    "tenaga",
+    "surya"
+  ],
+  "_date": "2026-12-09",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "J&V Energy Completes 3.77MW Rooftop Solar Project in Indonesia with TotalEnergies ENEOS",
+      "date": "2026-12-09",
+      "url": "https://en.antaranews.com/news/448635/jv-energy-completes-377mw-rooftop-solar-project-in-indonesia-with-totalenergies-eneos",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "WMO",
+      "title": "Energy",
+      "date": "2026-07-16",
+      "url": "https://wmo.int/topics/energy",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/David_Faiman_of_the_Ben-Gurion_National_Solar_Energy_Center.jpg",
+      "license": "CC BY 3.0",
+      "credit": "David Shankbone / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_2019_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Lh0035200073 / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 20.0,
+  "_graph.2.raw": 18.0,
+  "_graph.3.raw": 24.0,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Efficiency is useful energy out divided by energy in.",
+      "wrong": {
+        "a": "Power is not efficiency.",
+        "c": "Voltage does not equal efficiency.",
+        "d": "Time is not efficiency."
+      }
+    },
+    "2": {
+      "why": "Eout is the useful energy produced by the system.",
+      "wrong": {
+        "b": "Ein is input energy.",
+        "c": "Temperature is not energy out.",
+        "d": "Mass is not energy."
+      }
+    },
+    "3": {
+      "why": "Solar panels convert sunlight into clean electricity without burning coal.",
+      "wrong": {
+        "a": "Coal makes greenhouse gases.",
+        "b": "Diesel generators pollute the air.",
+        "d": "Gas heating burns fossil fuels."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does efficiency measure in an energy system?",
+      "options": [
+        "Total power generated",
+        "Useful energy out divided by energy in",
+        "Operating temperature",
+        "Panel weight and area"
+      ],
+      "answer": 1,
+      "explanation": "Efficiency compares useful energy output to energy input."
+    },
+    {
+      "question": "In η = Eout ÷ Ein × 100%, what is Eout?",
+      "options": [
+        "Useful energy output",
+        "Energy input from sunlight",
+        "Heat lost to air",
+        "Total solar radiation"
+      ],
+      "answer": 0,
+      "explanation": "Eout represents the useful energy produced."
+    },
+    {
+      "question": "Why are Indonesian factories adopting rooftop solar?",
+      "options": [
+        "To burn more coal",
+        "To increase diesel use",
+        "To cut carbon emissions and save costs",
+        "To increase room temperature"
+      ],
+      "answer": 2,
+      "explanation": "Rooftop solar helps cut emissions and lowers electricity costs."
+    },
+    {
+      "question": "What is the unit of energy?",
+      "options": [
+        "Watt",
+        "Joule",
+        "Volt",
+        "Ampere"
+      ],
+      "answer": 1,
+      "explanation": "Energy is measured in joules."
+    },
+    {
+      "question": "What primary source provides climate and weather insights for energy?",
+      "options": [
+        "WMO",
+        "NASA Art",
+        "Sports News",
+        "Movie DB"
+      ],
+      "answer": 0,
+      "explanation": "The World Meteorological Organization tracks weather and climate risks for energy."
+    },
+    {
+      "question": "What energy source still dominates Indonesia's grid?",
+      "options": [
+        "Coal",
+        "Wind",
+        "Nuclear",
+        "Geothermal only"
+      ],
+      "answer": 0,
+      "explanation": "Coal accounts for around two-thirds of Indonesia's electricity generation."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a small solar calculator or panel under sunlight",
+      "a shaded card or hand over the panel",
+      "the screen showing numbers fading or zeroing"
+    ],
+    "safety": [
+      "no mains electricity, no high voltage",
+      "only hands in the photo"
+    ],
+    "pass_if": "The photos show the solar device working in light and stopping when shaded."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#18 · 9 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 18 · Renewable energy in Indonesia",
+  "cover.title": "Solar energy for factories",
+  "cover.subtitle": "A new rooftop solar project brings clean energy to Indonesian factories. See how solar panels turn sunlight into electricity [1].",
+  "cover.image_caption": "Archive photo · energy",
+  "cover.news_date": "News: 9 Dec 2026",
+  "cover.place": "Indonesia",
+  "cover.topic": "Solar power generation",
+  "cover.subject": "Physics · Energy",
+  "quest.1.desc": "Read about Indonesia's new solar project",
+  "quest.2.desc": "Learn how efficiency measures energy",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "The new rooftop solar project is expected to generate 5.31 million kWh in its first year!",
+  "story.title": "Clean energy on factory roofs",
+  "story.lead": "J&V Energy completed a 3.77 MW rooftop solar project in Indonesia with TotalEnergies ENEOS [1]. The system supplies green electricity to a footwear manufacturer [1].",
+  "story.image_caption": "Archive photo · Solar",
+  "story.image_credit": "Lh0035200073 / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "3.77 MW",
+  "stat.2.value": "5.31 mln",
+  "stat.3.value": "4,410 t",
+  "stat.1.label": "rooftop solar project capacity in Indonesia",
+  "stat.2.label": "kWh of electricity generated in year one",
+  "stat.3.label": "carbon emissions avoided every year",
+  "story.body_1": "Coal still accounts for around two-thirds of Indonesia's electricity generation [1]. As global supply chains demand green practices, export manufacturers are turning to rooftop solar [1]. This 3.77 MW installation helps cut emissions and lowers electricity costs [1].",
+  "story.body_2": "Weather and climate variability affect energy systems worldwide [2]. Solar projects provide a reliable, renewable source of power that helps businesses reduce their carbon footprint [1].",
+  "timeline.1.date": "Morning",
+  "timeline.2.date": "Noon",
+  "timeline.3.date": "Evening",
+  "timeline.1.text": "Sunlight hits rooftop solar panels as production begins.",
+  "timeline.2.text": "Panels generate peak electrical power under strong midday sun.",
+  "timeline.3.text": "Generation drops as sunset approaches, completing the cycle.",
+  "physics.title": "Efficiency of energy conversion",
+  "physics.body_1": "When solar panels capture sunlight, not all incoming energy becomes electricity. Efficiency compares useful energy output to total energy in sunlight.",
+  "physics.body_2": "Higher efficiency means a panel converts more sunlight into usable power. We calculate efficiency as useful energy out divided by total energy in, multiplied by 100 percent.",
+  "physics.equation": "η = Eout ÷ Ein × 100%",
+  "physics.equation_name": "Efficiency equation",
+  "legend.1.symbol": "η",
+  "legend.1.meaning": "efficiency",
+  "legend.1.unit": "%",
+  "legend.2.symbol": "Eout",
+  "legend.2.meaning": "useful energy out",
+  "legend.2.unit": "joule (J)",
+  "legend.3.symbol": "Ein",
+  "legend.3.meaning": "energy in",
+  "legend.3.unit": "joule (J)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We assume steady sunlight intensity and ignore minor inverter losses.",
+  "example.step_1": "Eout = 19.12 GJ, Ein = 95.58 GJ",
+  "example.step_2": "η = 19.12 ÷ 95.58 × 100%",
+  "example.step_3": "Divide and multiply: η = 20%",
+  "example.result": "η = 20%",
+  "table.h1": "System Type",
+  "table.h2": "Energy In (GJ)",
+  "table.h3": "Efficiency (%)",
+  "table.r1c1": "Rooftop Solar",
+  "table.r1c2": "95.58",
+  "table.r1c3": "20.0%",
+  "table.r2c1": "Standard Panel",
+  "table.r2c2": "106.20",
+  "table.r2c3": "18.0%",
+  "table.r3c1": "High-End Cell",
+  "table.r3c2": "79.65",
+  "table.r3c3": "24.0%",
+  "table.note": "Systems achieve different efficiencies from sunlight.",
+  "graph.title": "Solar panel conversion efficiency",
+  "graph.1.label": "Solar",
+  "graph.2.label": "Standard",
+  "graph.3.label": "High-End",
+  "graph.1.value": "20.0%",
+  "graph.2.value": "18.0%",
+  "graph.3.value": "24.0%",
+  "graph.note": "Higher efficiency turns more sunlight into electricity.",
+  "physics.tip": "Efficiency tells you what percentage of incoming energy successfully becomes useful work.",
+  "mission.title": "Solar Energy Mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "What does efficiency measure in an energy system?",
+  "quiz.1.a": "Total power generated",
+  "quiz.1.b": "Useful energy over input",
+  "quiz.1.c": "Operating temperature",
+  "quiz.1.d": "Panel weight and area",
+  "quiz.2.question": "In η = Eout ÷ Ein × 100%, what is Eout?",
+  "quiz.2.a": "Useful energy output",
+  "quiz.2.b": "Energy input from sunlight",
+  "quiz.2.c": "Heat lost to air",
+  "quiz.2.d": "Total solar radiation",
+  "quiz.3.question": "Why are Indonesian factories adopting rooftop solar?",
+  "quiz.3.a": "To burn more coal",
+  "quiz.3.b": "To increase diesel use",
+  "quiz.3.c": "To cut carbon and save costs",
+  "quiz.3.d": "To increase room temperature",
+  "lab.title": "Test a solar calculator under light",
+  "lab.step_1": "Find a small solar calculator or solar panel toy.",
+  "lab.step_2": "Place it under a bright lamp or near a sunny window.",
+  "lab.step_3": "Cover the solar cell with your hand and watch screen.",
+  "lab.question": "What happened to the screen when covered? Explain using energy.",
+  "badge.name": "Solar Explorer",
+  "badge.text": "You explored solar energy and panel efficiency.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Efficiency",
+  "glossary.2.term": "Rooftop solar",
+  "glossary.3.term": "Carbon reduction",
+  "glossary.1.def": "Share of incoming energy turned into useful work.",
+  "glossary.2.def": "Solar panels installed on roofs to generate power.",
+  "glossary.3.def": "Lowering greenhouse gas emissions into atmosphere.",
+  "label.sources": "Sources",
+  "source.1": "[1] ANTARA, J&V Energy 3.77MW Rooftop Solar Project in Indonesia with TotalEnergies ENEOS, 9 Dec 2026",
+  "source.2": "[2] WMO, Energy, 16 Jul 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Illustrations and diagrams by ELIOS."
+}
