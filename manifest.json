@@ -1,6 +1,77 @@
 {
   "guides": [
     {
+      "revision": "6e58880c3c0f016e3c9e4f09816319e1d4b5123d101eb6befb05c86dfd0f9135",
+      "date": "2026-12-09",
+      "issue": "18",
+      "slug": "indonesia-rooftop-solar-energy",
+      "xp": 60,
+      "title": {
+        "en": "Solar energy for factories",
+        "id": "Energi surya untuk pabrik"
+      },
+      "topic": {
+        "en": "Solar power generation",
+        "id": "Pembangkitan surya"
+      },
+      "cover": {
+        "en": "issues/2026-12-09/elios-guide-18-indonesia-rooftop-solar-energy-cover-en.png",
+        "id": "issues/2026-12-09/elios-guide-18-indonesia-rooftop-solar-energy-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-12-09/elios-guide-18-indonesia-rooftop-solar-energy-en.pdf",
+        "id": "issues/2026-12-09/elios-guide-18-indonesia-rooftop-solar-energy-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-12-09/en.json",
+        "id": "issues/2026-12-09/id.json"
+      },
+      "schema": 2,
+      "theme": "energy",
+      "photo": {
+        "src": "issues/2026-12-09/photo.jpg",
+        "thumb": "issues/2026-12-09/photo-800.jpg",
+        "w": 2000,
+        "h": 1499,
+        "caption": {
+          "en": "Archive photo · energy",
+          "id": "Foto arsip · energy"
+        },
+        "credit": "David Shankbone / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/David_Faiman_of_the_Ben-Gurion_National_Solar_Energy_Center.jpg"
+      },
+      "content_sha": {
+        "en": "f764852ab9f840fd7ced24d1ab917f7f025f9e57eb6e3ac43fb8c99711f599ad",
+        "id": "727ca59da06c06a403d8136b037883f6945fdab1fbb073051a27e4c3ef66426b"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "efficiency",
+      "sources": [
+        "en.antaranews.com/news/448635/jv-energy-completes-377mw-rooftop-solar-project-in-indonesia-with-totalenergies-eneos",
+        "wmo.int/topics/energy"
+      ],
+      "terms": [
+        "clean",
+        "energy",
+        "factorie",
+        "factory",
+        "generation",
+        "power",
+        "roof",
+        "rooftop",
+        "solar",
+        "surya",
+        "tenaga"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "4a2c43a00ef9580eacb080546f15f3cc0d6cb91a0b2e8211475e551a5a43287f",
       "date": "2026-12-07",
       "issue": "17",
@@ -1097,5 +1168,5 @@
       }
     }
   ],
-  "updated": "2026-12-07T08:55:20+07:00"
+  "updated": "2026-12-09T11:37:55+07:00"
 }
