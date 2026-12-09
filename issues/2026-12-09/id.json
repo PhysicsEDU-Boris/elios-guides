@@ -1,0 +1,330 @@
+{
+  "_example": false,
+  "_issue": "18",
+  "_slug": "indonesia-rooftop-solar-energy",
+  "_theme": "energy",
+  "_formula": "efficiency",
+  "_keywords": [
+    "solar",
+    "energi",
+    "surya",
+    "panel"
+  ],
+  "_date": "2026-12-09",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "J&V Energy Completes 3.77MW Rooftop Solar Project in Indonesia with TotalEnergies ENEOS",
+      "date": "2026-12-09",
+      "url": "https://en.antaranews.com/news/448635/jv-energy-completes-377mw-rooftop-solar-project-in-indonesia-with-totalenergies-eneos",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "WMO",
+      "title": "Energy",
+      "date": "2026-07-16",
+      "url": "https://wmo.int/topics/energy",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/David_Faiman_of_the_Ben-Gurion_National_Solar_Energy_Center.jpg",
+      "license": "CC BY 3.0",
+      "credit": "David Shankbone / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_2019_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Lh0035200073 / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 20.0,
+  "_graph.2.raw": 18.0,
+  "_graph.3.raw": 24.0,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Efisiensi adalah energi berguna yang dihasilkan dibagi energi masuk.",
+      "wrong": {
+        "a": "Daya bukanlah efisiensi.",
+        "c": "Tegangan bukan efisiensi.",
+        "d": "Waktu bukan efisiensi."
+      }
+    },
+    "2": {
+      "why": "Eout adalah energi berguna yang dikeluarkan oleh sistem.",
+      "wrong": {
+        "b": "Ein adalah energi masuk.",
+        "c": "Suhu bukan energi keluar.",
+        "d": "Massa bukan energi."
+      }
+    },
+    "3": {
+      "why": "Panel surya ubah cahaya matahari jadi listrik bersih tanpa batu bara.",
+      "wrong": {
+        "a": "Batu bara hasilkan gas rumah kaca.",
+        "b": "Genset diesel cermari udara.",
+        "d": "Pemanas gas bakar bahan bakar."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa yang diukur efisiensi dalam sistem energi?",
+      "options": [
+        "Total daya yang dihasilkan",
+        "Energi berguna keluar dibagi energi masuk",
+        "Suhu operasional sistem",
+        "Berat dan luas panel surya"
+      ],
+      "answer": 1,
+      "explanation": "Efisiensi membandingkan energi berguna yang keluar dengan energi masuk."
+    },
+    {
+      "question": "Dalam η = Eout ÷ Ein × 100%, apakah Eout itu?",
+      "options": [
+        "Keluaran energi yang berguna",
+        "Masukan energi dari cahaya matahari",
+        "Panas yang hilang ke udara",
+        "Total radiasi surya global"
+      ],
+      "answer": 0,
+      "explanation": "Eout mewakili energi berguna yang dihasilkan."
+    },
+    {
+      "question": "Mengapa pabrik di Indonesia mengadopsi surya atap?",
+      "options": [
+        "Untuk membakar lebih banyak batu bara",
+        "Untuk meningkatkan pemakaian diesel",
+        "Untuk potong emisi karbon dan hemat biaya",
+        "Untuk menaikkan suhu ruangan pabrik"
+      ],
+      "answer": 2,
+      "explanation": "Surya atap bantu potong emisi dan tekan biaya listrik."
+    },
+    {
+      "question": "Apa satuan dari energi?",
+      "options": [
+        "Watt",
+        "Joule",
+        "Volt",
+        "Ampere"
+      ],
+      "answer": 1,
+      "explanation": "Energi diukur dalam joule."
+    },
+    {
+      "question": "Sumber utama mana yang pantau cuaca dan iklim untuk energi?",
+      "options": [
+        "WMO",
+        "NASA Art",
+        "Berita Olahraga",
+        "Basis Film"
+      ],
+      "answer": 0,
+      "explanation": "Organisasi Meteorologi Dunia (WMO) pantau risiko cuaca dan iklim untuk energi."
+    },
+    {
+      "question": "Sumber energi apa yang masih kuasai jaringan listrik Indonesia?",
+      "options": [
+        "Batu bara",
+        "Angin",
+        "Nuklir",
+        "Panas bumi saja"
+      ],
+      "answer": 0,
+      "explanation": "Batu bara menyumbang sekitar dua pertiga pembangkit listrik Indonesia."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "kalkulator surya kecil atau panel di bawah cahaya",
+      "tangan atau kartu menutupi panel",
+      "layar redup atau mati saat ditutup"
+    ],
+    "safety": [
+      "tanpa listrik PLN, tanpa tegangan tinggi",
+      "hanya tangan dalam foto"
+    ],
+    "pass_if": "Foto menunjukkan perangkat surya aktif saat terang dan mati saat tertutup."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#18 · 9 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 18 · Energi terbarukan di Indonesia",
+  "cover.title": "Energi surya untuk pabrik",
+  "cover.subtitle": "Proyek surya atap baru bawa energi bersih ke pabrik. Lihat cara panel surya ubah cahaya jadi listrik [1].",
+  "cover.image_caption": "Foto arsip · energy",
+  "cover.news_date": "Berita: 9 Des 2026",
+  "cover.place": "Indonesia",
+  "cover.topic": "Pembangkitan surya",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca proyek surya baru di Indonesia",
+  "quest.2.desc": "Pelajari cara efisiensi ukur energi",
+  "quest.3.desc": "Kuis, lab mini dan lencana",
+  "cover.read_time": "12 min baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Proyek surya atap baru diperkirakan hasilkan 5,31 juta kWh pada tahun pertama!",
+  "story.title": "Energi bersih di atap pabrik",
+  "story.lead": "J&V Energy selesaikan proyek surya atap 3,77 MW di Indonesia bersama TotalEnergies ENEOS [1]. Sistem pasok listrik hijau ke pabrik [1].",
+  "story.image_caption": "Foto arsip · Solar",
+  "story.image_credit": "Lh0035200073 / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "3,77 MW",
+  "stat.2.value": "5,31 jt",
+  "stat.3.value": "4.410 t",
+  "stat.1.label": "kapasitas proyek surya atap di Indonesia",
+  "stat.2.label": "kWh listrik yang dihasilkan tahun pertama",
+  "stat.3.label": "emisi karbon yang dicegah setiap tahun",
+  "story.body_1": "Batu bara masih sumbang sekitar dua pertiga listrik Indonesia [1]. Saat rantai pasok global tuntut praktik hijau, pabrik beralih ke surya atap [1]. Instalasi 3,77 MW ini bantu kurangi emisi dan tekan biaya listrik [1].",
+  "story.body_2": "Variabilitas cuaca dan iklim pengaruhi sistem energi di dunia [2]. Proyek surya sediakan sumber terbarukan andal yang bantu bisnis turunkan jejak karbon [1].",
+  "timeline.1.date": "Pagi",
+  "timeline.2.date": "Siang",
+  "timeline.3.date": "Sore",
+  "timeline.1.text": "Cahaya matahari menyinari panel surya saat produksi mulai.",
+  "timeline.2.text": "Panel hasilkan daya puncak di bawah terik matahari siang.",
+  "timeline.3.text": "Produksi turun menjelang matahari terbenam.",
+  "physics.title": "Efisiensi konversi energi",
+  "physics.body_1": "Saat panel surya tangkap cahaya, tidak semua energi masuk jadi listrik. Efisiensi bandingkan energi berguna dengan total energi cahaya.",
+  "physics.body_2": "Efisiensi lebih tinggi berarti panel ubah lebih banyak cahaya jadi daya berguna. Kita hitung efisiensi sebagai energi keluar dibagi masuk, dikali 100 persen.",
+  "physics.equation": "η = Eout ÷ Ein × 100%",
+  "physics.equation_name": "Persamaan efisiensi",
+  "legend.1.symbol": "η",
+  "legend.1.meaning": "efisiensi",
+  "legend.1.unit": "%",
+  "legend.2.symbol": "Eout",
+  "legend.2.meaning": "energi berguna keluar",
+  "legend.2.unit": "joule (J)",
+  "legend.3.symbol": "Ein",
+  "legend.3.meaning": "energi masuk",
+  "legend.3.unit": "joule (J)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kami asumsi intensitas cahaya stabil dan abaikan kerugian inverter.",
+  "example.step_1": "Eout = 19,12 GJ, Ein = 95,58 GJ",
+  "example.step_2": "η = 19,12 ÷ 95,58 × 100%",
+  "example.step_3": "Bagi dan kali: η = 20%",
+  "example.result": "η = 20%",
+  "table.h1": "Jenis Sistem",
+  "table.h2": "Energi Masuk (GJ)",
+  "table.h3": "Efisiensi (%)",
+  "table.r1c1": "Surya Atap",
+  "table.r1c2": "95,58",
+  "table.r1c3": "20,0%",
+  "table.r2c1": "Panel Standar",
+  "table.r2c2": "106,20",
+  "table.r2c3": "18,0%",
+  "table.r3c1": "Sel Unggulan",
+  "table.r3c2": "79,65",
+  "table.r3c3": "24,0%",
+  "table.note": "Sistem capai efisiensi berbeda dari cahaya.",
+  "graph.title": "Efisiensi konversi panel surya",
+  "graph.1.label": "Surya",
+  "graph.2.label": "Standar",
+  "graph.3.label": "Unggulan",
+  "graph.1.value": "20,0%",
+  "graph.2.value": "18,0%",
+  "graph.3.value": "24,0%",
+  "graph.note": "Efisiensi tinggi ubah lebih banyak cahaya jadi listrik.",
+  "physics.tip": "Efisiensi beri tahu persentase energi masuk yang sukses jadi kerja berguna.",
+  "mission.title": "Misi Energi Surya",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Apa yang diukur efisiensi dalam sistem energi?",
+  "quiz.1.a": "Total daya yang dihasilkan",
+  "quiz.1.b": "Energi keluar dibagi masuk",
+  "quiz.1.c": "Suhu operasional sistem",
+  "quiz.1.d": "Berat dan luas panel surya",
+  "quiz.2.question": "Dalam η = Eout ÷ Ein × 100%, apakah Eout itu?",
+  "quiz.2.a": "Keluaran energi yang berguna",
+  "quiz.2.b": "Masukan energi surya",
+  "quiz.2.c": "Panas yang hilang ke udara",
+  "quiz.2.d": "Total radiasi surya global",
+  "quiz.3.question": "Mengapa pabrik di Indonesia mengadopsi surya atap?",
+  "quiz.3.a": "Untuk bakar batu bara",
+  "quiz.3.b": "Untuk pakai diesel",
+  "quiz.3.c": "Untuk potong emisi dan biaya",
+  "quiz.3.d": "Untuk naikkan suhu ruang",
+  "lab.title": "Uji kalkulator surya di bawah cahaya",
+  "lab.step_1": "Temukan kalkulator surya kecil atau mainan panel surya.",
+  "lab.step_2": "Letakkan di bawah lampu terang atau dekat jendela cerah.",
+  "lab.step_3": "Tutup sel surya dengan tanganmu dan amati layarnya.",
+  "lab.question": "Apa yang terjadi pada layar saat ditutup? Jelaskan pakai energi.",
+  "badge.name": "Penjelajah Surya",
+  "badge.text": "Kamu telah teliti energi surya dan efisiensi panel.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Efisiensi",
+  "glossary.2.term": "Surya atap",
+  "glossary.3.term": "Reduksi karbon",
+  "glossary.1.def": "Bagian energi masuk yang sukses diubah jadi kerja berguna.",
+  "glossary.2.def": "Panel surya yang dipasang di atap bangunan untuk hasilkan daya.",
+  "glossary.3.def": "Penurunan emisi gas rumah kaca ke dalam atmosfer.",
+  "label.sources": "Sumber",
+  "source.1": "[1] ANTARA, J&V Energy 3.77MW Rooftop Solar Project in Indonesia with TotalEnergies ENEOS, 9 Des 2026",
+  "source.2": "[2] WMO, Energy, 16 Jul 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Ilustrasi dan diagram oleh ELIOS.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT",
+  "label.lab": "LAB MINI",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu"
+}
