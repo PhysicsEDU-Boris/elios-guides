@@ -1,0 +1,364 @@
+{
+  "_example": false,
+  "_issue": "19",
+  "_slug": "hawaiian-coral-reef-storm-insurance",
+  "_theme": "storm",
+  "_formula": "newton-second-law",
+  "_keywords": [
+    "coral",
+    "reef",
+    "storm",
+    "insurance",
+    "karang",
+    "badai",
+    "asuransi"
+  ],
+  "_date": "2026-12-10",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay",
+      "title": "Hawaiian coral reefs got big payouts this storm season as insurance gains momentum",
+      "date": "2026-12-09",
+      "url": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "NOAA",
+      "title": "How do coral reefs protect coasts?",
+      "date": "2026-09-23",
+      "url": "https://oceanservice.noaa.gov/facts/coral_protect.html",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Black_storm_Clownfish_among_coral.jpg",
+      "license": "CC0",
+      "credit": "Bruxton / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Tropical_Cyclone_Intensifies_in_the_Coral_Sea_%28NESDIS_2019-03-18%29.jpg",
+      "license": "Public domain",
+      "credit": "NOAA / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 2000,
+  "_graph.2.raw": 4000,
+  "_graph.3.raw": 8000,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Hukum kedua Newton menyatakan bahwa gaya sama dengan massa dikali percepatan (F = m × a).",
+      "wrong": {
+        "a": "Jarak dibagi waktu adalah kecepatan.",
+        "c": "Massa dibagi volume adalah massa jenis.",
+        "d": "Tegangan kali arus adalah daya listrik."
+      }
+    },
+    "2": {
+      "why": "Melipatgandakan massa dengan percepatan tetap akan melipatgandakan gaya total.",
+      "wrong": {
+        "b": "Gaya berkurang",
+        "c": "Gaya tetap sama",
+        "d": "Gaya berlipat empat"
+      }
+    },
+    "3": {
+      "why": "Asuransi terumbu karang memberikan dana langsung untuk memasang kembali karang yang patah setelah badai.",
+      "wrong": {
+        "a": "Asuransi menghentikan semua badai.",
+        "b": "Asuransi menghentikan polusi air.",
+        "d": "Asuransi memanaskan samudra."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti F dalam rumus F = m × a?",
+      "options": [
+        "Frekuensi",
+        "Gaya total",
+        "Tekanan fluida",
+        "Gesekan"
+      ],
+      "answer": 1,
+      "explanation": "F mewakili gaya total yang diukur dalam Newton (N)."
+    },
+    {
+      "question": "Apa satuan massa m dalam fisika?",
+      "options": [
+        "Gram",
+        "Kilogram",
+        "Newton",
+        "Joule"
+      ],
+      "answer": 1,
+      "explanation": "Massa diukur dalam kilogram (kg)."
+    },
+    {
+      "question": "Jika massa 100 kg dan percepatan 2 m/s², berapa gayanya?",
+      "options": [
+        "50 N",
+        "102 N",
+        "200 N",
+        "400 N"
+      ],
+      "answer": 2,
+      "explanation": "F = 100 × 2 = 200 N."
+    },
+    {
+      "question": "Apa yang dilakukan gelombang badai terhadap terumbu karang?",
+      "options": [
+        "Membuatnya tetap dingin",
+        "Memberi nutrisi",
+        "Merobohkan dan memecahkan koloni karang besar",
+        "Membuat air lebih asin"
+      ],
+      "answer": 2,
+      "explanation": "Gelombang bertenaga badai memecahkan dan merobohkan koloni karang besar."
+    },
+    {
+      "question": "Jenis asuransi apa yang cair otomatis saat ambang batas badai tercapai?",
+      "options": [
+        "Asuransi ganti rugi",
+        "Asuransi parametrik",
+        "Asuransi kesehatan",
+        "Asuransi mobil"
+      ],
+      "answer": 1,
+      "explanation": "Asuransi parametrik cair ketika parameter kejadian tertentu seperti kecepatan angin terpenuhi."
+    },
+    {
+      "question": "Apa satuan percepatan dalam F = m × a?",
+      "options": [
+        "m/s",
+        "m/s²",
+        "N/kg",
+        "J/s"
+      ],
+      "answer": 1,
+      "explanation": "Percepatan adalah perubahan kecepatan per detik, diukur dalam m/s²."
+    },
+    {
+      "question": "Bagaimana tim konservasi memperbaiki karang yang patah setelah badai?",
+      "options": [
+        "Mengecatnya",
+        "Menyemen dan memasangnya kembali",
+        "Membekukannya",
+        "Membakarnya"
+      ],
+      "answer": 1,
+      "explanation": "Tim menggunakan semen dan epoksi untuk memasang kembali pecahan karang."
+    },
+    {
+      "question": "Organisasi mana yang membeli polis asuransi terumbu karang pertama?",
+      "options": [
+        "NASA",
+        "The Nature Conservancy (TNC)",
+        "UNICEF",
+        "WHO"
+      ],
+      "answer": 1,
+      "explanation": "TNC bermitra dengan perusahaan asuransi untuk melindungi terumbu karang."
+    },
+    {
+      "question": "Mengapa terumbu karang penting bagi garis pantai manusia?",
+      "options": [
+        "Membuat kapal lebih cepat",
+        "Menyerap energi gelombang dan mencegah banjir",
+        "Menghasilkan listrik",
+        "Menciptakan angin"
+      ],
+      "answer": 1,
+      "explanation": "Terumbu karang melindungi garis pantai dengan menyerap energi gelombang."
+    },
+    {
+      "question": "Jika percepatan digandakan saat massa tetap, gaya akan...",
+      "options": [
+        "menjadi setengahnya",
+        "tetap sama",
+        "berganda dua",
+        "berlipat empat"
+      ],
+      "answer": 2,
+      "explanation": "Gaya berbanding lurus dengan percepatan."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "mainan kecil atau balok yang mewakili karang di dalam nampan air dangkal",
+      "gelombang lembut buatan tangan yang menunjukkan gerakan air",
+      "penggaris yang mengukur pergeseran atau benturan"
+    ],
+    "safety": [
+      "tanpa nyala api, tanpa air panas, tanpa listrik",
+      "hanya tangan dalam foto"
+    ],
+    "pass_if": "Foto menunjukkan setup nampan, gelombang air buatan tangan, dan efeknya pada balok."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#19 · 10 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 19 · 2026",
+  "cover.title": "Badai, karang & gaya",
+  "cover.subtitle": "Saat badai menghantam Hawaii, gelombang kuat menguji terumbu karang. Pelajari fisika di balik gaya badai dan dana asuransi pemulihan karang.",
+  "cover.image_caption": "Foto arsip · storm",
+  "cover.news_date": "Berita: 9 Des 2026",
+  "cover.place": "Hawaii, AS",
+  "cover.topic": "Asuransi karang",
+  "cover.subject": "Fisika · Hukum Newton",
+  "quest.1.desc": "Baca tentang asuransi terumbu karang",
+  "quest.2.desc": "Gunakan F = m × a untuk gaya badai",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12 min baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Badai Lala memicu klaim asuransi terumbu karang pertama senilai $200.000 untuk memulihkan koloni karang yang patah.",
+  "story.title": "Asuransi terumbu karang",
+  "story.lead": "Pertengahan Agustus, Badai Lala menerjang pantai Hawaii [1]. Gelombang bertenaga badai menghantam garis pantai dan merobohkan koloni karang besar [1].",
+  "story.image_caption": "Foto arsip · Tropical Cyclone Intensifies in the Coral Sea (NESDIS )",
+  "story.image_credit": "NOAA / Wikimedia Commons, Public domain",
+  "stat.1.value": "$200.000",
+  "stat.2.value": "$300.000",
+  "stat.3.value": "7.000",
+  "stat.1.label": "klaim asuransi pertama setelah Badai Lala",
+  "stat.2.label": "klaim kedua setelah Badai Lowell",
+  "stat.3.label": "karang yang diberi kesempatan kedua lewat pemulihan",
+  "story.body_1": "Terumbu karang melindungi garis pantai dari badai parah dengan menyerap energi gelombang [2]. Ketika Badai Lala dan Lowell menghantam Hawaii, terjangan ombak menghancurkan sebagian karang dan menumbangkan koloni berusia ratusan tahun [1].",
+  "story.body_2": "Untuk mengatasi ini, kelompok konservasi menggunakan asuransi parametrik yang mencairkan dana secara langsung saat ambang batas badai tercapai [1]. Klaim senilai $200.000 dan $300.000 membantu membiayai staf, kapal, dan semen untuk memasang kembali karang [1].",
+  "timeline.1.date": "Agustus",
+  "timeline.2.date": "September",
+  "timeline.3.date": "Pemulihan",
+  "timeline.1.text": "Badai Lala memicu klaim asuransi karang pertama.",
+  "timeline.2.text": "Badai Lowell datang dan membawa klaim kedua.",
+  "timeline.3.text": "Tim menggunakan semen dan epoksi untuk merekatkan karang patah.",
+  "physics.title": "Gaya, massa & percepatan",
+  "physics.body_1": "Saat air badai menghantam terumbu karang, air memberikan dorongan yang kuat. Hukum kedua Newton menjelaskan bahwa gaya air yang bergerak bergantung pada massa dan percepatannya.",
+  "physics.body_2": "Persamaan menunjukkan bahwa gaya total sama dengan massa dikali percepatan. Gelombang yang lebih berat atau air yang bergerak lebih cepat menghasilkan gaya benturan yang jauh lebih besar.",
+  "physics.equation": "F = m × a",
+  "physics.equation_name": "Hukum kedua Newton",
+  "legend.1.symbol": "F",
+  "legend.1.meaning": "gaya total",
+  "legend.1.unit": "newton (N)",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "massa",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "a",
+  "legend.3.meaning": "percepatan",
+  "legend.3.unit": "m/s²",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kita berasumsi massa jenis air seragam dan percepatan konstan selama benturan gelombang.",
+  "example.step_1": "m = 500 kg air, a = 4 m/s²",
+  "example.step_2": "F = 500 × 4",
+  "example.step_3": "Kalikan: F = 2.000 N",
+  "example.result": "F = 2.000 N",
+  "table.h1": "Massa Air (kg)",
+  "table.h2": "Percepatan (m/s²)",
+  "table.h3": "Gaya Benturan (N)",
+  "table.r1c1": "500 kg",
+  "table.r1c2": "4 m/s²",
+  "table.r1c3": "2.000 N",
+  "table.r2c1": "1.000 kg",
+  "table.r2c2": "4 m/s²",
+  "table.r2c3": "4.000 N",
+  "table.r3c1": "2.000 kg",
+  "table.r3c2": "4 m/s²",
+  "table.r3c3": "8.000 N",
+  "table.note": "Massa air lebih besar menghasilkan gaya lebih besar.",
+  "graph.title": "Gaya benturan dengan peningkatan massa air",
+  "graph.1.label": "500 kg",
+  "graph.2.label": "1000 kg",
+  "graph.3.label": "2000 kg",
+  "graph.1.value": "2.000 N",
+  "graph.2.value": "4.000 N",
+  "graph.3.value": "8.000 N",
+  "graph.note": "Gaya tumbuh sebanding dengan massa air yang bergerak.",
+  "physics.tip": "Massa lebih besar atau percepatan lebih cepat berarti gaya benturan pada karang semakin kuat.",
+  "mission.title": "Misi selamatkan karang",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Apa rumus gaya total F dalam hukum kedua Newton?",
+  "quiz.1.a": "Kecepatan dibagi waktu",
+  "quiz.1.b": "Massa dikali percepatan",
+  "quiz.1.c": "Massa jenis dikali volume",
+  "quiz.1.d": "Tegangan kali arus",
+  "quiz.2.question": "Jika massa gelombang dilipatgandakan sementara percepatannya tetap, gayanya...",
+  "quiz.2.a": "berganda dua",
+  "quiz.2.b": "berkurang",
+  "quiz.2.c": "tetap sama",
+  "quiz.2.d": "berlipat empat",
+  "quiz.3.question": "Apa manfaat utama asuransi terumbu karang setelah badai?",
+  "quiz.3.a": "Menghentikan pembentukan badai",
+  "quiz.3.b": "Membersihkan polusi samudra",
+  "quiz.3.c": "Dana pemulihan karang",
+  "quiz.3.d": "Memanaskan air samudra",
+  "lab.title": "Lab gelombang karang",
+  "lab.step_1": "Isi nampan dengan sedikit air dan letakkan balok di dalamnya.",
+  "lab.step_2": "Gerakkan tangan di air untuk membuat gelombang ke arah balok.",
+  "lab.step_3": "Amati bagaimana air yang bergerak mendorong atau menggeser balok tersebut.",
+  "lab.question": "Apa yang terjadi saat ombak menabrak balok? Gunakan F = m x a.",
+  "badge.name": "Pelindung Karang",
+  "badge.text": "Kamu menemukan fisika gelombang badai dan asuransi karang.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Terumbu karang",
+  "glossary.2.term": "Asuransi parametrik",
+  "glossary.3.term": "Hukum kedua Newton",
+  "glossary.1.def": "Ekosistem laut yang melindungi pantai dari energi gelombang.",
+  "glossary.2.def": "Asuransi yang cair saat ambang batas badai tercapai.",
+  "glossary.3.def": "Hukum bahwa gaya total adalah massa kali percepatan.",
+  "label.sources": "Sumber",
+  "source.1": "[1] Mongabay, Hawaiian coral reefs got big payouts this storm season as insurance gains momentum, 9 Des 2026",
+  "source.2": "[2] NOAA, How do coral reefs protect coasts?, 23 Sep 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar sampul & cerita: Ilustrasi oleh ELIOS."
+}
