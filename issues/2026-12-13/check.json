@@ -1,0 +1,30 @@
+[
+  {
+    "item": "Indonesia disaster deaths 2026",
+    "claim": "457 people were killed by disasters in 2026 through Dec 8.",
+    "source": "1",
+    "pass": true,
+    "note": "Source confirms 457 deaths as of Dec 8, 2026."
+  },
+  {
+    "item": "Indonesia land burned 2026",
+    "claim": "2.9 million hectares of land burned across Indonesia in the year to end-October 2026.",
+    "source": "1",
+    "pass": true,
+    "note": "Source states 2.9 million hectares burned to end-October."
+  },
+  {
+    "item": "Newton's Second Law calculation",
+    "claim": "For a mass of 1,000 kg and acceleration of 3.0 m/s², the force is 3,000 N.",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation: 1,000 kg * 3.0 m/s² = 3,000 N."
+  },
+  {
+    "item": "Bilingual Indonesian translation",
+    "claim": "The month of December in Indonesian is Des.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Des is the correct standard abbreviation for Desember."
+  }
+]
