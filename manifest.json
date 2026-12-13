@@ -1,1 +1,78 @@
-{"updated": null, "guides": []}
+{
+  "updated": "2026-12-13T15:27:32+07:00",
+  "guides": [
+    {
+      "revision": "342be74d00940e6f14bfb0d9b7f81557c79e830beed22450be28be83e2578434",
+      "date": "2026-12-13",
+      "issue": "19",
+      "slug": "indonesia-wildfire-flash-floods",
+      "xp": 60,
+      "title": {
+        "en": "When wildfires meet the monsoon",
+        "id": "Saat kebakaran bertemu musim hujan"
+      },
+      "topic": {
+        "en": "Flash flood hazards",
+        "id": "Bahaya banjir bandang"
+      },
+      "cover": {
+        "en": "issues/2026-12-13/elios-guide-19-indonesia-wildfire-flash-floods-cover-en.png",
+        "id": "issues/2026-12-13/elios-guide-19-indonesia-wildfire-flash-floods-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-12-13/elios-guide-19-indonesia-wildfire-flash-floods-en.pdf",
+        "id": "issues/2026-12-13/elios-guide-19-indonesia-wildfire-flash-floods-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-12-13/en.json",
+        "id": "issues/2026-12-13/id.json"
+      },
+      "schema": 2,
+      "theme": "water",
+      "photo": {
+        "src": "issues/2026-12-13/photo.jpg",
+        "thumb": "issues/2026-12-13/photo-800.jpg",
+        "w": 2000,
+        "h": 1333,
+        "caption": {
+          "en": "Archive photo · water",
+          "id": "Foto arsip · water"
+        },
+        "credit": "Podstawko / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Red_Dragon_scuplture_during_River_Lee_flooding%2C_October_2023.jpg"
+      },
+      "content_sha": {
+        "en": "15199a6e4fac30224647b2c66dc6dcbefc543404f588fbe385cc8d29fd4595c2",
+        "id": "51775f60021d506831f35c84f0cb76845f97befb73053306fd0e1c40c38b6b48"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "newton-second-law",
+      "sources": [
+        "news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon",
+        "wmo.int/topics/water"
+      ],
+      "terms": [
+        "banjir",
+        "burned",
+        "flash",
+        "flood",
+        "hazard",
+        "hit",
+        "hujan",
+        "land",
+        "meet",
+        "monsoon",
+        "rain",
+        "when",
+        "wildfire"
+      ],
+      "pages": 4
+    }
+  ]
+}
