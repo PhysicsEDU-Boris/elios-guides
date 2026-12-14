@@ -1,0 +1,51 @@
+[
+  {
+    "item": "Indonesia corporate compliance statistics",
+    "claim": "Out of 842 producers guided, 386 registered, 79 submitted reports, and 26 carried out reduction measures by 2025.",
+    "source": "1",
+    "pass": true,
+    "note": "The statistics match the source text exactly."
+  },
+  {
+    "item": "Environment Ministry sanctions policy",
+    "claim": "Indonesia's Environment Ministry is preparing legal sanctions for manufacturers failing to meet waste reduction mandates.",
+    "source": "1",
+    "pass": true,
+    "note": "Confirmed by ANTARA article published 14 Dec 2026."
+  },
+  {
+    "item": "Physics definition of work",
+    "claim": "Work is the transfer of energy occurring when a force moves an object over a distance (W = F × s).",
+    "source": "calc",
+    "pass": true,
+    "note": "Standard physics formula applied correctly in the example calculations."
+  },
+  {
+    "item": "Calculation of work (Medium bin)",
+    "claim": "F = 500 N, s = 40 m results in W = 20,000 J.",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation: 500 N * 40 m = 20,000 J."
+  },
+  {
+    "item": "Calculation of work (Small cart)",
+    "claim": "F = 200 N, s = 50 m results in W = 10,000 J.",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation: 200 N * 50 m = 10,000 J."
+  },
+  {
+    "item": "Calculation of work (Heavy pallet)",
+    "claim": "F = 800 N, s = 30 m results in W = 24,000 J.",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation: 800 N * 30 m = 24,000 J."
+  },
+  {
+    "item": "UNEP Chemicals and Waste source",
+    "claim": "United Nations Environment Programme, Chemicals and Waste Management (2026).",
+    "source": "2",
+    "pass": false,
+    "note": "The provided URL returns a 404 error."
+  }
+]

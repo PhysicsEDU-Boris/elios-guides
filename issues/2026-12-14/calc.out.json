@@ -1,0 +1,17 @@
+{
+  "F_N": 500,
+  "s_m": 40,
+  "W_J": 20000,
+  "table_r1_F": 200,
+  "table_r1_s": 50,
+  "table_r1_W": 10000,
+  "graph_1_raw": 10000,
+  "table_r2_F": 500,
+  "table_r2_s": 40,
+  "table_r2_W": 20000,
+  "graph_2_raw": 20000,
+  "table_r3_F": 800,
+  "table_r3_s": 30,
+  "table_r3_W": 24000,
+  "graph_3_raw": 24000
+}
