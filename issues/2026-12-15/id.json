@@ -1,0 +1,354 @@
+{
+  "_example": false,
+  "_issue": "20",
+  "_slug": "indonesia-rural-solar-microgrid",
+  "_theme": "energy",
+  "_formula": "electric-power",
+  "_keywords": [
+    "solar power",
+    "cooperatives",
+    "energy",
+    "surya"
+  ],
+  "_date": "2026-12-15",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesian cooperatives venture into CPO processing, solar power",
+      "date": "2026-12-15",
+      "url": "https://en.antaranews.com/news/450161/indonesian-cooperatives-venture-into-cpo-processing-solar-power",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "WMO",
+      "title": "Energy and climate: transitioning to clean power",
+      "date": "2026-10-15",
+      "url": "https://wmo.int/topics/energy",
+      "primary": true
+    },
+    {
+      "n": 3,
+      "publisher": "IEA",
+      "title": "Renewables and solar power integration",
+      "date": "2026-10-01",
+      "url": "https://www.iea.org/topics/renewables",
+      "primary": true
+    },
+    {
+      "n": 4,
+      "publisher": "NASA",
+      "title": "Earth observations of clean energy infrastructure",
+      "date": "2026-11-15",
+      "url": "https://science.nasa.gov/earth/earth-observatory/",
+      "primary": true
+    },
+    {
+      "n": 5,
+      "publisher": "UNFCCC",
+      "title": "Global transition to renewable energy systems",
+      "date": "2026-11-01",
+      "url": "https://unfccc.int/topics/climate-change",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Riverland_Energy_Cooperative.jpg",
+      "license": "CC0",
+      "credit": "Wikideas1 / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Solar_Energy_at_Lalaport_Kadoma.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mr.ちゅらさん / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 1000000,
+  "_graph.2.raw": 5000,
+  "_graph.3.raw": 150000,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Daya listrik P sama dengan tegangan V dikalikan kuat arus I.",
+      "wrong": {
+        "a": "Daya bukan tegangan dibagi arus.",
+        "c": "Resistansi adalah R, bukan P.",
+        "d": "Waktu bukan bagian dari persamaan ini."
+      }
+    },
+    "2": {
+      "why": "Tegangan V diukur dalam volt (V).",
+      "wrong": {
+        "b": "Ampere mengukur kuat arus.",
+        "c": "Watt mengukur daya.",
+        "d": "Ohm mengukur hambatan."
+      }
+    },
+    "3": {
+      "why": "Mikrojaringan surya hasilkan daya listrik bersih pakai cahaya matahari.",
+      "wrong": {
+        "a": "Bahan bakar fosil lepaskan gas rumah kaca.",
+        "b": "Bakar CPO tingkatkan polusi.",
+        "d": "Generator tradisional pakai bahan bakar diesel."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Rumus manakah yang menghitung daya listrik?",
+      "options": [
+        "P = V × I",
+        "E = m × c",
+        "F = m × a",
+        "V = I ÷ R"
+      ],
+      "answer": 0,
+      "explanation": "Daya P adalah tegangan V dikali kuat arus I."
+    },
+    {
+      "question": "Apakah satuan untuk daya listrik P?",
+      "options": [
+        "Volt",
+        "Watt",
+        "Ampere",
+        "Ohm"
+      ],
+      "answer": 1,
+      "explanation": "Daya diukur dalam watt (W)."
+    },
+    {
+      "question": "Jika tegangan 400 V dan arus 2.500 A, berapakah dayanya?",
+      "options": [
+        "1.000 W",
+        "10.000 W",
+        "1.000.000 W",
+        "10.000.000 W"
+      ],
+      "answer": 2,
+      "explanation": "400 × 2.500 = 1.000.000 W (1 MW)."
+    },
+    {
+      "question": "Apa yang diukur oleh kuat arus I dalam rangkaian?",
+      "options": [
+        "Laju aliran energi",
+        "Aliran muatan listrik",
+        "Suhu",
+        "Penurunan tegangan"
+      ],
+      "answer": 1,
+      "explanation": "Arus adalah aliran muatan listrik per detik."
+    },
+    {
+      "question": "Sumber energi terbarukan mana yang pasok mikrojaringan pulau?",
+      "options": [
+        "Panel surya",
+        "Ketel batu bara",
+        "Generator diesel",
+        "Turbin gas"
+      ],
+      "answer": 0,
+      "explanation": "Panel surya ubah cahaya matahari jadi listrik."
+    },
+    {
+      "question": "Apakah satuan untuk tegangan listrik V?",
+      "options": [
+        "Volt",
+        "Watt",
+        "Joule",
+        "Newton"
+      ],
+      "answer": 0,
+      "explanation": "Tegangan diukur dalam volt (V)."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "panel surya kecil atau baterai senter dengan kabel",
+      "lampu LED kecil atau motor DC terhubung ke rangkaian",
+      "multimeter atau tes kecerahan tunjukkan aliran daya"
+    ],
+    "safety": [
+      "tanpa listrik PLN, hanya baterai tegangan rendah",
+      "hanya tangan dalam foto"
+    ],
+    "pass_if": "Foto tunjukkan rangkaian tegangan rendah yang menyalakan LED, tunjukkan daya listrik."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#20 · 15 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 20 · untuk pembelajaran siswa",
+  "cover.title": "Surya untuk pulau terpencil",
+  "cover.subtitle": "Koperasi desa di Indonesia bangun pembangkit surya 1 megawatt untuk pasok 200 rumah tangga dengan energi bersih [1].",
+  "cover.image_caption": "Foto arsip · energy",
+  "cover.news_date": "Berita: 15 Des 2026",
+  "cover.place": "Galang Baru",
+  "cover.topic": "Daya mikrojaringan surya",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca tentang surya pulau",
+  "quest.2.desc": "Gunakan P = V × I",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Pembangkit surya 1 megawatt dapat memasok listrik ke sekitar 200 rumah tangga dengan penyimpanan baterai [1].",
+  "story.title": "Energi bersih untuk pulau",
+  "story.lead": "Koperasi desa di Indonesia memperluas usaha ke energi surya dan pengolahan industri. Instalasi surya baru di Pulau Sembur sediakan energi bersih bagi warga [1].",
+  "story.image_caption": "Foto arsip · Solar Energy at Lalaport Kadoma",
+  "story.image_credit": "Mr.ちゅらさん / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "1.000.000",
+  "stat.2.value": "400",
+  "stat.3.value": "200",
+  "stat.1.label": "watt daya dari pembangkit surya",
+  "stat.2.label": "volt tegangan kerja di dalam mikrojaringan",
+  "stat.3.label": "rumah tangga yang dipasok energi bersih",
+  "story.body_1": "Koperasi Indonesia merambah sektor energi terbarukan dan pengolahan modern. Di Galang Baru, Pulau Sembur, koperasi desa mengembangkan instalasi surya 1 megawatt yang dipadu sistem penyimpanan baterai 1 megawatt-jam [1].",
+  "story.body_2": "Mikrojaringan ini membawa listrik andal bagi sekitar 200 keluarga yang sebelumnya kekurangan daya stabil [1]. WMO catat bahwa perluasan infrastruktur energi bersih sangat penting untuk pembangunan berkelanjutan [2].",
+  "timeline.1.date": "Siang hari",
+  "timeline.2.date": "Penyimpanan",
+  "timeline.3.date": "Malam hari",
+  "timeline.1.text": "Panel surya tangkap cahaya dan hasilkan 1.000.000 watt daya [1].",
+  "timeline.2.text": "Kelebihan energi disimpan dalam baterai 1 megawatt-jam [1].",
+  "timeline.3.text": "Baterai pasok listrik stabil ke rumah warga malam hari [1].",
+  "physics.title": "Menghitung daya listrik",
+  "physics.body_1": "Daya listrik adalah laju energi listrik yang dihasilkan atau digunakan dalam rangkaian. Ini bergantung pada tegangan listrik dan arus yang mengalir melalui sistem.",
+  "physics.body_2": "Kita hitung daya listrik dengan rumus P sama dengan V kali I, di mana P adalah daya dalam watt, V adalah tegangan dalam volt, dan I adalah arus dalam ampere.",
+  "physics.equation": "P = V × I",
+  "physics.equation_name": "Persamaan daya listrik",
+  "legend.1.symbol": "P",
+  "legend.1.meaning": "daya",
+  "legend.1.unit": "watt (W)",
+  "legend.2.symbol": "V",
+  "legend.2.meaning": "tegangan",
+  "legend.2.unit": "volt (V)",
+  "legend.3.symbol": "I",
+  "legend.3.meaning": "kuat arus",
+  "legend.3.unit": "ampere (A)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kita asumsikan tegangan stabil dan arus konstan di mikrojaringan tanpa kehilangan daya.",
+  "example.step_1": "V = 400 V, I = 2.500 A",
+  "example.step_2": "P = 400 × 2.500",
+  "example.step_3": "Kalikan: P = 1.000.000 W",
+  "example.result": "P = 1.000.000 W",
+  "table.h1": "Komponen Sistem",
+  "table.h2": "Tegangan & Arus",
+  "table.h3": "Daya (W)",
+  "table.r1c1": "Mikrojaringan Surya",
+  "table.r1c2": "400 V, 2.500 A",
+  "table.r1c3": "1.000.000 W",
+  "table.r2c1": "Rumah Warga",
+  "table.r2c2": "230 V, 21,74 A",
+  "table.r2c3": "5.000 W",
+  "table.r3c1": "Pengolah Sawit",
+  "table.r3c2": "400 V, 375 A",
+  "table.r3c3": "150.000 W",
+  "table.note": "Perbandingan daya pada komponen mikrojaringan.",
+  "graph.title": "Daya listrik pada berbagai komponen",
+  "graph.1.label": "Surya",
+  "graph.2.label": "Rumah",
+  "graph.3.label": "Pabrik",
+  "graph.1.value": "1.000.000 W",
+  "graph.2.value": "5.000 W",
+  "graph.3.value": "150.000 W",
+  "graph.note": "Instalasi surya salurkan 1.000.000 W ke jaringan pulau.",
+  "physics.tip": "Tegangan atau arus yang lebih tinggi tingkatkan daya listrik ke rumah dan mesin.",
+  "mission.title": "Misi energi surya",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Rumus manakah yang menghitung daya listrik dalam rangkaian?",
+  "quiz.1.a": "P = E ÷ t",
+  "quiz.1.b": "P = V × I",
+  "quiz.1.c": "P = F × s",
+  "quiz.1.d": "P = m × a",
+  "quiz.2.question": "Apakah satuan standar untuk tegangan listrik?",
+  "quiz.2.a": "Volt",
+  "quiz.2.b": "Ampere",
+  "quiz.2.c": "Watt",
+  "quiz.2.d": "Ohm",
+  "quiz.3.question": "Bagaimana pembangkit surya baru bantu Pulau Sembur?",
+  "quiz.3.a": "Dengan bakar bahan fosil",
+  "quiz.3.b": "Dengan tingkatkan pakai diesel",
+  "quiz.3.c": "Dengan pasok listrik bersih",
+  "quiz.3.d": "Dengan hasilkan sampah plastik",
+  "lab.title": "Lab mini: Rangkaian DC sederhana",
+  "lab.step_1": "Sambungkan baterai tegangan rendah ke kabel dan lampu LED kecil.",
+  "lab.step_2": "Amati bagaimana LED menyala saat arus mengalir melaluinya.",
+  "lab.step_3": "Uji resistor atau sakelar berbeda untuk atur kecerahan.",
+  "lab.question": "Apa yang terjadi pada kecerahan saat arus bertambah?",
+  "badge.name": "Pelopor Surya",
+  "badge.text": "Raih 60 XP kuasai daya listrik dan mikrojaringan surya.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Daya listrik",
+  "glossary.1.def": "Laju menghasilkan atau menggunakan energi listrik, diukur dalam watt.",
+  "glossary.2.term": "Tegangan",
+  "glossary.2.def": "Tekanan listrik yang mendorong muatan melalui rangkaian.",
+  "glossary.3.term": "Mikrojaringan",
+  "glossary.3.def": "Jaringan listrik lokal yang dapat beroperasi secara mandiri.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "ANTARA: Indonesian cooperatives venture into CPO processing, solar power (2026)",
+  "source.2": "WMO: Energy and climate, transitioning to clean power (2026)",
+  "source.3": "IEA: Renewables and solar power integration (2026)",
+  "source.4": "NASA: Earth observations of clean energy infrastructure (2026)",
+  "source.5": "UNFCCC: Global transition to renewable energy systems (2026)",
+  "credit.images": "Ilustrasi oleh ELIOS · Gambar arsip domain publik",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu"
+}

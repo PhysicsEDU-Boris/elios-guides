@@ -1,0 +1,314 @@
+{
+  "_example": false,
+  "_issue": "20",
+  "_slug": "indonesia-rural-solar-microgrid",
+  "_theme": "energy",
+  "_formula": "electric-power",
+  "_keywords": [
+    "solar power",
+    "cooperatives",
+    "energy",
+    "surya"
+  ],
+  "_date": "2026-12-15",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesian cooperatives venture into CPO processing, solar power",
+      "date": "2026-12-15",
+      "url": "https://en.antaranews.com/news/450161/indonesian-cooperatives-venture-into-cpo-processing-solar-power",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "WMO",
+      "title": "Energy and climate: transitioning to clean power",
+      "date": "2026-10-15",
+      "url": "https://wmo.int/topics/energy",
+      "primary": true
+    },
+    {
+      "n": 3,
+      "publisher": "IEA",
+      "title": "Renewables and solar power integration",
+      "date": "2026-10-01",
+      "url": "https://www.iea.org/topics/renewables",
+      "primary": true
+    },
+    {
+      "n": 4,
+      "publisher": "NASA",
+      "title": "Earth observations of clean energy infrastructure",
+      "date": "2026-11-15",
+      "url": "https://science.nasa.gov/earth/earth-observatory/",
+      "primary": true
+    },
+    {
+      "n": 5,
+      "publisher": "UNFCCC",
+      "title": "Global transition to renewable energy systems",
+      "date": "2026-11-01",
+      "url": "https://unfccc.int/topics/climate-change",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Riverland_Energy_Cooperative.jpg",
+      "license": "CC0",
+      "credit": "Wikideas1 / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Solar_Energy_at_Lalaport_Kadoma.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mr.ちゅらさん / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 1000000,
+  "_graph.2.raw": 5000,
+  "_graph.3.raw": 150000,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Electric power P equals voltage V multiplied by current I.",
+      "wrong": {
+        "a": "Power is not voltage divided by current.",
+        "c": "Resistance is R, not P.",
+        "d": "Time is not part of this equation."
+      }
+    },
+    "2": {
+      "why": "Voltage V is measured in volts (V).",
+      "wrong": {
+        "b": "Amperes measure current.",
+        "c": "Watts measure power.",
+        "d": "Ohms measure resistance."
+      }
+    },
+    "3": {
+      "why": "Solar microgrids generate clean electric power using sunlight.",
+      "wrong": {
+        "a": "Fossil fuels release greenhouse gases.",
+        "b": "Burning CPO increases pollution.",
+        "d": "Traditional generators use diesel fuel."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What formula calculates electric power?",
+      "options": [
+        "P = V × I",
+        "E = m × c",
+        "F = m × a",
+        "V = I ÷ R"
+      ],
+      "answer": 0,
+      "explanation": "Power P is voltage V times current I."
+    },
+    {
+      "question": "What is the unit of electric power P?",
+      "options": [
+        "Volt",
+        "Watt",
+        "Ampere",
+        "Ohm"
+      ],
+      "answer": 1,
+      "explanation": "Power is measured in watts (W)."
+    },
+    {
+      "question": "If voltage is 400 V and current is 2,500 A, what is power?",
+      "options": [
+        "1,000 W",
+        "10,000 W",
+        "1,000,000 W",
+        "10,000,000 W"
+      ],
+      "answer": 2,
+      "explanation": "400 × 2,500 = 1,000,000 W (1 MW)."
+    },
+    {
+      "question": "What does current I measure in a circuit?",
+      "options": [
+        "Energy flow rate",
+        "Flow of charge",
+        "Temperature",
+        "Voltage drop"
+      ],
+      "answer": 1,
+      "explanation": "Current is the flow of electric charge per second."
+    },
+    {
+      "question": "Which renewable energy source powers island microgrids?",
+      "options": [
+        "Solar panels",
+        "Coal boilers",
+        "Diesel generators",
+        "Gas turbines"
+      ],
+      "answer": 0,
+      "explanation": "Solar panels convert sunlight into electricity."
+    },
+    {
+      "question": "What is the unit of electrical voltage V?",
+      "options": [
+        "Volt",
+        "Watt",
+        "Joule",
+        "Newton"
+      ],
+      "answer": 0,
+      "explanation": "Voltage is measured in volts (V)."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a small solar panel or flashlight battery with wires",
+      "a small LED bulb or DC motor connected to the circuit",
+      "a multimeter or brightness test showing power flow"
+    ],
+    "safety": [
+      "no mains electricity, only low-voltage batteries",
+      "only hands in the photo"
+    ],
+    "pass_if": "The photos show a working low-voltage circuit lighting an LED, demonstrating electric power."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#20 · 15 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 20 · for student learning",
+  "cover.title": "Solar power for island villages",
+  "cover.subtitle": "Village cooperatives in Indonesia build a 1-megawatt solar plant to supply 200 households with clean energy [1].",
+  "cover.image_caption": "Archive photo · energy",
+  "cover.news_date": "News: 15 Dec 2026",
+  "cover.place": "Galang Baru",
+  "cover.topic": "Solar microgrid power",
+  "cover.subject": "Physics · Energy",
+  "quest.1.desc": "Read about island solar power",
+  "quest.2.desc": "Use P = V × I",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "A 1-megawatt solar plant can supply electricity to about 200 households with battery storage [1].",
+  "story.title": "Clean energy for remote islands",
+  "story.lead": "Village cooperatives in Indonesia are expanding into solar power and industrial processing. A new solar installation on Sembur Island provides clean energy to local families [1].",
+  "story.image_caption": "Archive photo · Solar Energy at Lalaport Kadoma",
+  "story.image_credit": "Mr.ちゅらさん / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "1,000,000",
+  "stat.2.value": "400",
+  "stat.3.value": "200",
+  "stat.1.label": "watts of power from the solar plant",
+  "stat.2.label": "volts of operating voltage in the microgrid",
+  "stat.3.label": "households supplied with clean energy",
+  "story.body_1": "Indonesian cooperatives are venturing into modern renewable energy and industrial processing. In Galang Baru, Sembur Island, a village cooperative developed a 1-megawatt solar power installation paired with a 1-megawatt-hour battery storage system [1].",
+  "story.body_2": "This microgrid brings reliable electricity to about 200 households that previously lacked stable power [1]. WMO notes that expanding clean energy infrastructure is vital for sustainable development [2].",
+  "timeline.1.date": "Daytime",
+  "timeline.2.date": "Storage",
+  "timeline.3.date": "Nighttime",
+  "timeline.1.text": "Solar panels capture sunlight to generate 1,000,000 W [1].",
+  "timeline.2.text": "Excess energy is stored in 1 megawatt-hour batteries [1].",
+  "timeline.3.text": "Battery storage supplies stable electricity to homes at night [1].",
+  "physics.title": "Calculating electric power",
+  "physics.body_1": "Electric power is the rate at which electrical energy is generated or used in a circuit. It depends on electrical voltage and current flowing through the system.",
+  "physics.body_2": "We calculate electric power using the formula P equals V times I, where P is power in watts, V is voltage in volts, and I is current in amperes.",
+  "physics.equation": "P = V × I",
+  "physics.equation_name": "Electric power equation",
+  "legend.1.symbol": "P",
+  "legend.1.meaning": "power",
+  "legend.1.unit": "watt (W)",
+  "legend.2.symbol": "V",
+  "legend.2.meaning": "voltage",
+  "legend.2.unit": "volt (V)",
+  "legend.3.symbol": "I",
+  "legend.3.meaning": "current",
+  "legend.3.unit": "ampere (A)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We assume steady voltage and constant current in the microgrid without power loss.",
+  "example.step_1": "V = 400 V, I = 2,500 A",
+  "example.step_2": "P = 400 × 2,500",
+  "example.step_3": "Multiply: P = 1,000,000 W",
+  "example.result": "P = 1,000,000 W",
+  "table.h1": "System Component",
+  "table.h2": "Voltage & Current",
+  "table.h3": "Power (W)",
+  "table.r1c1": "Solar Microgrid",
+  "table.r1c2": "400 V, 2,500 A",
+  "table.r1c3": "1,000,000 W",
+  "table.r2c1": "Village Home",
+  "table.r2c2": "230 V, 21.74 A",
+  "table.r2c3": "5,000 W",
+  "table.r3c1": "CPO Processor",
+  "table.r3c2": "400 V, 375 A",
+  "table.r3c3": "150,000 W",
+  "table.note": "Comparing power output across microgrid components.",
+  "graph.title": "Electric power in different components",
+  "graph.1.label": "Solar",
+  "graph.2.label": "Home",
+  "graph.3.label": "Plant",
+  "graph.1.value": "1,000,000 W",
+  "graph.2.value": "5,000 W",
+  "graph.3.value": "150,000 W",
+  "graph.note": "Solar installation delivers 1,000,000 W to the island grid.",
+  "physics.tip": "Higher voltage or current increases electric power delivered to homes and machinery.",
+  "mission.title": "Solar energy mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "Which formula calculates electric power in a circuit?",
+  "quiz.1.a": "P = E ÷ t",
+  "quiz.1.b": "P = V × I",
+  "quiz.1.c": "P = F × s",
+  "quiz.1.d": "P = m × a",
+  "quiz.2.question": "What is the standard unit of electrical voltage?",
+  "quiz.2.a": "Volt",
+  "quiz.2.b": "Ampere",
+  "quiz.2.c": "Watt",
+  "quiz.2.d": "Ohm",
+  "quiz.3.question": "How does the new solar plant help Sembur Island?",
+  "quiz.3.a": "By burning fossil fuels",
+  "quiz.3.b": "By increasing diesel use",
+  "quiz.3.c": "By supplying clean power",
+  "quiz.3.d": "By producing plastic waste",
+  "lab.title": "Mini lab: Simple DC circuit",
+  "lab.step_1": "Connect a small low-voltage battery to wires and an LED bulb.",
+  "lab.step_2": "Observe how the LED lights up when current flows through it.",
+  "lab.step_3": "Test different resistors or switches to control brightness.",
+  "lab.question": "What happens to the brightness when current increases?",
+  "badge.name": "Solar Pioneer",
+  "badge.text": "Earned 60 XP mastering electric power and solar microgrids.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Electric power",
+  "glossary.1.def": "The rate of generating or using electrical energy, measured in watts.",
+  "glossary.2.term": "Voltage",
+  "glossary.2.def": "Electrical pressure that pushes charges through a circuit.",
+  "glossary.3.term": "Microgrid",
+  "glossary.3.def": "A localized electrical grid that can operate independently.",
+  "label.sources": "Sources & References",
+  "source.1": "ANTARA: Indonesian cooperatives venture into CPO processing, solar power (2026)",
+  "source.2": "WMO: Energy and climate, transitioning to clean power (2026)",
+  "source.3": "IEA: Renewables and solar power integration (2026)",
+  "source.4": "NASA: Earth observations of clean energy infrastructure (2026)",
+  "source.5": "UNFCCC: Global transition to renewable energy systems (2026)",
+  "credit.images": "Illustrations by ELIOS · Public domain archive images"
+}

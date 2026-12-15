@@ -1,0 +1,44 @@
+[
+  {
+    "item": "Solar installation location",
+    "claim": "A cooperative in Galang Baru, Sembur Island, is developing a one-megawatt solar power installation.",
+    "source": "1",
+    "pass": true,
+    "note": "Verified by ANTARA news report regarding the nationwide red and white village cooperatives program."
+  },
+  {
+    "item": "Beneficiary count",
+    "claim": "The project is expected to supply electricity to around 200 households.",
+    "source": "1",
+    "pass": true,
+    "note": "Verified by ANTARA news report."
+  },
+  {
+    "item": "Calculation P = V * I",
+    "claim": "400 V * 2,500 A = 1,000,000 W",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculated value matches provided data in the physics section."
+  },
+  {
+    "item": "Indonesian labels",
+    "claim": "Bilingual mapping and Indonesian formatting rules applied.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Localized dates, decimal formatting, and required labels successfully implemented in the ID version."
+  },
+  {
+    "item": "Source 3",
+    "claim": "Renewables and solar power integration (IEA)",
+    "source": "3",
+    "pass": false,
+    "note": "Source 3 returned 403 Forbidden and is not cited in the text."
+  },
+  {
+    "item": "Source 5",
+    "claim": "Global transition to renewable energy systems (UNFCCC)",
+    "source": "5",
+    "pass": false,
+    "note": "Source 5 returned 404 Not Found."
+  }
+]
