@@ -1,0 +1,58 @@
+[
+  {
+    "item": "Mai Po Nature Reserve area",
+    "claim": "The nature reserve covers 380 hectares.",
+    "source": "1",
+    "pass": true,
+    "note": "Confirmed by Mongabay article."
+  },
+  {
+    "item": "Gei wai history",
+    "claim": "Traditional shrimp ponds (gei wai) were introduced in the 1940s.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 mentions introduction by immigrant farmers in the 1940s."
+  },
+  {
+    "item": "Typhoon Hato storm surge",
+    "claim": "Typhoon Hato in 2017 caused a 2.4-meter storm surge.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 explicitly states a 2.4-meter surge during the 2017 event."
+  },
+  {
+    "item": "IoT sensor deployment",
+    "claim": "More than 100 IoT sensors have been deployed across the nature reserve.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 confirms as of October 2026, over 100 sensors are deployed."
+  },
+  {
+    "item": "Buoyancy calculation 1",
+    "claim": "For V = 1,000 m³, Fb = 9.8 MN.",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation: 1,000 kg/m³ * 9.8 m/s² * 1,000 m³ = 9,800,000 N = 9.8 MN."
+  },
+  {
+    "item": "Buoyancy calculation 2",
+    "claim": "For V = 2,000 m³, Fb = 19.6 MN.",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation: 1,000 kg/m³ * 9.8 m/s² * 2,000 m³ = 19,600,000 N = 19.6 MN."
+  },
+  {
+    "item": "Buoyancy calculation 3",
+    "claim": "For V = 3,000 m³, Fb = 29.4 MN.",
+    "source": "calc",
+    "pass": true,
+    "note": "Calculation: 1,000 kg/m³ * 9.8 m/s² * 3,000 m³ = 29,400,000 N = 29.4 MN."
+  },
+  {
+    "item": "Bilingual agreement",
+    "claim": "Terminology and translations are consistent.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Indonesian labels and terms like 'gei wai' and physical constants correctly translated/localized."
+  }
+]
