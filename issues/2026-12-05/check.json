@@ -1,0 +1,51 @@
+[
+  {
+    "item": "story.body_1",
+    "claim": "Bertrand became a tropical cyclone Friday 1:00 a.m. WIB southwest of Bengkulu, moving west-northwest away from Indonesia, rain in West Sumatra and Bengkulu",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page; BNPB citing BMKG's Jakarta TCWC."
+  },
+  {
+    "item": "story.body_2",
+    "claim": "Waves of 1.25-2.5 m west of Lampung and west of the Mentawai Islands; seed 92W in the Sulu Sea north of Kalimantan; fishermen told to check BMKG forecasts",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page. 92W is a cyclone seed, not a cyclone; the old draft called it a cyclone."
+  },
+  {
+    "item": "stat.1, stat.2",
+    "claim": "1.25 m and 2.5 m warned wave heights",
+    "source": "[1]",
+    "pass": true,
+    "note": "Matches ANTARA."
+  },
+  {
+    "item": "stat.3, example, table, graph",
+    "claim": "v = sqrt(9.8 x d) for d = 2, 5, 10 m gives 4.43, 7 and 9.9 m/s",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Old draft labelled 4.95 m/s as speed 'at 2.5 m depth', mixing wave height with water depth. Now depths are clearly example depths."
+  },
+  {
+    "item": "physics.body_1, physics.body_2",
+    "claim": "Shallow-water wave speed depends only on depth; speed = sqrt(g d)",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the Webb textbook page. The old NOAA JetStream source could not be read and was replaced."
+  },
+  {
+    "item": "cover.fun_fact",
+    "claim": "10 m deep gives about 9.9 m/s, about 36 km/h",
+    "source": "calc.py",
+    "pass": true,
+    "note": "9.9 x 3.6 = 35.6."
+  },
+  {
+    "item": "images",
+    "claim": "Cover: global tropical cyclone tracks map; story: Cyclone Catarina from the ISS, 2004",
+    "source": "Wikimedia Commons",
+    "pass": true,
+    "note": "Both public domain. Captions now say what they show; the ISS photo credit no longer gives a wrong date."
+  }
+]

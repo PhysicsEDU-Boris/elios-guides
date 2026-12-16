@@ -1,0 +1,333 @@
+{
+  "_issue": "25",
+  "_slug": "cyclone-bertrand-shallow-water-waves",
+  "_theme": "storm",
+  "_formula": "shallow-wave-speed",
+  "_keywords": [
+    "cyclone",
+    "wave",
+    "depth",
+    "gravity",
+    "speed",
+    "bertrand",
+    "bengkulu",
+    "shallow",
+    "lampung"
+  ],
+  "_date": "2026-12-05",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "BNPB warns impacts from Cyclone Bertrand, Tropical Cyclone Seed 92W",
+      "date": "2026-12-04",
+      "url": "https://en.antaranews.com/news/447567/bnpb-warns-impacts-from-cyclone-bertrand-tropical-cyclone-seed-92w",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "Paul Webb, Introduction to Oceanography",
+      "title": "10.1 Wave Basics",
+      "date": "2026",
+      "url": "https://rwu.pressbooks.pub/webboceanography/chapter/10-1-wave-basics/",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Global_tropical_cyclone_tracks-edit2.jpg",
+      "license": "Public domain",
+      "credit": "NASA background, map by Nilfanion / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG",
+      "license": "Public domain",
+      "credit": "NASA, ISS Expedition 8 crew photo ISS008-E-19646 / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 4.43,
+  "_graph.2.raw": 7.0,
+  "_graph.3.raw": 9.9,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Di air dangkal, laju gelombang hanya bergantung pada gravitasi g dan kedalaman air d.",
+      "wrong": {
+        "a": "Angin membuat gelombang, tapi tidak mengatur lajunya di dekat pantai.",
+        "c": "Suhu udara tidak ada dalam v = √(g × d).",
+        "d": "Garam di air tidak ada dalam rumus ini."
+      }
+    },
+    "2": {
+      "why": "d adalah kedalaman air dalam meter, dari permukaan sampai dasar laut.",
+      "wrong": {
+        "b": "Jarak gelombang tidak ada dalam rumus ini.",
+        "c": "Waktu tidak ada dalam v = √(g × d).",
+        "d": "Massa jenis tidak ada dalam rumus air dangkal ini."
+      }
+    },
+    "3": {
+      "why": "Kedalaman berkurang membuat g × d lebih kecil, jadi akar dan lajunya ikut mengecil.",
+      "wrong": {
+        "a": "Gelombang bertambah cepat hanya jika air makin dalam.",
+        "b": "Laju berubah karena d berubah.",
+        "d": "Gelombang tetap bergerak, hanya lebih lambat."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti g dalam v = √(g × d)?",
+      "options": [
+        "Gravitasi",
+        "Gram",
+        "Tanah",
+        "Gas"
+      ],
+      "answer": 0,
+      "explanation": "g adalah tarikan gravitasi, 9,8 m/s²."
+    },
+    {
+      "question": "Apa satuan laju gelombang v?",
+      "options": [
+        "Meter (m)",
+        "Meter per sekon (m/s)",
+        "Hertz (Hz)",
+        "Pascal (Pa)"
+      ],
+      "answer": 1,
+      "explanation": "Laju diukur dalam meter per sekon."
+    },
+    {
+      "question": "Jika kedalaman air d bertambah, laju gelombang v...",
+      "options": [
+        "berkurang",
+        "tetap nol",
+        "bertambah",
+        "berhenti"
+      ],
+      "answer": 2,
+      "explanation": "Karena v = √(g × d), air lebih dalam membuat gelombang lebih cepat."
+    },
+    {
+      "question": "Berapa laju gelombang di air sedalam 10 m?",
+      "options": [
+        "Sekitar 0,98 m/s",
+        "Sekitar 9,9 m/s",
+        "Sekitar 98 m/s",
+        "Sekitar 1.000 m/s"
+      ],
+      "answer": 1,
+      "explanation": "√(9,8 × 10) = √98 ≈ 9,9 m/s."
+    },
+    {
+      "question": "Tinggi gelombang berapa yang diperingatkan BNPB di barat Lampung?",
+      "options": [
+        "0,1 sampai 0,5 m",
+        "1,25 sampai 2,5 m",
+        "10 sampai 15 m",
+        "50 m"
+      ],
+      "answer": 1,
+      "explanation": "BNPB memperingatkan gelombang 1,25 sampai 2,5 meter."
+    },
+    {
+      "question": "Apakah tinggi gelombang sama dengan kedalaman air?",
+      "options": [
+        "Ya, selalu",
+        "Tidak, keduanya berbeda",
+        "Hanya malam hari",
+        "Hanya di danau"
+      ],
+      "answer": 1,
+      "explanation": "Tinggi adalah ukuran gelombang. Kedalaman adalah jarak ke dasar laut."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "baki dangkal berisi air dengan dua kedalaman berbeda",
+      "penggaris untuk mengukur kedalaman air",
+      "menghitung waktu atau membandingkan laju gelombang kecil melintasi baki"
+    ],
+    "safety": [
+      "tanpa api, tanpa listrik, lap air yang tumpah"
+    ],
+    "pass_if": "Siswa membandingkan laju gelombang di air dangkal dan lebih dalam, lalu menyebut mana yang lebih cepat."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#25 · 5 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 25 · Siklon dan gelombang",
+  "cover.title": "Siklon Bertrand dan laju gelombang",
+  "cover.subtitle": "BNPB memperingatkan gelombang hingga 2,5 m saat Siklon Tropis Bertrand terbentuk [1]. Cari tahu cara kedalaman air mengatur laju gelombang [2].",
+  "cover.image_caption": "Peta · jalur siklon tropis",
+  "cover.news_date": "Berita: 4 Des 2026",
+  "cover.place": "Lampung & Bengkulu",
+  "cover.topic": "Siklon dan gelombang",
+  "cover.subject": "Fisika · Badai",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "quest.1.desc": "Baca tentang Siklon Bertrand",
+  "quest.2.desc": "Gunakan v = √(g × d)",
+  "quest.3.desc": "Kuis, lab mini, dan lencana",
+  "cover.read_time": "Baca 12 menit",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Di air sedalam 10 m, gelombang bergerak sekitar 9,9 m/s. Itu sekitar 36 km/jam.",
+  "story.title": "Siklon Bertrand picu gelombang tinggi",
+  "story.lead": "BNPB memperingatkan hujan dan gelombang tinggi setelah bibit siklon di barat Bengkulu tumbuh menjadi Siklon Tropis Bertrand [1].",
+  "story.image_caption": "Foto arsip · Siklon Catarina dilihat dari ISS pada 2004",
+  "story.image_credit": "NASA, foto kru ISS Ekspedisi 8 / Wikimedia Commons (domain publik)",
+  "stat.1.value": "1,25 m",
+  "stat.2.value": "2,5 m",
+  "stat.3.value": "7 m/s",
+  "stat.1.label": "tinggi gelombang terendah dalam peringatan BNPB",
+  "stat.2.label": "tinggi gelombang tertinggi dalam peringatan BNPB",
+  "stat.3.label": "laju gelombang di air sedalam 5 m (contoh soal kita)",
+  "story.body_1": "Bertrand menjadi siklon tropis pada Jumat pukul 01.00 WIB, di Samudra Hindia barat daya Bengkulu [1]. Siklon ini bergerak ke barat-barat laut, menjauhi Indonesia, tetapi tetap membawa hujan sedang hingga lebat ke Sumatera Barat dan Bengkulu [1].",
+  "story.body_2": "Gelombang 1,25 hingga 2,5 m diperkirakan terjadi di barat Lampung dan barat Kepulauan Mentawai [1]. Bibit siklon kedua, 92W, berada di Laut Sulu utara Kalimantan [1]. BNPB meminta nelayan memeriksa prakiraan laut BMKG sebelum melaut [1].",
+  "timeline.1.date": "Jumat 01.00",
+  "timeline.2.date": "Jumat",
+  "timeline.3.date": "24 jam depan",
+  "timeline.1.text": "Bibit siklon tumbuh menjadi Siklon Tropis Bertrand [1].",
+  "timeline.2.text": "Gelombang 1,25 hingga 2,5 m diperkirakan di barat Lampung [1].",
+  "timeline.3.text": "Bibit siklon 92W dapat membawa hujan ke Kalimantan Utara [1].",
+  "physics.title": "Kedalaman mengatur laju gelombang",
+  "physics.body_1": "Di dekat pantai, gelombang bergerak di atas air yang dangkal dibandingkan panjang gelombangnya. Di sana, lajunya hanya bergantung pada kedalaman air [2].",
+  "physics.body_2": "Lajunya adalah akar dari gravitasi g kali kedalaman d [2]. Tinggi gelombang berbeda dengan kedalaman: gelombang setinggi 2,5 m bisa melintasi air sedalam 5 m atau 10 m.",
+  "physics.equation": "v = √(g × d)",
+  "physics.equation_name": "Laju gelombang air dangkal",
+  "legend.1.symbol": "v",
+  "legend.1.meaning": "laju gelombang",
+  "legend.1.unit": "m/s",
+  "legend.2.symbol": "g",
+  "legend.2.meaning": "gravitasi",
+  "legend.2.unit": "9,8 m/s²",
+  "legend.3.symbol": "d",
+  "legend.3.meaning": "kedalaman air",
+  "legend.3.unit": "meter (m)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kita anggap dasar laut rata, kedalaman sama di mana-mana, dan air jauh lebih dangkal dari panjang gelombang.",
+  "example.step_1": "g = 9,8 m/s², d = 5 m",
+  "example.step_2": "v = √(9,8 × 5) = √49",
+  "example.step_3": "v = 7 m/s",
+  "example.result": "v = 7 m/s",
+  "table.h1": "Kedalaman d (m)",
+  "table.h2": "Perhitungan",
+  "table.h3": "Laju v (m/s)",
+  "table.r1c1": "2",
+  "table.r1c2": "√(9,8 × 2)",
+  "table.r1c3": "4,43",
+  "table.r2c1": "5",
+  "table.r2c2": "√(9,8 × 5)",
+  "table.r2c3": "7",
+  "table.r3c1": "10",
+  "table.r3c2": "√(9,8 × 10)",
+  "table.r3c3": "9,9",
+  "table.note": "Kedalaman 5 kali lipat, laju sedikit di atas 2 kali lipat.",
+  "graph.title": "Laju gelombang di tiga kedalaman air",
+  "graph.1.label": "2 m",
+  "graph.2.label": "5 m",
+  "graph.3.label": "10 m",
+  "graph.1.value": "4,43 m/s",
+  "graph.2.value": "7 m/s",
+  "graph.3.value": "9,9 m/s",
+  "graph.note": "Laju tumbuh mengikuti akar kedalaman, jadi naiknya makin pelan saat air makin dalam.",
+  "physics.tip": "Saat gelombang mendekati pantai, air makin dangkal dan gelombang melambat. Bagian belakang menyusul bagian depan, jadi gelombang meninggi.",
+  "mission.title": "Misi Siklon & Gelombang",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT",
+  "label.lab": "LAB MINI",
+  "label.badge": "LENCANA TERBUKA",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Apa yang mengatur laju gelombang air dangkal dalam v = √(g × d)?",
+  "quiz.1.a": "Laju angin saja",
+  "quiz.1.b": "Gravitasi dan kedalaman air",
+  "quiz.1.c": "Suhu udara",
+  "quiz.1.d": "Garam di laut",
+  "quiz.2.question": "Dalam v = √(g × d), apa arti d?",
+  "quiz.2.a": "Kedalaman air",
+  "quiz.2.b": "Jarak gelombang",
+  "quiz.2.c": "Lama angin bertiup",
+  "quiz.2.d": "Massa jenis",
+  "quiz.3.question": "Gelombang bergerak dari air sedalam 5 m ke air sedalam 2 m. Apa yang terjadi pada lajunya?",
+  "quiz.3.a": "Makin cepat",
+  "quiz.3.b": "Tetap sama",
+  "quiz.3.c": "Makin lambat",
+  "quiz.3.d": "Berhenti",
+  "lab.title": "Balapan gelombang dangkal",
+  "lab.step_1": "Tuang air sedalam 1 cm ke dalam baki, lalu ukur dengan penggaris.",
+  "lab.step_2": "Ketuk lembut satu ujung baki untuk mengirim gelombang kecil. Hitung waktunya.",
+  "lab.step_3": "Ulangi dengan air sedalam 3 cm, lalu bandingkan gelombang mana yang lebih cepat.",
+  "lab.question": "Apakah gelombang melintas lebih cepat di air yang lebih dalam? Mengapa?",
+  "badge.name": "Pelacak Badai",
+  "badge.text": "Kamu tahu cara kedalaman air mengatur laju gelombang.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Siklon tropis",
+  "glossary.2.term": "Bibit siklon",
+  "glossary.3.term": "Tinggi gelombang",
+  "glossary.1.def": "Badai berputar yang kuat dan terbentuk di atas laut hangat.",
+  "glossary.2.def": "Daerah bertekanan rendah yang bisa tumbuh menjadi siklon tropis.",
+  "glossary.3.def": "Seberapa tinggi gelombang, dari titik terendah sampai puncaknya.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, BNPB warns impacts from Cyclone Bertrand, Tropical Cyclone Seed 92W, 4 Des 2026",
+  "source.2": "[2] Paul Webb, Introduction to Oceanography, 10.1 Wave Basics (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: peta jalur oleh Nilfanion di atas latar NASA; foto Siklon Catarina oleh kru ISS NASA. Keduanya domain publik, Wikimedia Commons."
+}
