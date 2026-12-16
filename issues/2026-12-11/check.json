@@ -1,0 +1,37 @@
+[
+  {
+    "item": "story, stats, timeline",
+    "claim": "Eniya Listiani Dewi (ESDM) at the 2026 Mineral Energy Festival in Jakarta: 3,687 GW renewable potential, largest in the world; solar 3,294, wind 155, hydro 95, ocean 63, geothermal 24 GW; 15.2 GW installed, about 0.4%; 81.6 million t CO2 cut a year; target 358 million t by 2030; about 196 million t expected in 2026",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page, published 10 Dec 2026."
+  },
+  {
+    "item": "physics",
+    "claim": "Carnot efficiency Eff_C = 1 - Tc/Th with temperatures in kelvin; no heat engine can beat it",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the OpenStax page."
+  },
+  {
+    "item": "physics.body_1",
+    "claim": "Geothermal plants drive turbines with underground steam, so they are heat engines",
+    "source": "[2] general physics",
+    "pass": true,
+    "note": "Standard description; the Carnot limit itself is cited to [2]."
+  },
+  {
+    "item": "example, table, graph",
+    "claim": "Tc = 303 K; Th = 423, 523, 623 K give 28%, 42%, 51%",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Example temperatures, stated in physics.assumptions; not figures for any real plant."
+  },
+  {
+    "item": "images",
+    "claim": "A US wind farm and renewable energy projects in California",
+    "source": "Wikimedia Commons",
+    "pass": true,
+    "note": "Both public domain. Captioned as archive photos, not of Indonesia."
+  }
+]
