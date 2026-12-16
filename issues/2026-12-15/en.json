@@ -1,0 +1,294 @@
+{
+  "_example": false,
+  "_issue": "31",
+  "_slug": "sembur-island-cooperative-solar-electric-power",
+  "_theme": "energy",
+  "_formula": "electric-power",
+  "_keywords": [
+    "solar",
+    "cooperative",
+    "power",
+    "battery",
+    "voltage",
+    "current",
+    "electric",
+    "Sembur"
+  ],
+  "_date": "2026-12-15",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesian cooperatives venture into CPO processing, solar power",
+      "date": "2026-12-15",
+      "url": "https://en.antaranews.com/news/450161/indonesian-cooperatives-venture-into-cpo-processing-solar-power",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, Physics",
+      "title": "19.4 Electric Power",
+      "date": "2026",
+      "url": "https://openstax.org/books/physics/pages/19-4-electric-power",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Riverland_Energy_Cooperative.jpg",
+      "license": "CC0",
+      "credit": "Wikideas1 / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Solar_Energy_at_Lalaport_Kadoma.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mr.ちゅらさん / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 220,
+  "_graph.2.raw": 1100,
+  "_graph.3.raw": 2200,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Electric power is voltage times current, P = V × I.",
+      "wrong": {
+        "a": "E ÷ t is power from energy and time, not from voltage and current.",
+        "c": "F × s gives work, not electric power.",
+        "d": "m × a gives force."
+      }
+    },
+    "2": {
+      "why": "Voltage is measured in volts (V).",
+      "wrong": {
+        "b": "Amperes measure current.",
+        "c": "Watts measure power.",
+        "d": "Ohms measure resistance."
+      }
+    },
+    "3": {
+      "why": "The 1 MW solar plant and its battery supply about 200 households.",
+      "wrong": {
+        "a": "Solar panels burn no fuel.",
+        "b": "Solar power reduces the need for diesel.",
+        "d": "Solar panels do not make plastic waste."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What formula calculates electric power?",
+      "options": [
+        "P = V × I",
+        "E = m × c",
+        "F = m × a",
+        "V = I ÷ R"
+      ],
+      "answer": 0,
+      "explanation": "Power P is voltage V times current I."
+    },
+    {
+      "question": "What is the unit of electric power P?",
+      "options": [
+        "Volt",
+        "Watt",
+        "Ampere",
+        "Ohm"
+      ],
+      "answer": 1,
+      "explanation": "Power is measured in watts (W)."
+    },
+    {
+      "question": "If voltage is 400 V and current is 2,500 A, what is power?",
+      "options": [
+        "1,000 W",
+        "10,000 W",
+        "1,000,000 W",
+        "10,000,000 W"
+      ],
+      "answer": 2,
+      "explanation": "400 × 2,500 = 1,000,000 W (1 MW)."
+    },
+    {
+      "question": "What does current I measure in a circuit?",
+      "options": [
+        "Energy flow rate",
+        "Flow of charge",
+        "Temperature",
+        "Voltage drop"
+      ],
+      "answer": 1,
+      "explanation": "Current is the flow of electric charge per second."
+    },
+    {
+      "question": "Which renewable energy source powers island microgrids?",
+      "options": [
+        "Solar panels",
+        "Coal boilers",
+        "Diesel generators",
+        "Gas turbines"
+      ],
+      "answer": 0,
+      "explanation": "Solar panels convert sunlight into electricity."
+    },
+    {
+      "question": "What is the unit of electrical voltage V?",
+      "options": [
+        "Volt",
+        "Watt",
+        "Joule",
+        "Newton"
+      ],
+      "answer": 0,
+      "explanation": "Voltage is measured in volts (V)."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a small battery, wires and an LED or small bulb",
+      "the circuit with one battery and then with two batteries",
+      "comparing how bright the light is each time"
+    ],
+    "safety": [
+      "only small 1.5 V batteries, never mains electricity",
+      "disconnect if anything gets warm"
+    ],
+    "pass_if": "The student shows a working battery circuit and links a brighter light to more voltage and current."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#31 · 15 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 31 · Solar power",
+  "cover.title": "A village co-op's solar plant",
+  "cover.subtitle": "A village cooperative on Sembur Island runs a 1 MW solar plant with battery storage for about 200 homes [1]. Learn how volts and amps make watts [2].",
+  "cover.image_caption": "Archive photo · a solar co-op",
+  "cover.news_date": "News: 15 Dec 2026",
+  "cover.place": "Sembur Island, Riau",
+  "cover.topic": "Village solar power",
+  "cover.subject": "Physics · Energy",
+  "quest.1.desc": "Read about island solar power",
+  "quest.2.desc": "Use P = V × I",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Shared by 200 homes, 1 MW of solar power would be 5,000 W per home in full sun.",
+  "story.title": "Village co-ops go solar",
+  "story.lead": "Cooperatives Minister Ferry Juliantono said on 15 December that village cooperatives are moving into solar power and palm oil processing [1].",
+  "story.image_caption": "Archive photo · rooftop solar panels in Japan",
+  "story.image_credit": "Mr.ちゅらさん / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "1 MW",
+  "stat.2.value": "1 MWh",
+  "stat.3.value": "200",
+  "stat.1.label": "solar plant run by the Galang Baru village cooperative",
+  "stat.2.label": "battery storage that keeps power for later",
+  "stat.3.label": "households the plant serves, about",
+  "story.body_1": "In Galang Baru on Sembur Island, Riau Islands, a village cooperative runs a 1-megawatt solar plant with 1 megawatt-hour of battery storage [1]. It serves about 200 households and supports local businesses [1].",
+  "story.body_2": "The minister spoke at the Indonesia Cooperative Expo 2026 in Jakarta [1]. Another cooperative, KUD Sejahtera in South Sumatra, processes up to 45 tons of oil palm fruit an hour [1].",
+  "timeline.1.date": "Daytime",
+  "timeline.2.date": "Evening",
+  "timeline.3.date": "15 Dec 2026",
+  "timeline.1.text": "The 1 MW solar plant makes power from sunlight [1].",
+  "timeline.2.text": "The 1 MWh battery keeps power for after dark [1].",
+  "timeline.3.text": "The minister presents the project at a Jakarta expo [1].",
+  "physics.title": "Volts, amps and watts",
+  "physics.body_1": "Electric power is how fast electrical energy is delivered, measured in watts [2]. A watt is one joule each second [2].",
+  "physics.body_2": "Power is voltage times current [2]. Voltage is the push on the charges, and current is how much charge flows each second.",
+  "physics.equation": "P = V × I",
+  "physics.equation_name": "Electric power equation",
+  "legend.1.symbol": "P",
+  "legend.1.meaning": "power",
+  "legend.1.unit": "watt (W)",
+  "legend.2.symbol": "V",
+  "legend.2.meaning": "voltage",
+  "legend.2.unit": "volt (V)",
+  "legend.3.symbol": "I",
+  "legend.3.meaning": "current",
+  "legend.3.unit": "ampere (A)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We use a 220 V home supply as an example and ignore losses in the wires.",
+  "example.step_1": "V = 220 V, I = 5 A",
+  "example.step_2": "P = 220 × 5",
+  "example.step_3": "P = 1,100 W",
+  "example.result": "P = 1,100 W",
+  "table.h1": "Current I (A)",
+  "table.h2": "V × I",
+  "table.h3": "Power P (W)",
+  "table.r1c1": "1",
+  "table.r1c2": "220 × 1",
+  "table.r1c3": "220",
+  "table.r2c1": "5",
+  "table.r2c2": "220 × 5",
+  "table.r2c3": "1,100",
+  "table.r3c1": "10",
+  "table.r3c2": "220 × 10",
+  "table.r3c3": "2,200",
+  "table.note": "At the same voltage, more current means more power.",
+  "graph.title": "Power at 220 V for three currents",
+  "graph.1.label": "1 A",
+  "graph.2.label": "5 A",
+  "graph.3.label": "10 A",
+  "graph.1.value": "220 W",
+  "graph.2.value": "1,100 W",
+  "graph.3.value": "2,200 W",
+  "graph.note": "Double the current and the power doubles too.",
+  "physics.tip": "Check the units: volts times amps gives watts.",
+  "mission.title": "Solar energy mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "Which formula calculates electric power in a circuit?",
+  "quiz.1.a": "P = E ÷ t",
+  "quiz.1.b": "P = V × I",
+  "quiz.1.c": "P = F × s",
+  "quiz.1.d": "P = m × a",
+  "quiz.2.question": "What is the standard unit of electrical voltage?",
+  "quiz.2.a": "Volt",
+  "quiz.2.b": "Ampere",
+  "quiz.2.c": "Watt",
+  "quiz.2.d": "Ohm",
+  "quiz.3.question": "How does the new solar plant help Sembur Island?",
+  "quiz.3.a": "By burning fossil fuels",
+  "quiz.3.b": "By increasing diesel use",
+  "quiz.3.c": "By supplying clean power",
+  "quiz.3.d": "By producing plastic waste",
+  "lab.title": "Battery brightness lab",
+  "lab.step_1": "Connect one 1.5 V battery, wires and a small LED or bulb.",
+  "lab.step_2": "Watch how bright it shines.",
+  "lab.step_3": "Add a second battery in a row and compare the brightness.",
+  "lab.question": "Why did more voltage make the light brighter?",
+  "badge.name": "Solar Pioneer",
+  "badge.text": "You found out how volts and amps make watts.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Electric power",
+  "glossary.1.def": "How fast electrical energy is delivered, in watts.",
+  "glossary.2.term": "Voltage",
+  "glossary.2.def": "The push that moves electric charges through a circuit.",
+  "glossary.3.term": "Battery storage",
+  "glossary.3.def": "Batteries that store electricity to use later.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, Indonesian cooperatives venture into CPO processing, solar power, 15 Dec 2026",
+  "source.2": "[2] OpenStax, Physics, 19.4 Electric Power (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: Wikideas1 / Wikimedia Commons (CC0); Mr.ちゅらさん / Wikimedia Commons (CC BY-SA 4.0). Archive photos, not of Sembur Island."
+}
