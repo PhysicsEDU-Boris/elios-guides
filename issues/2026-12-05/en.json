@@ -1,0 +1,306 @@
+{
+  "_issue": "25",
+  "_slug": "cyclone-bertrand-shallow-water-waves",
+  "_theme": "storm",
+  "_formula": "shallow-wave-speed",
+  "_keywords": [
+    "cyclone",
+    "wave",
+    "depth",
+    "gravity",
+    "speed",
+    "bertrand",
+    "bengkulu",
+    "shallow",
+    "lampung"
+  ],
+  "_date": "2026-12-05",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "BNPB warns impacts from Cyclone Bertrand, Tropical Cyclone Seed 92W",
+      "date": "2026-12-04",
+      "url": "https://en.antaranews.com/news/447567/bnpb-warns-impacts-from-cyclone-bertrand-tropical-cyclone-seed-92w",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "Paul Webb, Introduction to Oceanography",
+      "title": "10.1 Wave Basics",
+      "date": "2026",
+      "url": "https://rwu.pressbooks.pub/webboceanography/chapter/10-1-wave-basics/",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Global_tropical_cyclone_tracks-edit2.jpg",
+      "license": "Public domain",
+      "credit": "NASA background, map by Nilfanion / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG",
+      "license": "Public domain",
+      "credit": "NASA, ISS Expedition 8 crew photo ISS008-E-19646 / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 4.43,
+  "_graph.2.raw": 7.0,
+  "_graph.3.raw": 9.9,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "In shallow water, wave speed depends only on gravity g and water depth d.",
+      "wrong": {
+        "a": "Wind makes waves, but it does not set their speed near the shore.",
+        "c": "Air temperature is not in v = √(g × d).",
+        "d": "Salt in the water is not in this formula."
+      }
+    },
+    "2": {
+      "why": "d is the water depth in metres, measured from the surface to the seabed.",
+      "wrong": {
+        "b": "Wave distance is not in this formula.",
+        "c": "Time is not in v = √(g × d).",
+        "d": "Density is not in this shallow-water formula."
+      }
+    },
+    "3": {
+      "why": "Less depth means a smaller g × d, so the square root and the speed get smaller.",
+      "wrong": {
+        "a": "A wave speeds up only when the water gets deeper.",
+        "b": "Speed changes because d changed.",
+        "d": "The wave keeps moving, just more slowly."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does g stand for in v = √(g × d)?",
+      "options": [
+        "Gravity",
+        "Gram",
+        "Ground",
+        "Gas"
+      ],
+      "answer": 0,
+      "explanation": "g is the pull of gravity, 9.8 m/s²."
+    },
+    {
+      "question": "What is the unit of wave speed v?",
+      "options": [
+        "Metre (m)",
+        "Metre per second (m/s)",
+        "Hertz (Hz)",
+        "Pascal (Pa)"
+      ],
+      "answer": 1,
+      "explanation": "Speed is measured in metres per second."
+    },
+    {
+      "question": "If water depth d increases, shallow-water wave speed v...",
+      "options": [
+        "decreases",
+        "stays zero",
+        "increases",
+        "stops"
+      ],
+      "answer": 2,
+      "explanation": "Since v = √(g × d), greater depth gives a faster wave."
+    },
+    {
+      "question": "How fast is a wave in water 10 m deep?",
+      "options": [
+        "About 0.98 m/s",
+        "About 9.9 m/s",
+        "About 98 m/s",
+        "About 1,000 m/s"
+      ],
+      "answer": 1,
+      "explanation": "√(9.8 × 10) = √98 ≈ 9.9 m/s."
+    },
+    {
+      "question": "Which wave heights did BNPB warn about off Lampung?",
+      "options": [
+        "0.1 to 0.5 m",
+        "1.25 to 2.5 m",
+        "10 to 15 m",
+        "50 m"
+      ],
+      "answer": 1,
+      "explanation": "BNPB warned of waves of 1.25 to 2.5 metres."
+    },
+    {
+      "question": "Is wave height the same as water depth?",
+      "options": [
+        "Yes, always",
+        "No, they are different",
+        "Only at night",
+        "Only in lakes"
+      ],
+      "answer": 1,
+      "explanation": "Height is how tall a wave is. Depth is how far down the seabed is."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a shallow tray with water at two different depths",
+      "a ruler measuring the water depth",
+      "timing or comparing how fast a small wave crosses the tray"
+    ],
+    "safety": [
+      "no flame, no electricity, wipe up spills"
+    ],
+    "pass_if": "The student compares wave speed in shallow and deeper water and says which was faster."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#25 · 5 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 25 · Cyclones and waves",
+  "cover.title": "Cyclone Bertrand and fast waves",
+  "cover.subtitle": "BNPB warned of waves up to 2.5 m as Tropical Cyclone Bertrand formed [1]. Find out how water depth sets a wave's speed [2].",
+  "cover.image_caption": "Map · tropical cyclone tracks",
+  "cover.news_date": "News: 4 Dec 2026",
+  "cover.place": "Lampung & Bengkulu",
+  "cover.topic": "Cyclones and waves",
+  "cover.subject": "Physics · Storms",
+  "quest.1.desc": "Read about Cyclone Bertrand",
+  "quest.2.desc": "Use v = √(g × d)",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Over water 10 m deep, a wave moves at about 9.9 m/s. That is about 36 km/h.",
+  "story.title": "Cyclone Bertrand stirs up high waves",
+  "story.lead": "Indonesia's disaster agency BNPB warned of rain and high waves after a storm seed west of Bengkulu grew into Tropical Cyclone Bertrand [1].",
+  "story.image_caption": "Archive photo · Cyclone Catarina seen from the ISS in 2004",
+  "story.image_credit": "NASA, ISS Expedition 8 crew photo / Wikimedia Commons (public domain)",
+  "stat.1.value": "1.25 m",
+  "stat.2.value": "2.5 m",
+  "stat.3.value": "7 m/s",
+  "stat.1.label": "lowest wave height in BNPB's warning",
+  "stat.2.label": "highest wave height in BNPB's warning",
+  "stat.3.label": "wave speed in water 5 m deep (our worked example)",
+  "story.body_1": "Bertrand became a tropical cyclone on Friday at 1:00 a.m. WIB, in the Indian Ocean southwest of Bengkulu [1]. It was moving west-northwest, away from Indonesia, but still brought moderate to heavy rain to West Sumatra and Bengkulu [1].",
+  "story.body_2": "Waves of 1.25 to 2.5 m were expected west of Lampung and west of the Mentawai Islands [1]. A second storm seed, 92W, sat in the Sulu Sea north of Kalimantan [1]. BNPB asked fishermen to check BMKG's sea forecasts before going out [1].",
+  "timeline.1.date": "Fri 1:00 a.m.",
+  "timeline.2.date": "Friday",
+  "timeline.3.date": "Next 24 hours",
+  "timeline.1.text": "The storm seed grows into Tropical Cyclone Bertrand [1].",
+  "timeline.2.text": "Waves of 1.25 to 2.5 m are expected west of Lampung [1].",
+  "timeline.3.text": "Storm seed 92W may bring rain to North Kalimantan [1].",
+  "physics.title": "How depth sets wave speed",
+  "physics.body_1": "Near the coast, waves travel over water that is shallow compared with their length. There, their speed depends only on the depth of the water [2].",
+  "physics.body_2": "The speed is the square root of gravity g times depth d [2]. Wave height is different from depth: a 2.5 m tall wave can cross water that is 5 m or 10 m deep.",
+  "physics.equation": "v = √(g × d)",
+  "physics.equation_name": "Shallow-water wave speed",
+  "legend.1.symbol": "v",
+  "legend.1.meaning": "wave speed",
+  "legend.1.unit": "m/s",
+  "legend.2.symbol": "g",
+  "legend.2.meaning": "gravity",
+  "legend.2.unit": "9.8 m/s²",
+  "legend.3.symbol": "d",
+  "legend.3.meaning": "water depth",
+  "legend.3.unit": "metre (m)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We assume a flat seabed, the same depth everywhere, and water much shallower than the wavelength.",
+  "example.step_1": "g = 9.8 m/s², d = 5 m",
+  "example.step_2": "v = √(9.8 × 5) = √49",
+  "example.step_3": "v = 7 m/s",
+  "example.result": "v = 7 m/s",
+  "table.h1": "Depth d (m)",
+  "table.h2": "Calculation",
+  "table.h3": "Speed v (m/s)",
+  "table.r1c1": "2",
+  "table.r1c2": "√(9.8 × 2)",
+  "table.r1c3": "4.43",
+  "table.r2c1": "5",
+  "table.r2c2": "√(9.8 × 5)",
+  "table.r2c3": "7",
+  "table.r3c1": "10",
+  "table.r3c2": "√(9.8 × 10)",
+  "table.r3c3": "9.9",
+  "table.note": "Five times the depth gives a little over twice the speed.",
+  "graph.title": "Wave speed at three water depths",
+  "graph.1.label": "2 m",
+  "graph.2.label": "5 m",
+  "graph.3.label": "10 m",
+  "graph.1.value": "4.43 m/s",
+  "graph.2.value": "7 m/s",
+  "graph.3.value": "9.9 m/s",
+  "graph.note": "Speed grows with the square root of depth, so it rises more slowly in deeper water.",
+  "physics.tip": "As a wave reaches the beach, the water gets shallower, so the wave slows down. Its back catches up with its front and it grows taller.",
+  "mission.title": "Cyclone & Wave Mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "What sets shallow-water wave speed in v = √(g × d)?",
+  "quiz.1.a": "Wind speed only",
+  "quiz.1.b": "Gravity and water depth",
+  "quiz.1.c": "Air temperature",
+  "quiz.1.d": "Salt in the sea",
+  "quiz.2.question": "In v = √(g × d), what does d stand for?",
+  "quiz.2.a": "Water depth",
+  "quiz.2.b": "Wave distance",
+  "quiz.2.c": "Wind duration",
+  "quiz.2.d": "Density",
+  "quiz.3.question": "A wave moves from water 5 m deep into water 2 m deep. What happens to its speed?",
+  "quiz.3.a": "It speeds up",
+  "quiz.3.b": "It stays the same",
+  "quiz.3.c": "It slows down",
+  "quiz.3.d": "It stops",
+  "lab.title": "Shallow wave race",
+  "lab.step_1": "Pour water 1 cm deep into one end of a tray, and measure it with a ruler.",
+  "lab.step_2": "Gently tap one end of the tray to send a small wave across. Time it.",
+  "lab.step_3": "Repeat with water 3 cm deep and compare which wave crossed faster.",
+  "lab.question": "Did the wave cross faster in the deeper water? Why?",
+  "badge.name": "Storm Tracker",
+  "badge.text": "You found out how water depth sets a wave's speed.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Tropical cyclone",
+  "glossary.2.term": "Storm seed",
+  "glossary.3.term": "Wave height",
+  "glossary.1.def": "A strong spinning storm that forms over warm ocean water.",
+  "glossary.2.def": "An area of low pressure that may grow into a tropical cyclone.",
+  "glossary.3.def": "How tall a wave is, from its lowest point to its top.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, BNPB warns impacts from Cyclone Bertrand, Tropical Cyclone Seed 92W, 4 Dec 2026",
+  "source.2": "[2] Paul Webb, Introduction to Oceanography, 10.1 Wave Basics (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: tracks map by Nilfanion on a NASA background; Cyclone Catarina photo by NASA ISS crew. Both public domain, Wikimedia Commons."
+}
