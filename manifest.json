@@ -1,1 +1,78 @@
-{"updated": null, "guides": []}
+{
+  "updated": "2026-12-16T16:12:12+07:00",
+  "guides": [
+    {
+      "revision": "d1744843ea20f139a5cf4444e22804ac1df5543a7aa27a4eb2f5ee5a18c458bb",
+      "date": "2026-12-16",
+      "issue": "20",
+      "slug": "hong-kong-smart-wetlands-and-floods",
+      "xp": 60,
+      "title": {
+        "en": "Smart wetlands and flood control",
+        "id": "Lahan basah & pengendali banjir"
+      },
+      "topic": {
+        "en": "Smart wetlands",
+        "id": "Lahan basah pintar"
+      },
+      "cover": {
+        "en": "issues/2026-12-16/elios-guide-20-hong-kong-smart-wetlands-and-floods-cover-en.png",
+        "id": "issues/2026-12-16/elios-guide-20-hong-kong-smart-wetlands-and-floods-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-12-16/elios-guide-20-hong-kong-smart-wetlands-and-floods-en.pdf",
+        "id": "issues/2026-12-16/elios-guide-20-hong-kong-smart-wetlands-and-floods-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-12-16/en.json",
+        "id": "issues/2026-12-16/id.json"
+      },
+      "schema": 2,
+      "theme": "water",
+      "photo": {
+        "src": "issues/2026-12-16/photo.jpg",
+        "thumb": "issues/2026-12-16/photo-800.jpg",
+        "w": 1429,
+        "h": 2000,
+        "caption": {
+          "en": "Archive photo · water",
+          "id": "Foto arsip · water"
+        },
+        "credit": "Peter Cooper Jr. / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Looking_across_wetland%2C_Bennett_WMA_2026-04-20.jpg"
+      },
+      "content_sha": {
+        "en": "b630897a9a82f460a854eed75fb08788b9ff8b0f05617be3625138f8122fe838",
+        "id": "050a102a10d4ac16853c47f1dd67163c8256421ffb9f8db517e1bbca4c6dfd93"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "buoyancy",
+      "sources": [
+        "news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding",
+        "wmo.int/topics/water"
+      ],
+      "terms": [
+        "banjir",
+        "control",
+        "flood",
+        "flooding",
+        "hong",
+        "into",
+        "kong",
+        "pond",
+        "shrimp",
+        "smart",
+        "sponge",
+        "turning",
+        "wetland"
+      ],
+      "pages": 4
+    }
+  ]
+}
