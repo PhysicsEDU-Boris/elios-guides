@@ -1,0 +1,321 @@
+{
+  "_example": false,
+  "_issue": "26",
+  "_slug": "thai-border-rivers-arsenic-groundwater",
+  "_theme": "water",
+  "_formula": "darcy-law",
+  "_keywords": [
+    "arsenic",
+    "groundwater",
+    "river",
+    "mining",
+    "aquifer",
+    "pollution",
+    "Chiang Rai",
+    "Mekong"
+  ],
+  "_date": "2026-12-08",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay",
+      "title": "Myanmar mining pollution sparks protests and policy shifts in Thailand",
+      "date": "2026-12-07",
+      "url": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "Penn State, EARTH 111",
+      "title": "6.1 Aquifers and Properties",
+      "date": "2026",
+      "url": "https://courses.ems.psu.edu/earth111/book/export/html/681",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Mine_water_pollution_-_geograph.org.uk_-_8185201.jpg",
+      "license": "CC BY-SA 2.0",
+      "credit": "Alan Hughes / geograph.org.uk / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Mine_water_pollution_-_geograph.org.uk_-_8185061.jpg",
+      "license": "CC BY-SA 2.0",
+      "credit": "Alan Hughes / geograph.org.uk / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 1728,
+  "_graph.2.raw": 864,
+  "_graph.3.raw": 432,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "K adalah konduktivitas hidrolik: seberapa mudah air bergerak lewat tanah atau batuan.",
+      "wrong": {
+        "a": "Energi kinetik memakai rumus lain.",
+        "c": "Kalor tidak ada dalam hukum Darcy.",
+        "d": "Waktu tidak ada dalam rumus ini."
+      }
+    },
+    "2": {
+      "why": "L ada di bagian bawah pecahan, jadi L dua kali lipat membuat aliran Q setengahnya.",
+      "wrong": {
+        "b": "Q dua kali lipat hanya jika L setengahnya.",
+        "c": "Q berubah karena L berubah.",
+        "d": "Air tetap mengalir, hanya lebih lambat."
+      }
+    },
+    "3": {
+      "why": "Batas Thailand 0,01 mg/L, dan uji Sungai Sai menemukan 0,25 mg/L.",
+      "wrong": {
+        "a": "0,25 mg/L adalah hasil uji, bukan batasnya.",
+        "b": "25 adalah berapa kali lipat di atas batas.",
+        "d": "143 kg adalah perkiraan polusi per hari."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Dalam Q = K × A × Δh ÷ L, apa itu Q?",
+      "options": [
+        "Debit aliran",
+        "Kalor",
+        "Muatan",
+        "Laju"
+      ],
+      "answer": 0,
+      "explanation": "Q adalah banyak air yang mengalir tiap sekon, dalam m³/s."
+    },
+    {
+      "question": "Tanah mana yang lebih mudah dilewati air?",
+      "options": [
+        "Lempung",
+        "Pasir",
+        "Sama saja",
+        "Tidak keduanya"
+      ],
+      "answer": 1,
+      "explanation": "Pasir punya K jauh lebih besar daripada lempung."
+    },
+    {
+      "question": "Jika beda tinggi Δh dua kali lipat, aliran Q...",
+      "options": [
+        "setengahnya",
+        "dua kali lipat",
+        "tetap",
+        "berhenti"
+      ],
+      "answer": 1,
+      "explanation": "Δh ada di bagian atas pecahan, jadi Q ikut dua kali lipat."
+    },
+    {
+      "question": "Berapa sungai lintas batas yang tercemar menurut laporan?",
+      "options": [
+        "Dua",
+        "Empat",
+        "Setidaknya enam",
+        "Lima belas"
+      ],
+      "answer": 2,
+      "explanation": "Mongabay melaporkan setidaknya enam sungai tercemar."
+    },
+    {
+      "question": "Apa yang dilarang Thailand pada 1 Desember?",
+      "options": [
+        "Memancing",
+        "Ekspor empat bahan kimia tambang",
+        "Perahu sungai",
+        "Menanam padi"
+      ],
+      "answer": 1,
+      "explanation": "Empat bahan kimia tidak boleh lagi diekspor ke Myanmar dari 15 distrik perbatasan."
+    },
+    {
+      "question": "Mengapa air tanah tercemar jadi masalah bagi keluarga?",
+      "options": [
+        "Sumur mengambil air darinya",
+        "Ia membuat hujan",
+        "Ia mendinginkan sungai",
+        "Ia terlalu dingin"
+      ],
+      "answer": 0,
+      "explanation": "Banyak rumah minum air sumur, yang mengambil air dari dalam tanah."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "dua gelas berlubang kecil, satu berisi pasir dan satu berisi tanah atau lempung",
+      "jumlah air yang sama dituang ke tiap gelas",
+      "membandingkan banyak air yang menetes dari tiap gelas dalam waktu yang sama"
+    ],
+    "safety": [
+      "minta orang dewasa membuat lubangnya",
+      "jangan meminum airnya"
+    ],
+    "pass_if": "Siswa menunjukkan air mengalir lebih cepat lewat pasir dan mengaitkannya dengan K yang lebih besar."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#26 · 8 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 26 · Air dan air tanah",
+  "cover.title": "Arsenik di sungai perbatasan",
+  "cover.subtitle": "Tambang di Myanmar mencemari setidaknya enam sungai yang mengalir ke Thailand [1]. Lihat cara air membawa polusi lewat tanah ke sumur [2].",
+  "cover.image_caption": "Foto arsip · air tambang (Inggris)",
+  "cover.news_date": "Berita: 7 Des 2026",
+  "cover.place": "Chiang Rai, Thailand",
+  "cover.topic": "Air dan air tanah",
+  "cover.subject": "Fisika · Air",
+  "quest.1.desc": "Baca tentang pencemaran sungai",
+  "quest.2.desc": "Gunakan Q = K × A × Δh ÷ L",
+  "quest.3.desc": "Kuis, lab tanah, dan lencana",
+  "cover.read_time": "12 hlm baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Peneliti Thailand memperkirakan sekitar 143 kg polusi mengalir dari Myanmar ke sungai Thailand setiap hari.",
+  "story.title": "Tambang di hulu, air beracun di hilir",
+  "story.lead": "Thailand menemukan arsenik 25 kali di atas batas aman di Sungai Sai, dan menyebut tambang di seberang perbatasan Myanmar sebagai penyebabnya [1].",
+  "story.image_caption": "Foto arsip · air tercemar dekat tambang lama di Inggris, bukan sungai di Thailand",
+  "story.image_credit": "Alan Hughes / geograph.org.uk / Wikimedia Commons, CC BY-SA 2.0",
+  "stat.1.value": "0,25 mg/L",
+  "stat.2.value": "25×",
+  "stat.3.value": "143 kg",
+  "stat.1.label": "arsenik di Sungai Sai pada 6 November",
+  "stat.2.label": "di atas batas aman Thailand 0,01 mg/L",
+  "stat.3.label": "polusi dari Myanmar tiap hari, menurut perkiraan peneliti Thailand",
+  "story.body_1": "Setidaknya enam sungai lintas batas tercemar, termasuk Kok, Sai, dan Mekong [1]. Departemen Pengendalian Pencemaran Thailand menemukan arsenik 0,25 mg/L di Sungai Sai, padahal batasnya 0,01 mg/L [1]. Logam berat juga sampai ke air tanah, dan setidaknya 20.000 rumah tangga kini membeli air bersih [1].",
+  "story.body_2": "Sekitar 200 warga berunjuk rasa di distrik Mae Sai pada 22 November [1]. Pada 1 Desember, Thailand melarang ekspor empat bahan kimia tambang ke Myanmar dari 15 distrik perbatasan [1]. Thailand juga meminta Tiongkok mendukung jeda tambang enam bulan [1].",
+  "timeline.1.date": "6 Nov 2026",
+  "timeline.2.date": "22 Nov 2026",
+  "timeline.3.date": "1 Des 2026",
+  "timeline.1.text": "Uji menemukan arsenik 0,25 mg/L di Sungai Sai [1].",
+  "timeline.2.text": "Sekitar 200 warga berunjuk rasa di Mae Sai [1].",
+  "timeline.3.text": "Thailand melarang ekspor empat bahan kimia tambang [1].",
+  "physics.title": "Cara air bergerak di bawah tanah",
+  "physics.body_1": "Air tanah bergerak pelan lewat celah kecil di pasir, tanah, dan batuan. Hukum Darcy menyatakan banyak air yang mengalir: lebih banyak jika tanah mudah dilewati air (K) dan jika muka air turun tajam dalam jarak pendek [2].",
+  "physics.body_2": "Pasir meloloskan air jauh lebih baik daripada lempung [2]. Jadi polusi bisa sampai ke sumur lebih cepat lewat tanah berpasir, salah satu alasan sumur di Thailand diuji.",
+  "physics.equation": "Q = K × A × Δh ÷ L",
+  "physics.equation_name": "Hukum Darcy",
+  "legend.1.symbol": "Q",
+  "legend.1.meaning": "debit aliran",
+  "legend.1.unit": "m³/s",
+  "legend.2.symbol": "K",
+  "legend.2.meaning": "konduktivitas hidrolik",
+  "legend.2.unit": "m/s",
+  "legend.3.symbol": "A",
+  "legend.3.meaning": "luas penampang",
+  "legend.3.unit": "m²",
+  "legend.4.symbol": "Δh",
+  "legend.4.meaning": "beda tinggi muka air",
+  "legend.4.unit": "meter (m)",
+  "legend.5.symbol": "L",
+  "legend.5.meaning": "panjang aliran",
+  "legend.5.unit": "meter (m)",
+  "physics.assumptions": "Kita bayangkan tanah berpasir dengan K = 0,0001 m/s, penampang 1 m², dan beda muka air 2 m.",
+  "example.step_1": "K=0,0001, A=1, Δh=2, L=20 m",
+  "example.step_2": "Q = 0,0001 × 1 × 2 ÷ 20",
+  "example.step_3": "Q = 0,00001 m³/s = 864 L/hari",
+  "example.result": "Q = 864 L/hari",
+  "table.h1": "Sungai ke sumur L (m)",
+  "table.h2": "Perhitungan",
+  "table.h3": "Aliran Q (L/hari)",
+  "table.r1c1": "10",
+  "table.r1c2": "0,0001 × 1 × 2 ÷ 10",
+  "table.r1c3": "1.728",
+  "table.r2c1": "20",
+  "table.r2c2": "0,0001 × 1 × 2 ÷ 20",
+  "table.r2c3": "864",
+  "table.r3c1": "40",
+  "table.r3c2": "0,0001 × 1 × 2 ÷ 40",
+  "table.r3c3": "432",
+  "table.note": "Jarak dua kali lipat, aliran setengahnya.",
+  "graph.title": "Aliran air tanah harian menurut jarak",
+  "graph.1.label": "10 m",
+  "graph.2.label": "20 m",
+  "graph.3.label": "40 m",
+  "graph.1.value": "1.728 L",
+  "graph.2.value": "864 L",
+  "graph.3.value": "432 L",
+  "graph.note": "Sumur yang dekat sungai mendapat lebih banyak air sungai lewat tanah tiap hari.",
+  "physics.tip": "Lihat posisi L: di bagian bawah. Jalur lebih panjang lewat tanah berarti aliran lebih lambat dan sedikit.",
+  "mission.title": "Misi Penjaga Sungai",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Dalam hukum Darcy, apa arti K?",
+  "quiz.1.a": "Energi kinetik",
+  "quiz.1.b": "Konduktivitas hidrolik",
+  "quiz.1.c": "Kalor",
+  "quiz.1.d": "Waktu",
+  "quiz.2.question": "Sebuah sumur dua kali lebih jauh dari sungai (L dua kali lipat). Apa yang terjadi pada Q?",
+  "quiz.2.a": "Menjadi setengahnya",
+  "quiz.2.b": "Menjadi dua kali lipat",
+  "quiz.2.c": "Tetap sama",
+  "quiz.2.d": "Turun ke nol",
+  "quiz.3.question": "Berapa batas aman arsenik dalam air di Thailand?",
+  "quiz.3.a": "0,25 mg/L",
+  "quiz.3.b": "25 mg/L",
+  "quiz.3.c": "0,01 mg/L",
+  "quiz.3.d": "143 mg/L",
+  "lab.title": "Uji tetes pasir dan tanah",
+  "lab.step_1": "Minta orang dewasa membuat 3 lubang kecil di dasar dua gelas plastik.",
+  "lab.step_2": "Isi satu gelas dengan pasir dan satu dengan tanah kebun. Pegang di atas toples.",
+  "lab.step_3": "Tuang air sama banyak ke tiap gelas. Bandingkan air yang menetes dalam 1 menit.",
+  "lab.question": "Gelas mana yang meloloskan air lebih cepat? Mana yang K-nya lebih besar?",
+  "badge.name": "Penjaga Sungai",
+  "badge.text": "Kamu tahu cara air bergerak lewat tanah.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Air tanah",
+  "glossary.2.term": "Akuifer",
+  "glossary.3.term": "Arsenik",
+  "glossary.1.def": "Air yang mengisi celah di tanah dan batuan di bawah permukaan.",
+  "glossary.2.def": "Lapisan batuan atau pasir bawah tanah yang menyimpan air.",
+  "glossary.3.def": "Unsur beracun yang bisa masuk ke air dari pertambangan.",
+  "label.sources": "Sumber",
+  "source.1": "[1] Mongabay, Myanmar mining pollution sparks protests and policy shifts in Thailand, 7 Des 2026",
+  "source.2": "[2] Penn State, EARTH 111, 6.1 Aquifers and Properties",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: Alan Hughes / geograph.org.uk / Wikimedia Commons, CC BY-SA 2.0. Foto arsip dari Inggris."
+}

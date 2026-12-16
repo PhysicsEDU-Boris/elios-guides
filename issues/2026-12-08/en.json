@@ -1,0 +1,294 @@
+{
+  "_example": false,
+  "_issue": "26",
+  "_slug": "thai-border-rivers-arsenic-groundwater",
+  "_theme": "water",
+  "_formula": "darcy-law",
+  "_keywords": [
+    "arsenic",
+    "groundwater",
+    "river",
+    "mining",
+    "aquifer",
+    "pollution",
+    "Chiang Rai",
+    "Mekong"
+  ],
+  "_date": "2026-12-08",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay",
+      "title": "Myanmar mining pollution sparks protests and policy shifts in Thailand",
+      "date": "2026-12-07",
+      "url": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "Penn State, EARTH 111",
+      "title": "6.1 Aquifers and Properties",
+      "date": "2026",
+      "url": "https://courses.ems.psu.edu/earth111/book/export/html/681",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Mine_water_pollution_-_geograph.org.uk_-_8185201.jpg",
+      "license": "CC BY-SA 2.0",
+      "credit": "Alan Hughes / geograph.org.uk / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Mine_water_pollution_-_geograph.org.uk_-_8185061.jpg",
+      "license": "CC BY-SA 2.0",
+      "credit": "Alan Hughes / geograph.org.uk / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 1728,
+  "_graph.2.raw": 864,
+  "_graph.3.raw": 432,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "K is hydraulic conductivity: how easily water moves through soil or rock.",
+      "wrong": {
+        "a": "Kinetic energy uses a different formula.",
+        "c": "Heat is not in Darcy's law.",
+        "d": "Time is not in this formula."
+      }
+    },
+    "2": {
+      "why": "L is on the bottom of the fraction, so doubling L halves the flow Q.",
+      "wrong": {
+        "b": "Q only doubles if L is halved.",
+        "c": "Q changes because L changed.",
+        "d": "Water still flows, just more slowly."
+      }
+    },
+    "3": {
+      "why": "Thailand's limit is 0.01 mg/L, and the Sai River test found 0.25 mg/L.",
+      "wrong": {
+        "a": "0.25 mg/L is what the test found, not the limit.",
+        "b": "25 is how many times over the limit it was.",
+        "d": "143 kg is the daily pollution estimate."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "In Q = K × A × Δh ÷ L, what is Q?",
+      "options": [
+        "Flow rate",
+        "Heat",
+        "Charge",
+        "Speed"
+      ],
+      "answer": 0,
+      "explanation": "Q is how much water flows each second, in m³/s."
+    },
+    {
+      "question": "Which soil lets water through more easily?",
+      "options": [
+        "Clay",
+        "Sand",
+        "Both the same",
+        "Neither"
+      ],
+      "answer": 1,
+      "explanation": "Sand has a much higher K than clay."
+    },
+    {
+      "question": "If the head difference Δh doubles, the flow Q...",
+      "options": [
+        "halves",
+        "doubles",
+        "stays the same",
+        "stops"
+      ],
+      "answer": 1,
+      "explanation": "Δh is on top of the fraction, so Q doubles too."
+    },
+    {
+      "question": "How many transboundary rivers does the report say are polluted?",
+      "options": [
+        "Two",
+        "Four",
+        "At least six",
+        "Fifteen"
+      ],
+      "answer": 2,
+      "explanation": "Mongabay reports at least six polluted rivers."
+    },
+    {
+      "question": "What did Thailand ban on 1 December?",
+      "options": [
+        "Fishing",
+        "Exports of four mining chemicals",
+        "River boats",
+        "Rice farming"
+      ],
+      "answer": 1,
+      "explanation": "Four chemicals can no longer be exported to Myanmar from 15 border districts."
+    },
+    {
+      "question": "Why is polluted groundwater a problem for families?",
+      "options": [
+        "Wells draw from it",
+        "It makes rain",
+        "It cools rivers",
+        "It is too cold"
+      ],
+      "answer": 0,
+      "explanation": "Many homes drink water from wells, which take water from the ground."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "two cups with small holes, one filled with sand and one with soil or clay",
+      "the same amount of water poured into each cup",
+      "comparing how much water drips out of each in the same time"
+    ],
+    "safety": [
+      "ask an adult to make the holes",
+      "do not drink the water"
+    ],
+    "pass_if": "The student shows that water flows faster through sand and links it to a larger K."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#26 · 8 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 26 · Water and groundwater",
+  "cover.title": "Arsenic in Thai border rivers",
+  "cover.subtitle": "Mining in Myanmar has polluted at least six rivers flowing into Thailand [1]. See how water carries pollution through the ground to wells [2].",
+  "cover.image_caption": "Archive photo · mine water (UK)",
+  "cover.news_date": "News: 7 Dec 2026",
+  "cover.place": "Chiang Rai, Thailand",
+  "cover.topic": "Water and groundwater",
+  "cover.subject": "Physics · Water",
+  "quest.1.desc": "Read about the border river pollution",
+  "quest.2.desc": "Use Q = K × A × Δh ÷ L",
+  "quest.3.desc": "Quiz, soil lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Thai researchers estimate that about 143 kg of pollution flows from Myanmar into Thai rivers every day.",
+  "story.title": "Mines upstream, poisoned water downstream",
+  "story.lead": "Thailand found arsenic at 25 times its safety limit in the Sai River, and blames mining across the border in Myanmar [1].",
+  "story.image_caption": "Archive photo · polluted water near an old mine in the UK, not the Thai rivers",
+  "story.image_credit": "Alan Hughes / geograph.org.uk / Wikimedia Commons, CC BY-SA 2.0",
+  "stat.1.value": "0.25 mg/L",
+  "stat.2.value": "25×",
+  "stat.3.value": "143 kg",
+  "stat.1.label": "arsenic found in the Sai River on 6 November",
+  "stat.2.label": "above Thailand's safety limit of 0.01 mg/L",
+  "stat.3.label": "pollution flowing from Myanmar each day, Thai researchers estimate",
+  "story.body_1": "At least six rivers that cross the border are polluted, including the Kok, Sai and Mekong [1]. Thailand's Pollution Control Department found arsenic at 0.25 mg/L in the Sai River, against a limit of 0.01 mg/L [1]. Heavy metals have also reached groundwater, and at least 20,000 households now buy clean water [1].",
+  "story.body_2": "About 200 residents marched in Mae Sai district on 22 November [1]. On 1 December, Thailand banned exports of four mining chemicals to Myanmar from 15 border districts [1]. Thailand has also asked China to back a six-month pause on mining [1].",
+  "timeline.1.date": "6 Nov 2026",
+  "timeline.2.date": "22 Nov 2026",
+  "timeline.3.date": "1 Dec 2026",
+  "timeline.1.text": "Tests find arsenic at 0.25 mg/L in the Sai River [1].",
+  "timeline.2.text": "About 200 residents march in Mae Sai district [1].",
+  "timeline.3.text": "Thailand bans exports of four mining chemicals [1].",
+  "physics.title": "How water moves underground",
+  "physics.body_1": "Groundwater moves slowly through tiny gaps in sand, soil and rock. Darcy's law says how much water flows: more when the ground lets water through easily (K) and when the water level drops more over a short distance [2].",
+  "physics.body_2": "Sand lets water through far better than clay [2]. So pollution can reach a well faster through sandy ground, which is one reason the Thai wells are being tested.",
+  "physics.equation": "Q = K × A × Δh ÷ L",
+  "physics.equation_name": "Darcy's law",
+  "legend.1.symbol": "Q",
+  "legend.1.meaning": "flow rate",
+  "legend.1.unit": "m³/s",
+  "legend.2.symbol": "K",
+  "legend.2.meaning": "hydraulic conductivity",
+  "legend.2.unit": "m/s",
+  "legend.3.symbol": "A",
+  "legend.3.meaning": "cross-section area",
+  "legend.3.unit": "m²",
+  "legend.4.symbol": "Δh",
+  "legend.4.meaning": "head difference",
+  "legend.4.unit": "metre (m)",
+  "legend.5.symbol": "L",
+  "legend.5.meaning": "flow length",
+  "legend.5.unit": "metre (m)",
+  "physics.assumptions": "We imagine sandy ground with K = 0.0001 m/s, a 1 m² cross-section and a 2 m drop in water level.",
+  "example.step_1": "K=0.0001, A=1, Δh=2, L=20 m",
+  "example.step_2": "Q = 0.0001 × 1 × 2 ÷ 20",
+  "example.step_3": "Q = 0.00001 m³/s = 864 L/day",
+  "example.result": "Q = 864 L/day",
+  "table.h1": "River to well L (m)",
+  "table.h2": "Calculation",
+  "table.h3": "Flow Q (L/day)",
+  "table.r1c1": "10",
+  "table.r1c2": "0.0001 × 1 × 2 ÷ 10",
+  "table.r1c3": "1,728",
+  "table.r2c1": "20",
+  "table.r2c2": "0.0001 × 1 × 2 ÷ 20",
+  "table.r2c3": "864",
+  "table.r3c1": "40",
+  "table.r3c2": "0.0001 × 1 × 2 ÷ 40",
+  "table.r3c3": "432",
+  "table.note": "Twice the distance means half the flow.",
+  "graph.title": "Daily groundwater flow by distance",
+  "graph.1.label": "10 m",
+  "graph.2.label": "20 m",
+  "graph.3.label": "40 m",
+  "graph.1.value": "1,728 L",
+  "graph.2.value": "864 L",
+  "graph.3.value": "432 L",
+  "graph.note": "A well close to a river gets more river water through the ground each day.",
+  "physics.tip": "Look at where L sits: on the bottom. A longer path through the ground means a slower, smaller flow.",
+  "mission.title": "River Guardian Mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "In Darcy's law, what does K stand for?",
+  "quiz.1.a": "Kinetic energy",
+  "quiz.1.b": "Hydraulic conductivity",
+  "quiz.1.c": "Heat",
+  "quiz.1.d": "Time",
+  "quiz.2.question": "A well is twice as far from the river (L doubles). What happens to Q?",
+  "quiz.2.a": "It halves",
+  "quiz.2.b": "It doubles",
+  "quiz.2.c": "It stays the same",
+  "quiz.2.d": "It drops to zero",
+  "quiz.3.question": "What is Thailand's safety limit for arsenic in water?",
+  "quiz.3.a": "0.25 mg/L",
+  "quiz.3.b": "25 mg/L",
+  "quiz.3.c": "0.01 mg/L",
+  "quiz.3.d": "143 mg/L",
+  "lab.title": "Sand versus soil drip test",
+  "lab.step_1": "Ask an adult to poke 3 small holes in the bottom of two plastic cups.",
+  "lab.step_2": "Fill one cup with sand and one with garden soil or clay. Hold them over jars.",
+  "lab.step_3": "Pour the same amount of water into each. Compare how much drips out in 1 minute.",
+  "lab.question": "Which cup let water through faster? Which has the bigger K?",
+  "badge.name": "River Guardian",
+  "badge.text": "You found out how water moves through the ground.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Groundwater",
+  "glossary.2.term": "Aquifer",
+  "glossary.3.term": "Arsenic",
+  "glossary.1.def": "Water that fills the gaps in soil and rock under the ground.",
+  "glossary.2.def": "A layer of rock or sand underground that holds and passes water.",
+  "glossary.3.def": "A poisonous element that can get into water from mining.",
+  "label.sources": "Sources",
+  "source.1": "[1] Mongabay, Myanmar mining pollution sparks protests and policy shifts in Thailand, 7 Dec 2026",
+  "source.2": "[2] Penn State, EARTH 111, 6.1 Aquifers and Properties",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: Alan Hughes / geograph.org.uk / Wikimedia Commons, CC BY-SA 2.0. Archive photos from the UK."
+}
