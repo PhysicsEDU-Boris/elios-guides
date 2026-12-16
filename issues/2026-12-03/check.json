@@ -1,0 +1,30 @@
+[
+  {
+    "item": "story, stats, timeline",
+    "claim": "Floods in seven North Sumatra districts and cities; 4,715 families and 4,504 houses affected; heavy rain on Tuesday 1 Dec around 5 p.m.; overflowing rivers and broken embankments; 0.5 to 1 m still standing in Labuhanbatu Utara; weather modification by BNPB, BMKG and TNI; boats on standby; transition phase until 31 Dec 2026",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page, published 3 Dec 2026."
+  },
+  {
+    "item": "physics",
+    "claim": "Torricelli's theorem: water leaving an opening has the speed it would have after falling freely from the surface, v2^2 = v1^2 + 2gh",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the OpenStax page. With the surface at rest this gives v = sqrt(2gh)."
+  },
+  {
+    "item": "example, table, graph",
+    "claim": "h = 0.5, 1, 2 m give v = 3.13, 4.43, 6.26 m/s with g = 9.8 m/s^2",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Example heights; the 0.5 and 1 m match the depths in the news. Idealised, as physics.assumptions says."
+  },
+  {
+    "item": "images",
+    "claim": "Mekong flood in Laos (2019) and the Ciliwung River in Jakarta",
+    "source": "Wikimedia Commons",
+    "pass": true,
+    "note": "Both CC BY-SA 4.0. Captioned as archive photos, not of North Sumatra."
+  }
+]

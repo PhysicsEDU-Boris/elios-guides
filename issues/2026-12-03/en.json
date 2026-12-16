@@ -1,0 +1,294 @@
+{
+  "_example": false,
+  "_issue": "23",
+  "_slug": "north-sumatra-floods-torricelli-law",
+  "_theme": "water",
+  "_formula": "torricelli",
+  "_keywords": [
+    "flood",
+    "floods",
+    "water",
+    "speed",
+    "height",
+    "river",
+    "embankment",
+    "Sumatra"
+  ],
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Weather modification used to handle North Sumatra floods",
+      "date": "2026-12-03",
+      "url": "https://en.antaranews.com/news/447195/weather-modification-used-to-handle-north-sumatra-floods",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "12.3 The Most General Applications of Bernoulli's Equation",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-3-the-most-general-applications-of-bernoullis-equation",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Flooded_building_and_tree_trunk_in_the_muddy_water_of_the_Mekong_in_Si_Phan_Don%2C_Laos%2C_September_2019.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Basile Morin / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ciliwung_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "FIYYNUT / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 3.13,
+  "_graph.2.raw": 4.43,
+  "_graph.3.raw": 6.26,
+  "_answers": {
+    "1": "c",
+    "2": "a",
+    "3": "b"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Torricelli's law gives the outflow speed, v = √(2 × g × h).",
+      "wrong": {
+        "a": "h ÷ t is not how fast water leaves a hole.",
+        "b": "g × h has no square root and the wrong units.",
+        "d": "2 × g ÷ h would get smaller as the water gets deeper."
+      }
+    },
+    "2": {
+      "why": "Speed goes with the square root of height, and √4 = 2, so it doubles.",
+      "wrong": {
+        "b": "Deeper water pushes harder, so the speed changes.",
+        "c": "That would be true only without the square root.",
+        "d": "More height means more speed, not less."
+      }
+    },
+    "3": {
+      "why": "Rivers overflowed and broken embankments made the floods worse.",
+      "wrong": {
+        "a": "The floods came after heavy rain, not a drought.",
+        "c": "No earthquake caused these floods.",
+        "d": "North Sumatra is tropical and has no snow."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does h stand for in Torricelli's law?",
+      "options": [
+        "Water height above the hole",
+        "Hole width",
+        "Time",
+        "Temperature"
+      ],
+      "answer": 0,
+      "explanation": "h is the height of the water surface above the hole."
+    },
+    {
+      "question": "What is the value of g used in this guide?",
+      "options": [
+        "1 m/s²",
+        "9.8 m/s²",
+        "100 m/s²",
+        "0.5 m/s²"
+      ],
+      "answer": 1,
+      "explanation": "Gravity g is about 9.8 m/s² on Earth."
+    },
+    {
+      "question": "Water is 1 m above a hole. About how fast does it come out?",
+      "options": [
+        "1 m/s",
+        "2 m/s",
+        "4.4 m/s",
+        "19.6 m/s"
+      ],
+      "answer": 2,
+      "explanation": "√(2 × 9.8 × 1) = √19.6 ≈ 4.4 m/s."
+    },
+    {
+      "question": "What unit is outflow speed measured in?",
+      "options": [
+        "Metres per second",
+        "Newtons",
+        "Watts",
+        "Litres"
+      ],
+      "answer": 0,
+      "explanation": "Speed is in metres per second (m/s)."
+    },
+    {
+      "question": "Which hole in a bottle squirts the fastest jet?",
+      "options": [
+        "The top hole",
+        "The middle hole",
+        "The bottom hole",
+        "All the same"
+      ],
+      "answer": 2,
+      "explanation": "The bottom hole has the most water above it."
+    },
+    {
+      "question": "What does an embankment do?",
+      "options": [
+        "Keeps a river in its channel",
+        "Makes rain",
+        "Heats water",
+        "Measures wind"
+      ],
+      "answer": 0,
+      "explanation": "An embankment is a raised bank that holds river water back."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a plastic bottle with three holes at different heights",
+      "water jets coming out of all three holes",
+      "comparing how far each jet reaches"
+    ],
+    "safety": [
+      "ask an adult to make the holes with a sharp tool",
+      "do it outside or over a tray to catch the water"
+    ],
+    "pass_if": "The student shows the three jets and explains that deeper holes give faster jets."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#23 · 3 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 23 · Floodwater speed",
+  "cover.title": "Floods in North Sumatra",
+  "cover.subtitle": "Floods hit seven districts and cities in North Sumatra after heavy rain broke river embankments [1]. Learn how fast water rushes from a gap [2].",
+  "cover.image_caption": "Archive photo · a flood in Laos",
+  "cover.news_date": "News: 3 Dec 2026",
+  "cover.place": "North Sumatra",
+  "cover.topic": "Floodwater speed",
+  "cover.subject": "Physics · Water",
+  "quest.1.desc": "Read about the Sumatra floods",
+  "quest.2.desc": "Use v = √(2 × g × h)",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Water 1 m deep can rush out of a low gap at about 4.4 m/s, or 15.9 km/h.",
+  "story.title": "Rivers overflow in North Sumatra",
+  "story.lead": "The disaster agency BNPB said on 3 December that floods in North Sumatra affected 4,715 families and 4,504 houses [1].",
+  "story.image_caption": "Archive photo · the Ciliwung River in Jakarta",
+  "story.image_credit": "FIYYNUT / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "4,504",
+  "stat.2.value": "4,715",
+  "stat.3.value": "0.5–1 m",
+  "stat.1.label": "houses affected by the floods, early count",
+  "stat.2.label": "families affected across the province",
+  "stat.3.label": "water still standing in parts of Labuhanbatu Utara",
+  "story.body_1": "Heavy rain fell across most of North Sumatra on Tuesday, 1 December, at about 5 p.m. [1]. Rivers overflowed and broken embankments made the flooding worse [1]. Water covered schools, health centres, markets and roads [1].",
+  "story.body_2": "Some areas of Labuhanbatu Utara were still under 0.5 to 1 metre of water [1]. BNPB, BMKG and the military used weather modification to cut rainfall, and boats stood ready for evacuation [1].",
+  "timeline.1.date": "1 Dec 2026",
+  "timeline.2.date": "3 Dec 2026",
+  "timeline.3.date": "31 Dec 2026",
+  "timeline.1.text": "Heavy rain falls across most of North Sumatra [1].",
+  "timeline.2.text": "BNPB reports 4,504 houses affected [1].",
+  "timeline.3.text": "The province's recovery transition phase ends [1].",
+  "physics.title": "How fast water escapes",
+  "physics.body_1": "Torricelli's theorem says water leaving an opening moves as fast as if it had fallen freely from the surface down to that opening [2].",
+  "physics.body_2": "So the deeper the gap sits below the water surface, the faster the water rushes out. Speed grows with the square root of the height.",
+  "physics.equation": "v = √(2 × g × h)",
+  "physics.equation_name": "Torricelli's law",
+  "legend.1.symbol": "v",
+  "legend.1.meaning": "outflow speed",
+  "legend.1.unit": "m/s",
+  "legend.2.symbol": "g",
+  "legend.2.meaning": "gravity",
+  "legend.2.unit": "9.8 m/s²",
+  "legend.3.symbol": "h",
+  "legend.3.meaning": "water height above the hole",
+  "legend.3.unit": "metre (m)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We ignore friction and keep the water level steady, so real flows are a little slower.",
+  "example.step_1": "g = 9.8 m/s², h = 1 m",
+  "example.step_2": "v = √(2 × 9.8 × 1) = √19.6",
+  "example.step_3": "v ≈ 4.4 m/s",
+  "example.result": "v ≈ 4.4 m/s",
+  "table.h1": "Height h (m)",
+  "table.h2": "2 × g × h",
+  "table.h3": "Speed v (m/s)",
+  "table.r1c1": "0.5",
+  "table.r1c2": "9.8",
+  "table.r1c3": "3.1",
+  "table.r2c1": "1",
+  "table.r2c2": "19.6",
+  "table.r2c3": "4.4",
+  "table.r3c1": "2",
+  "table.r3c2": "39.2",
+  "table.r3c3": "6.3",
+  "table.note": "Four times the height gives twice the speed.",
+  "graph.title": "Outflow speed for three water heights",
+  "graph.1.label": "0.5 m",
+  "graph.2.label": "1 m",
+  "graph.3.label": "2 m",
+  "graph.1.value": "3.1 m/s",
+  "graph.2.value": "4.4 m/s",
+  "graph.3.value": "6.3 m/s",
+  "graph.note": "From 0.5 m to 2 m the height is four times bigger, but the speed only doubles.",
+  "physics.tip": "Take the square root last: work out 2 × g × h first.",
+  "mission.title": "Floodwater mission",
+  "quiz.answer_key": "Answer key: 1C · 2A · 3B",
+  "quiz.1.question": "Which formula gives the speed of water from a hole?",
+  "quiz.1.a": "v = h ÷ t",
+  "quiz.1.b": "v = g × h",
+  "quiz.1.c": "v = √(2 × g × h)",
+  "quiz.1.d": "v = 2 × g ÷ h",
+  "quiz.2.question": "What happens to the speed if the water height is four times bigger?",
+  "quiz.2.a": "It doubles",
+  "quiz.2.b": "It stays the same",
+  "quiz.2.c": "It is four times bigger",
+  "quiz.2.d": "It halves",
+  "quiz.3.question": "What made the North Sumatra flooding worse?",
+  "quiz.3.a": "A drought",
+  "quiz.3.b": "Broken embankments",
+  "quiz.3.c": "An earthquake",
+  "quiz.3.d": "Snow melting",
+  "lab.title": "Leaky bottle lab",
+  "lab.step_1": "Make three small holes, one above the other, in an empty plastic bottle.",
+  "lab.step_2": "Cover the holes, fill the bottle with water and stand it in a tray outside.",
+  "lab.step_3": "Uncover the holes and see which jet of water shoots out farthest.",
+  "lab.question": "Why does the lowest hole squirt water the farthest?",
+  "badge.name": "Flow Tracker",
+  "badge.text": "You found out how water height sets the speed of a jet.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Embankment",
+  "glossary.1.def": "A raised bank of earth that keeps a river inside its channel.",
+  "glossary.2.term": "Outflow speed",
+  "glossary.2.def": "How fast water leaves a hole or gap, in metres per second.",
+  "glossary.3.term": "Evacuation",
+  "glossary.3.def": "Moving people away from danger to a safe place.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, Weather modification used to handle North Sumatra floods, 3 Dec 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 12.3 Applications of Bernoulli's Equation (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: Basile Morin / Wikimedia Commons (CC BY-SA 4.0); FIYYNUT / Wikimedia Commons (CC BY-SA 4.0). Archive photos, not of North Sumatra.",
+  "_date": "2026-12-03"
+}
