@@ -1,0 +1,37 @@
+[
+  {
+    "item": "story.body_1, stats, timeline",
+    "claim": "Minister Jumhur Hidayat on 14 Dec; 842 guided, 386 registered, 79 reported by 2025, 26 carried out reduction measures",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page."
+  },
+  {
+    "item": "story.body_2",
+    "claim": "Extended producer responsibility requires collecting post-consumer packaging; incentives for a high share of reusable packaging",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page."
+  },
+  {
+    "item": "physics, cover.fun_fact",
+    "claim": "W = F x s; joule = 1 N x 1 m; only the force along the path counts",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the NASA page. The old UNEP source was never cited and did not support the physics, so it was replaced."
+  },
+  {
+    "item": "example, table, graph",
+    "claim": "50 N over 10, 20, 40 m gives 500, 1,000, 2,000 J",
+    "source": "calc.py",
+    "pass": true,
+    "note": "The old table hid the distances it used."
+  },
+  {
+    "item": "images",
+    "claim": "Plastic waste photos",
+    "source": "Wikimedia Commons",
+    "pass": true,
+    "note": "CC BY-SA 4.0, credited. The old cover was an unrelated photo of a Ukrainian presidential address about sanctions; replaced, and captions say these are archive photos not from Indonesia."
+  }
+]
