@@ -1,0 +1,334 @@
+{
+  "_example": false,
+  "_issue": "28",
+  "_slug": "indonesia-renewable-energy-potential-carnot-efficiency",
+  "_theme": "energy",
+  "_formula": "carnot-efficiency",
+  "_keywords": [
+    "renewable",
+    "energy",
+    "potential",
+    "geothermal",
+    "solar",
+    "efficiency",
+    "power",
+    "heat"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesia has world's largest renewable energy potential at 3,687 GW",
+      "date": "2026-12-10",
+      "url": "https://en.antaranews.com/news/449171/indonesia-has-worlds-largest-renewable-energy-potential-at-3687-gw",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "15.4 Carnot's Perfect Heat Engine: The Second Law of Thermodynamics Restated",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/15-4-carnots-perfect-heat-engine-the-second-law-of-thermodynamics-restated",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Power_County_Wind_Farm_002.jpg",
+      "license": "Public domain",
+      "credit": "ENERGY.GOV / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Renewable_energy_projects_%2853649246964%29.jpg",
+      "license": "Public domain",
+      "credit": "blmcalifornia / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 28.4,
+  "_graph.2.raw": 42.1,
+  "_graph.3.raw": 51.4,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Efisiensi terbaik Carnot adalah η = 1 − Tc ÷ Th.",
+      "wrong": {
+        "a": "Mengalikan suhu tidak memberi efisiensi.",
+        "c": "Th − Tc adalah selisih suhu, bukan efisiensi.",
+        "d": "Th ÷ Tc lebih dari 1, padahal efisiensi tidak bisa."
+      }
+    },
+    "2": {
+      "why": "Rumus ini hanya berlaku dengan suhu mutlak dalam kelvin.",
+      "wrong": {
+        "b": "Nol Celsius bukan nol mutlak.",
+        "c": "Fahrenheit juga bukan skala mutlak.",
+        "d": "Joule adalah satuan energi, bukan suhu."
+      }
+    },
+    "3": {
+      "why": "Surya mencakup 3.294 GW dari potensi 3.687 GW.",
+      "wrong": {
+        "a": "Potensi panas bumi 24 GW.",
+        "b": "Potensi angin 155 GW.",
+        "d": "Potensi energi laut 63 GW."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti Th dalam rumus Carnot?",
+      "options": [
+        "Suhu sisi panas",
+        "Waktu",
+        "Energi termal",
+        "Kalor total"
+      ],
+      "answer": 0,
+      "explanation": "Th adalah suhu sisi panas dalam kelvin."
+    },
+    {
+      "question": "Berapa 30 °C dalam kelvin?",
+      "options": [
+        "30 K",
+        "243 K",
+        "303 K",
+        "330 K"
+      ],
+      "answer": 2,
+      "explanation": "30 + 273 = 303 K."
+    },
+    {
+      "question": "Th = 523 K dan Tc = 303 K. Berapa efisiensi terbaiknya?",
+      "options": [
+        "Sekitar 0,42",
+        "Sekitar 0,58",
+        "Sekitar 1,7",
+        "Tepat 1"
+      ],
+      "answer": 0,
+      "explanation": "1 − 303 ÷ 523 ≈ 0,42."
+    },
+    {
+      "question": "Bisakah mesin kalor nyata mencapai efisiensi 100%?",
+      "options": [
+        "Ya, selalu",
+        "Tidak pernah",
+        "Hanya malam hari",
+        "Hanya dengan surya"
+      ],
+      "answer": 1,
+      "explanation": "Sebagian kalor selalu mengalir ke sisi dingin."
+    },
+    {
+      "question": "Dari mana PLTP mendapat kalornya?",
+      "options": [
+        "Dari dalam tanah",
+        "Dari Bulan",
+        "Dari membakar plastik",
+        "Dari angin"
+      ],
+      "answer": 0,
+      "explanation": "Kalor panas bumi berasal dari dalam Bumi."
+    },
+    {
+      "question": "Apa yang terjadi pada efisiensi terbaik jika sisi panas makin panas?",
+      "options": [
+        "Naik",
+        "Turun",
+        "Tetap",
+        "Jadi nol"
+      ],
+      "answer": 0,
+      "explanation": "Th lebih besar membuat Tc ÷ Th lebih kecil, jadi η naik."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "dua hasil ukur suhu air keran hangat dan dingin",
+      "kedua suhu diubah ke kelvin",
+      "efisiensi dihitung dengan η = 1 − Tc ÷ Th"
+    ],
+    "safety": [
+      "pakai air keran hangat saja, jangan air mendidih",
+      "minta izin orang dewasa sebelum memakai air panas"
+    ],
+    "pass_if": "Siswa menunjukkan kedua suhu dalam kelvin dan efisiensi yang benar, lalu menjelaskan mengapa nilainya kecil."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#28 · 11 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 28 · Mesin kalor",
+  "cover.title": "Potensi listrik bersih Indonesia",
+  "cover.subtitle": "Indonesia punya potensi energi terbarukan 3.687 GW, baru 15,2 GW yang terpasang [1]. Pelajari mengapa mesin kalor tak bisa memakai semua kalornya [2].",
+  "cover.image_caption": "Foto arsip · ladang angin",
+  "cover.news_date": "Berita: 10 Des 2026",
+  "cover.place": "Jakarta",
+  "cover.topic": "Batas mesin kalor",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca tentang potensi energi bersih",
+  "quest.2.desc": "Gunakan η = 1 − Tc ÷ Th",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Mesin sempurna dengan uap 250 °C dan udara 30 °C pun paling banyak mengubah 42% kalornya menjadi usaha.",
+  "story.title": "Potensi terbarukan terbesar di dunia",
+  "story.lead": "Dirjen EBTKE Eniya Listiani Dewi mengatakan pada 10 Desember bahwa potensi energi terbarukan Indonesia sebesar 3.687 GW adalah yang terbesar di dunia [1].",
+  "story.image_caption": "Foto arsip · proyek energi terbarukan di California",
+  "story.image_credit": "blmcalifornia / Wikimedia Commons, domain publik",
+  "stat.1.value": "3.687 GW",
+  "stat.2.value": "15,2 GW",
+  "stat.3.value": "24 GW",
+  "stat.1.label": "potensi energi terbarukan, terbesar di dunia",
+  "stat.2.label": "kapasitas terbarukan yang sudah terpasang",
+  "stat.3.label": "potensi panas bumi dari kalor bawah tanah",
+  "story.body_1": "Surya mencakup 3.294 GW dari potensi itu, disusul angin 155 GW, air 95 GW, energi laut 63 GW, dan panas bumi 24 GW [1]. Ia berbicara di Festival Energi Mineral 2026 di Jakarta [1].",
+  "story.body_2": "Baru 15,2 GW yang terpasang, sekitar 0,4% dari potensi [1]. Pembangkit ini memangkas sekitar 81,6 juta ton karbon dioksida per tahun, dan pemerintah menargetkan 358 juta ton pada 2030 [1].",
+  "timeline.1.date": "10 Des 2026",
+  "timeline.2.date": "2026",
+  "timeline.3.date": "2030",
+  "timeline.1.text": "Potensi dipaparkan di festival di Jakarta [1].",
+  "timeline.2.text": "Perkiraan pengurangan sekitar 196 juta ton CO₂ [1].",
+  "timeline.3.text": "Target: pangkas 358 juta ton CO₂ per tahun [1].",
+  "physics.title": "Mengapa kalor tak bisa semua jadi usaha",
+  "physics.body_1": "PLTP memakai uap panas dari bawah tanah untuk memutar turbin, jadi bekerja seperti mesin kalor. Carnot menemukan efisiensi tertinggi yang bisa dicapai mesin kalor [2].",
+  "physics.body_2": "Efisiensi terbaik itu hanya bergantung pada suhu panas dan dingin, dalam kelvin [2]. Sumber lebih panas atau pembuangan lebih dingin membuat lebih banyak kalor jadi usaha.",
+  "physics.equation": "η = 1 − Tc ÷ Th",
+  "physics.equation_name": "Efisiensi Carnot",
+  "legend.1.symbol": "η",
+  "legend.1.meaning": "efisiensi terbaik",
+  "legend.1.unit": "pecahan",
+  "legend.2.symbol": "Tc",
+  "legend.2.meaning": "sisi dingin",
+  "legend.2.unit": "kelvin (K)",
+  "legend.3.symbol": "Th",
+  "legend.3.meaning": "sisi panas",
+  "legend.3.unit": "kelvin (K)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Suhu contoh: uap 523 K (250 °C), udara 303 K (30 °C). Pembangkit nyata lebih rendah.",
+  "example.step_1": "Th = 523 K, Tc = 303 K",
+  "example.step_2": "η = 1 − 303 ÷ 523",
+  "example.step_3": "η = 1 − 0,58 = 0,42",
+  "example.result": "η ≈ 0,42 (42%)",
+  "table.h1": "Sisi panas Th (K)",
+  "table.h2": "Tc ÷ Th",
+  "table.h3": "Efisiensi terbaik η",
+  "table.r1c1": "423",
+  "table.r1c2": "0,72",
+  "table.r1c3": "0,28",
+  "table.r2c1": "523",
+  "table.r2c2": "0,58",
+  "table.r2c3": "0,42",
+  "table.r3c1": "623",
+  "table.r3c2": "0,49",
+  "table.r3c3": "0,51",
+  "table.note": "Dengan Tc = 303 K, sumber lebih panas memberi usaha lebih.",
+  "graph.title": "Efisiensi terbaik untuk tiga suhu uap",
+  "graph.1.label": "423 K",
+  "graph.2.label": "523 K",
+  "graph.3.label": "623 K",
+  "graph.1.value": "28%",
+  "graph.2.value": "42%",
+  "graph.3.value": "51%",
+  "graph.note": "Menaikkan sisi panas 200 K menaikkan efisiensi terbaik dari 28% ke 51%.",
+  "physics.tip": "Selalu ubah °C ke kelvin dulu dengan menambah 273.",
+  "mission.title": "Misi mesin kalor",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Rumus manakah yang memberi efisiensi terbaik mesin kalor?",
+  "quiz.1.a": "η = Tc × Th",
+  "quiz.1.b": "η = 1 − Tc ÷ Th",
+  "quiz.1.c": "η = Th − Tc",
+  "quiz.1.d": "η = Th ÷ Tc",
+  "quiz.2.question": "Dalam satuan apa suhu harus ditulis untuk rumus ini?",
+  "quiz.2.a": "Kelvin",
+  "quiz.2.b": "Celsius",
+  "quiz.2.c": "Fahrenheit",
+  "quiz.2.d": "Joule",
+  "quiz.3.question": "Sumber energi mana yang potensinya terbesar di Indonesia?",
+  "quiz.3.a": "Panas bumi",
+  "quiz.3.b": "Angin",
+  "quiz.3.c": "Surya",
+  "quiz.3.d": "Energi laut",
+  "lab.title": "Lab Carnot dapur",
+  "lab.step_1": "Pakai termometer dapur untuk mengukur air keran hangat dan air keran dingin.",
+  "lab.step_2": "Tambahkan 273 pada tiap hasil untuk mengubah °C ke kelvin.",
+  "lab.step_3": "Hitung η = 1 − Tc ÷ Th dengan dua suhumu.",
+  "lab.question": "Mengapa efisiensi terbaik sangat kecil jika dua suhunya berdekatan?",
+  "badge.name": "Insinyur Kalor",
+  "badge.text": "Kamu tahu mengapa mesin tak bisa memakai semua kalornya.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Mesin kalor",
+  "glossary.1.def": "Mesin yang mengubah sebagian kalor menjadi usaha, seperti turbin uap.",
+  "glossary.2.term": "Panas bumi",
+  "glossary.2.def": "Kalor dari dalam tanah yang dipakai untuk membuat uap.",
+  "glossary.3.term": "Kelvin",
+  "glossary.3.def": "Skala suhu yang mulai dari nol mutlak; K = °C + 273.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Indonesia has world's largest renewable energy potential at 3,687 GW, 10 Des 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 15.4 Carnot's Perfect Heat Engine (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: ENERGY.GOV / Wikimedia Commons (domain publik); blmcalifornia / Wikimedia Commons (domain publik). Foto arsip, bukan Indonesia.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-11"
+}
