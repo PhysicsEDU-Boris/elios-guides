@@ -4,14 +4,15 @@ Daily ELIOS Guide: a 4-page A4 PDF in English and Bahasa Indonesia about the phy
 real environmental news event, for students aged 12–15. The ELIOS app reads
 [`manifest.json`](https://physicsedu-boris.github.io/elios-guides/manifest.json).
 
-| When (Asia/Jakarta, every day) | Who | What |
+| When | Who | What |
 |---|---|---|
-| 03:00 | `daily-research.yml` (Gemini CLI) | research, calculations, fact-check (Gemini, then Groq/OpenRouter fallback), photos, validation → draft PR on `guide/<date>` |
-| right after research passes | `export.yml` → `publish.yml` | renders both PDFs and covers from the JSON ([render/](render/)), validates again, preserves the public archive, deploys Pages |
-| on `en.json`/`id.json` push to `guide/<date>` | `resync.yml` | validates + fact-checks again, then re-renders and publishes (printed text) or publishes app-only edits |
-| 08:00 | `daily-health.yml` | fails if today's issue is absent from the live catalogue or a `resync.json` is older than 24 h |
+| by 08:00 WIB every day | Claude (routine; spec: [docs/daily-guide-spec.md](docs/daily-guide-spec.md)) | research, writing, calc.py, independent fact-check (`check.json`), licensed photos → PR `guide/<date>` → `main` |
+| on every guide PR into `main` | `guide-check.yml` | runs calc.py, downloads and checks the photos, validates with `--check-sources`, renders both PDFs (artifact `guide-preview`) |
+| when the owner merges a guide PR | `publish.yml` | renders the PDFs and covers from `main`, validates again, adds the public files to `published`, deploys Pages |
+| by hand only | `daily-research.yml` (Gemini CLI) | the old Gemini writer; opens the same kind of PR, which also goes live only when merged |
+| 08:00 WIB | `daily-health.yml` | fails if the issue due today is absent from the live catalogue |
 
-Publication does not merge guide PRs or push to main. The `published` branch keeps public issue
+A guide goes live only when its pull request is merged into `main`; pushing a `guide/<date>` branch publishes nothing. The `published` branch keeps public issue
 files and the newest 365 catalogue entries. Old files remain available for saved links.
 Research reads this published catalogue so issue numbers and recent-topic checks remain current.
 Failed content checks, source checks or exports leave the previous live issue available.
@@ -109,16 +110,10 @@ A missing or failing new report blocks publication; the earlier report is never 
 
 ## Edits after publication
 
-- **Printed text** (`en.json`/`id.json` on `guide/<date>`, directly or by merging a correction PR into
-  that branch): `resync.yml` validates and fact-checks again, then runs `export.yml` to re-render both
-  PDFs and covers and publish (new revision, same date). A fixed `NEEDS FIX` branch is rendered the same way.
-- **App-only fields** (`_quiz_explain`, `_quiz_pool`, `_lab_rubric`): `resync.yml` publishes
-  directly (new revision and `content_sha`, same date); the PDFs are not rendered again.
-- **Writing rules** (`GEMINI.md`, `schema/limits.json`): apply from the next research run; nothing is
-  re-published.
-- **Layout** (`render/guide.html`, `render/base.css`, `render/fill.js`): each text element carries a
-  `data-key` equal to the JSON key it shows. A template change applies to new issues; to rebuild an older
-  one, run **export** with its date.
+Open a pull request into `main` that changes `issues/<date>/en.json` or `id.json` (or `calc.py`, `check.json`).
+guide-check checks and renders it; merging it makes `publish.yml` render and publish that date again (new
+revision, same date). Writing rules (`GEMINI.md`, `schema/limits.json`) and the layout (`render/`) apply to
+issues merged after the change; to rebuild an older one, run **publish** by hand with its date.
 
 ## Setup / activation
 
@@ -132,7 +127,7 @@ A missing or failing new report blocks publication; the earlier report is never 
 - Initialize `published` with `manifest.json` containing `{"updated":null,"guides":[]}` if absent.
   Do not replace an existing archive. The initial validated issue may also be published there.
 - Pages → Build and deployment → Source: **GitHub Actions**. The `github-pages` environment must
-  allow deployments from `guide/*` and the branch used for manual publishing.
+  allow deployments from `main`.
 - Enable GitHub Actions failure notifications for this repository in your GitHub account.
   Research, export, publish and the 08:00 health check report failures in Actions; no email key needed.
 - Merge the automation PR through normal owner review before default-branch schedules can use it.
@@ -140,13 +135,8 @@ A missing or failing new report blocks publication; the earlier report is never 
 
 ## Retry
 
-For an already exported issue, run **publish** manually with its date (no render needed).
-For a failed research issue that has not been exported, run **daily-research** with its date and
-**resume** enabled. It keeps the branch and repairs its files using the latest checks; exported issues
-are rejected so their PDFs cannot be accidentally replaced by research.
-To render an issue again, run **export** manually with the date. Re-exporting the same date replaces
-its catalogue entry and preserves every other issue. Failed research branches are retained for repair;
-fix the branch rather than deleting a published issue. Never publish a `NEEDS FIX` issue by hand.
+For an issue already on `main`, run **publish** by hand with its date. A guide PR that fails guide-check stays
+unmerged; fix the files on its branch (each push runs guide-check again). Never merge a `NEEDS FIX` PR.
 
 Rules for the writer: [GEMINI.md](GEMINI.md). Slot limits: [schema/limits.json](schema/limits.json).
 Examples: [schema/example.en.json](schema/example.en.json), [schema/example.calc.py](schema/example.calc.py).
