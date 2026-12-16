@@ -12,7 +12,7 @@
    - URL: https://oceanservice.noaa.gov/facts/coral_protect.html
    - Role: Reefs form barriers that protect shorelines from waves and storms.
 
-3. **Hong Kong Electrical and Mechanical Services Department**
-   - Title: Power in the wind
-   - URL: https://re.emsd.gov.hk/english/wind/large/Power_in_the_wind.html
-   - Role: Physics reference. Power = 1/2 × air density × area × velocity³; air density about 1.225 kg/m³ at sea level; power is proportional to the cube of the velocity.
+3. **Jim Trepka, Wind Energy (Kirkwood Community College, CC BY 4.0)**
+   - Title: Theoretical Power of Wind
+   - URL: https://kirkwood.pressbooks.pub/windenergy/chapter/theoretical-power-of-wind/
+   - Role: Physics reference. Wind power = ½ρAv³; power is proportional to v³, an 8x increase for a 2x increase in speed. (Replaces a Hong Kong government page that GitHub's servers could not reach.)

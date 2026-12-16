@@ -35,10 +35,10 @@
     },
     {
       "n": 3,
-      "publisher": "Hong Kong Electrical and Mechanical Services Department",
-      "title": "Power in the wind",
+      "publisher": "Jim Trepka, Wind Energy (Kirkwood Community College)",
+      "title": "Theoretical Power of Wind",
       "date": "2026",
-      "url": "https://re.emsd.gov.hk/english/wind/large/Power_in_the_wind.html",
+      "url": "https://kirkwood.pressbooks.pub/windenergy/chapter/theoretical-power-of-wind/",
       "primary": true
     }
   ],
@@ -216,7 +216,7 @@
   "timeline.3.text": "Teams reattach broken corals with cement [1].",
   "physics.title": "Why fast wind is so powerful",
   "physics.body_1": "Moving air carries energy. The power in the wind depends on the air's density, the area it blows through, and its speed cubed [3]. Cubed means the speed is multiplied by itself three times.",
-  "physics.body_2": "So power grows very fast with speed [3]. Twice the wind speed gives 8 times the power. That is why insurers watch wind speed, and why a hurricane's wind can whip up swells that break coral.",
+  "physics.body_2": "So power grows very fast with speed: twice the speed gives 8 times the power [3]. That is why insurers watch wind speed, and why hurricane winds whip up swells that break coral.",
   "physics.equation": "P = ½ × ρ × A × v³",
   "physics.equation_name": "Power in the wind",
   "legend.1.symbol": "P",
@@ -234,7 +234,7 @@
   "legend.5.symbol": "",
   "legend.5.meaning": "",
   "legend.5.unit": "",
-  "physics.assumptions": "We use air density 1.225 kg/m³ at sea level [3] and an area of 1 m².",
+  "physics.assumptions": "We use air density 1.225 kg/m³, a usual value at sea level, and an area of 1 m².",
   "example.step_1": "ρ = 1.225, A = 1 m², v = 20 m/s",
   "example.step_2": "P = ½ × 1.225 × 1 × 8,000",
   "example.step_3": "P = 4,900 W",
@@ -295,7 +295,7 @@
   "label.sources": "Sources",
   "source.1": "[1] Mongabay, Hawaiian coral reefs got big payouts this storm season, 9 Dec 2026",
   "source.2": "[2] NOAA, How do coral reefs protect coasts?, 23 Sep 2026",
-  "source.3": "[3] Hong Kong EMSD, Power in the wind",
+  "source.3": "[3] Jim Trepka, Wind Energy, Theoretical Power of Wind (CC BY 4.0)",
   "source.4": "",
   "source.5": "",
   "credit.images": "Images: coral reef by Bruxton (CC0); Coral Sea cyclone by NOAA NESDIS (public domain). Both from Wikimedia Commons."

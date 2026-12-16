@@ -35,10 +35,10 @@
     },
     {
       "n": 3,
-      "publisher": "Hong Kong Electrical and Mechanical Services Department",
-      "title": "Power in the wind",
+      "publisher": "Jim Trepka, Wind Energy (Kirkwood Community College)",
+      "title": "Theoretical Power of Wind",
       "date": "2026",
-      "url": "https://re.emsd.gov.hk/english/wind/large/Power_in_the_wind.html",
+      "url": "https://kirkwood.pressbooks.pub/windenergy/chapter/theoretical-power-of-wind/",
       "primary": true
     }
   ],
@@ -243,7 +243,7 @@
   "timeline.3.text": "Tim menempelkan kembali karang patah dengan semen [1].",
   "physics.title": "Mengapa angin kencang sangat kuat",
   "physics.body_1": "Udara yang bergerak membawa energi. Daya angin bergantung pada massa jenis udara, luas yang dilewatinya, dan lajunya pangkat tiga [3]. Pangkat tiga berarti laju dikalikan dirinya sendiri tiga kali.",
-  "physics.body_2": "Jadi daya naik sangat cepat seiring laju [3]. Laju angin dua kali lipat memberi daya 8 kali lipat. Karena itu perusahaan asuransi memantau laju angin, dan angin badai bisa memicu alun yang mematahkan karang.",
+  "physics.body_2": "Jadi daya naik sangat cepat seiring laju: laju dua kali lipat memberi daya 8 kali lipat [3]. Karena itu perusahaan asuransi memantau laju angin, dan angin badai memicu alun yang mematahkan karang.",
   "physics.equation": "P = ½ × ρ × A × v³",
   "physics.equation_name": "Daya angin",
   "legend.1.symbol": "P",
@@ -261,7 +261,7 @@
   "legend.5.symbol": "",
   "legend.5.meaning": "",
   "legend.5.unit": "",
-  "physics.assumptions": "Kita pakai massa jenis udara 1,225 kg/m³ di permukaan laut [3] dan luas 1 m².",
+  "physics.assumptions": "Kita pakai massa jenis udara 1,225 kg/m³, nilai umum di permukaan laut, dan luas 1 m².",
   "example.step_1": "ρ = 1,225, A = 1 m², v = 20 m/s",
   "example.step_2": "P = ½ × 1,225 × 1 × 8.000",
   "example.step_3": "P = 4.900 W",
@@ -322,7 +322,7 @@
   "label.sources": "Sumber",
   "source.1": "[1] Mongabay, Hawaiian coral reefs got big payouts this storm season, 9 Des 2026",
   "source.2": "[2] NOAA, How do coral reefs protect coasts?, 23 Sep 2026",
-  "source.3": "[3] Hong Kong EMSD, Power in the wind",
+  "source.3": "[3] Jim Trepka, Wind Energy, Theoretical Power of Wind (CC BY 4.0)",
   "source.4": "",
   "source.5": "",
   "credit.images": "Gambar: terumbu karang oleh Bruxton (CC0); siklon Laut Karang oleh NOAA NESDIS (domain publik). Keduanya dari Wikimedia Commons."

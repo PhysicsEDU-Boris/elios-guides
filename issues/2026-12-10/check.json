@@ -43,10 +43,10 @@
   },
   {
     "item": "physics",
-    "claim": "P = 1/2 rho A v^3; rho about 1.225 kg/m3; power proportional to v cubed",
+    "claim": "P = 1/2 rho A v^3; power proportional to v cubed",
     "source": "[3]",
     "pass": true,
-    "note": "Read on the EMSD page. Formula changed from Newton's second law, used in the last 30 guides; the old draft's '500 kg of water at 4 m/s2' example had no basis."
+    "note": "Read on the Kirkwood Wind Energy page (8x power for 2x speed). Formula changed from Newton's second law, used in the last 30 guides; the old draft's '500 kg of water at 4 m/s2' example had no basis."
   },
   {
     "item": "example, table, graph",
