@@ -16,4 +16,5 @@ out["example_L"] = 20
 out["example_Q_m3_s"] = K * A * dh / 20
 out["example_Q_L_day"] = round(K * A * dh / 20 * 1000 * seconds_per_day)
 out["flow_ratio_double_distance"] = 0.5
+out["K_A_dh"] = K * A * dh
 print(json.dumps(out))
