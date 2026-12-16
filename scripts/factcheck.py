@@ -24,11 +24,20 @@ quizzes and bilingual agreement. Each entry has item, claim, source (source numb
 'bilingual'), pass (boolean), and note. Never claim verification from an inaccessible source."""
 
 
+RETRY_WAITS = (30, 60)  # Gemini's 503 "model overloaded" usually clears within a minute or two
+
+
 def post(url, headers, body, label):
-    for attempt in range(2):
-        response = requests.post(url, headers=headers, json=body, timeout=120)
-        if attempt == 0 and (response.status_code == 429 or response.status_code >= 500):
-            time.sleep(30)
+    for attempt, wait in enumerate((*RETRY_WAITS, None)):
+        try:
+            response = requests.post(url, headers=headers, json=body, timeout=120)
+        except (requests.ConnectionError, requests.Timeout) as error:
+            if wait is None:
+                raise RuntimeError(f"{label} request failed: {type(error).__name__}") from None
+            time.sleep(wait)
+            continue
+        if wait is not None and (response.status_code == 429 or response.status_code >= 500):
+            time.sleep(wait)
             continue
         break
     if response.status_code >= 400:

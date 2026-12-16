@@ -89,3 +89,46 @@ def test_fallback_provider_uses_bearer_json_mode_and_unwraps_items(setup, monkey
     assert factcheck.factcheck(folder, KEY, "m", evidence, root, base_url="https://api.example.com/v1/") == [ITEM]
     with pytest.raises(ValueError, match="https"):
         factcheck.factcheck(folder, KEY, "m", evidence, root, base_url="http://api.example.com")
+
+
+def test_survives_two_overloaded_replies_in_a_row(setup, monkeypatch):
+    # Gemini 503s often come in pairs; a single retry left the repaired issue without check.json.
+    folder, evidence, root = setup
+    replies = iter([response(None, 503), response(None, 503), response([ITEM])])
+    monkeypatch.setattr(factcheck.requests, "post", lambda *a, **kw: next(replies))
+    assert factcheck.factcheck(folder, KEY, "gemini-3.5-flash-lite", evidence, root) == [ITEM]
+    assert json.loads((folder / "check.json").read_text()) == [ITEM]
+
+
+def test_gives_up_after_three_overloaded_replies(setup, monkeypatch):
+    folder, evidence, root = setup
+    calls = []
+
+    def post(*a, **kw):
+        calls.append(1)
+        return response(None, 503)
+
+    monkeypatch.setattr(factcheck.requests, "post", post)
+    with pytest.raises(RuntimeError, match="503"):
+        factcheck.factcheck(folder, KEY, "gemini-3.5-flash-lite", evidence, root)
+    assert len(calls) == 3 and not (folder / "check.json").exists()
+
+
+def test_retries_a_dropped_connection_without_printing_the_key(setup, monkeypatch):
+    folder, evidence, root = setup
+    replies = iter([factcheck.requests.ConnectionError(f"reset {KEY}"), response([ITEM])])
+
+    def post(*a, **kw):
+        reply = next(replies)
+        if isinstance(reply, Exception):
+            raise reply
+        return reply
+
+    monkeypatch.setattr(factcheck.requests, "post", post)
+    assert factcheck.factcheck(folder, KEY, "gemini-3.5-flash-lite", evidence, root) == [ITEM]
+
+    monkeypatch.setattr(factcheck.requests, "post", lambda *a, **kw: (_ for _ in ()).throw(
+        factcheck.requests.Timeout(f"slow {KEY}")))
+    with pytest.raises(RuntimeError) as error:
+        factcheck.factcheck(folder, KEY, "gemini-3.5-flash-lite", evidence, root)
+    assert "Timeout" in str(error.value) and KEY not in str(error.value)
