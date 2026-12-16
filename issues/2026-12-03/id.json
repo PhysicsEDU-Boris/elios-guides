@@ -1,0 +1,334 @@
+{
+  "_example": false,
+  "_issue": "23",
+  "_slug": "north-sumatra-floods-torricelli-law",
+  "_theme": "water",
+  "_formula": "torricelli",
+  "_keywords": [
+    "flood",
+    "floods",
+    "water",
+    "speed",
+    "height",
+    "river",
+    "embankment",
+    "Sumatra"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Weather modification used to handle North Sumatra floods",
+      "date": "2026-12-03",
+      "url": "https://en.antaranews.com/news/447195/weather-modification-used-to-handle-north-sumatra-floods",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "12.3 The Most General Applications of Bernoulli's Equation",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-3-the-most-general-applications-of-bernoullis-equation",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Flooded_building_and_tree_trunk_in_the_muddy_water_of_the_Mekong_in_Si_Phan_Don%2C_Laos%2C_September_2019.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Basile Morin / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ciliwung_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "FIYYNUT / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 3.13,
+  "_graph.2.raw": 4.43,
+  "_graph.3.raw": 6.26,
+  "_answers": {
+    "1": "c",
+    "2": "a",
+    "3": "b"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Hukum Torricelli memberi kecepatan keluar, v = √(2 × g × h).",
+      "wrong": {
+        "a": "h ÷ t bukan laju air keluar dari lubang.",
+        "b": "g × h tidak punya akar dan satuannya salah.",
+        "d": "2 × g ÷ h justru mengecil saat air makin dalam."
+      }
+    },
+    "2": {
+      "why": "Kecepatan sebanding akar tinggi, dan √4 = 2, jadi dua kali lipat.",
+      "wrong": {
+        "b": "Air lebih dalam mendorong lebih kuat, jadi kecepatan berubah.",
+        "c": "Itu hanya benar jika tanpa akar.",
+        "d": "Tinggi lebih besar berarti lebih cepat, bukan lebih lambat."
+      }
+    },
+    "3": {
+      "why": "Sungai meluap dan tanggul jebol memperparah banjir.",
+      "wrong": {
+        "a": "Banjir datang setelah hujan lebat, bukan kemarau.",
+        "c": "Banjir ini tidak disebabkan gempa.",
+        "d": "Sumatera Utara beriklim tropis tanpa salju."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti h dalam hukum Torricelli?",
+      "options": [
+        "Tinggi air di atas lubang",
+        "Lebar lubang",
+        "Waktu",
+        "Suhu"
+      ],
+      "answer": 0,
+      "explanation": "h adalah tinggi permukaan air di atas lubang."
+    },
+    {
+      "question": "Berapa nilai g yang dipakai di panduan ini?",
+      "options": [
+        "1 m/s²",
+        "9,8 m/s²",
+        "100 m/s²",
+        "0,5 m/s²"
+      ],
+      "answer": 1,
+      "explanation": "Gravitasi g sekitar 9,8 m/s² di Bumi."
+    },
+    {
+      "question": "Air 1 m di atas lubang. Kira-kira secepat apa keluarnya?",
+      "options": [
+        "1 m/s",
+        "2 m/s",
+        "4,4 m/s",
+        "19,6 m/s"
+      ],
+      "answer": 2,
+      "explanation": "√(2 × 9,8 × 1) = √19,6 ≈ 4,4 m/s."
+    },
+    {
+      "question": "Apa satuan kecepatan aliran keluar?",
+      "options": [
+        "Meter per sekon",
+        "Newton",
+        "Watt",
+        "Liter"
+      ],
+      "answer": 0,
+      "explanation": "Kecepatan dalam meter per sekon (m/s)."
+    },
+    {
+      "question": "Lubang botol mana yang semburannya paling cepat?",
+      "options": [
+        "Lubang atas",
+        "Lubang tengah",
+        "Lubang bawah",
+        "Sama semua"
+      ],
+      "answer": 2,
+      "explanation": "Lubang bawah punya air paling banyak di atasnya."
+    },
+    {
+      "question": "Apa fungsi tanggul?",
+      "options": [
+        "Menahan sungai di alurnya",
+        "Membuat hujan",
+        "Memanaskan air",
+        "Mengukur angin"
+      ],
+      "answer": 0,
+      "explanation": "Tanggul adalah gundukan yang menahan air sungai."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "botol plastik dengan tiga lubang bertingkat",
+      "semburan air dari ketiga lubang",
+      "membandingkan jauhnya tiap semburan"
+    ],
+    "safety": [
+      "minta orang dewasa membuat lubang dengan alat tajam",
+      "lakukan di luar atau di atas nampan"
+    ],
+    "pass_if": "Siswa menunjukkan tiga semburan dan menjelaskan bahwa lubang lebih dalam memberi semburan lebih cepat."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#23 · 3 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 23 · Kecepatan air banjir",
+  "cover.title": "Banjir di Sumatera Utara",
+  "cover.subtitle": "Banjir melanda tujuh kabupaten dan kota di Sumatera Utara setelah tanggul sungai jebol [1]. Pelajari secepat apa air keluar dari celah [2].",
+  "cover.image_caption": "Foto arsip · banjir di Laos",
+  "cover.news_date": "Berita: 3 Des 2026",
+  "cover.place": "Sumatera Utara",
+  "cover.topic": "Kecepatan air banjir",
+  "cover.subject": "Fisika · Air",
+  "quest.1.desc": "Baca tentang banjir Sumatera",
+  "quest.2.desc": "Gunakan v = √(2 × g × h)",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Air sedalam 1 m bisa menyembur dari celah rendah sekitar 4,4 m/s, atau 15,9 km/jam.",
+  "story.title": "Sungai meluap di Sumatera Utara",
+  "story.lead": "BNPB menyatakan pada 3 Desember bahwa banjir di Sumatera Utara berdampak pada 4.715 keluarga dan 4.504 rumah [1].",
+  "story.image_caption": "Foto arsip · Sungai Ciliwung di Jakarta",
+  "story.image_credit": "FIYYNUT / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "4.504",
+  "stat.2.value": "4.715",
+  "stat.3.value": "0,5–1 m",
+  "stat.1.label": "rumah terdampak banjir, data awal",
+  "stat.2.label": "keluarga terdampak di provinsi ini",
+  "stat.3.label": "genangan yang masih ada di sebagian Labuhanbatu Utara",
+  "story.body_1": "Hujan lebat turun di sebagian besar Sumatera Utara pada Selasa, 1 Desember, sekitar pukul 17.00 [1]. Sungai meluap dan tanggul yang jebol memperparah banjir [1]. Air merendam sekolah, puskesmas, pasar, dan jalan [1].",
+  "story.body_2": "Sebagian wilayah Labuhanbatu Utara masih tergenang air 0,5 hingga 1 meter [1]. BNPB, BMKG, dan TNI melakukan modifikasi cuaca untuk mengurangi hujan, dan perahu disiagakan untuk evakuasi [1].",
+  "timeline.1.date": "1 Des 2026",
+  "timeline.2.date": "3 Des 2026",
+  "timeline.3.date": "31 Des 2026",
+  "timeline.1.text": "Hujan lebat turun di sebagian besar Sumatera Utara [1].",
+  "timeline.2.text": "BNPB mencatat 4.504 rumah terdampak [1].",
+  "timeline.3.text": "Masa transisi darurat ke pemulihan berakhir [1].",
+  "physics.title": "Secepat apa air keluar",
+  "physics.body_1": "Teorema Torricelli menyatakan air yang keluar dari lubang bergerak secepat jika jatuh bebas dari permukaan sampai ke lubang itu [2].",
+  "physics.body_2": "Jadi makin dalam celah di bawah permukaan air, makin cepat air menyembur. Kecepatan bertambah sesuai akar kuadrat ketinggian.",
+  "physics.equation": "v = √(2 × g × h)",
+  "physics.equation_name": "Hukum Torricelli",
+  "legend.1.symbol": "v",
+  "legend.1.meaning": "kecepatan aliran keluar",
+  "legend.1.unit": "m/s",
+  "legend.2.symbol": "g",
+  "legend.2.meaning": "gravitasi",
+  "legend.2.unit": "9.8 m/s²",
+  "legend.3.symbol": "h",
+  "legend.3.meaning": "tinggi air di atas lubang",
+  "legend.3.unit": "meter (m)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kita abaikan gesekan dan anggap tinggi air tetap, jadi aliran nyata sedikit lebih lambat.",
+  "example.step_1": "g = 9,8 m/s², h = 1 m",
+  "example.step_2": "v = √(2 × 9,8 × 1) = √19,6",
+  "example.step_3": "v ≈ 4,4 m/s",
+  "example.result": "v ≈ 4,4 m/s",
+  "table.h1": "Tinggi h (m)",
+  "table.h2": "2 × g × h",
+  "table.h3": "Kecepatan v (m/s)",
+  "table.r1c1": "0,5",
+  "table.r1c2": "9,8",
+  "table.r1c3": "3,1",
+  "table.r2c1": "1",
+  "table.r2c2": "19,6",
+  "table.r2c3": "4,4",
+  "table.r3c1": "2",
+  "table.r3c2": "39,2",
+  "table.r3c3": "6,3",
+  "table.note": "Tinggi empat kali lipat memberi kecepatan dua kali lipat.",
+  "graph.title": "Kecepatan keluar untuk tiga ketinggian air",
+  "graph.1.label": "0,5 m",
+  "graph.2.label": "1 m",
+  "graph.3.label": "2 m",
+  "graph.1.value": "3,1 m/s",
+  "graph.2.value": "4,4 m/s",
+  "graph.3.value": "6,3 m/s",
+  "graph.note": "Dari 0,5 m ke 2 m tinggi naik empat kali, tetapi kecepatan hanya dua kali.",
+  "physics.tip": "Hitung akarnya paling akhir: kerjakan 2 × g × h dulu.",
+  "mission.title": "Misi air banjir",
+  "quiz.answer_key": "Kunci: 1C · 2A · 3B",
+  "quiz.1.question": "Rumus manakah yang memberi kecepatan air dari lubang?",
+  "quiz.1.a": "v = h ÷ t",
+  "quiz.1.b": "v = g × h",
+  "quiz.1.c": "v = √(2 × g × h)",
+  "quiz.1.d": "v = 2 × g ÷ h",
+  "quiz.2.question": "Apa yang terjadi pada kecepatan jika tinggi air empat kali lipat?",
+  "quiz.2.a": "Menjadi dua kali",
+  "quiz.2.b": "Tetap sama",
+  "quiz.2.c": "Menjadi empat kali",
+  "quiz.2.d": "Menjadi setengah",
+  "quiz.3.question": "Apa yang memperparah banjir di Sumatera Utara?",
+  "quiz.3.a": "Kemarau",
+  "quiz.3.b": "Tanggul yang jebol",
+  "quiz.3.c": "Gempa bumi",
+  "quiz.3.d": "Salju mencair",
+  "lab.title": "Lab botol bocor",
+  "lab.step_1": "Buat tiga lubang kecil bertingkat di botol plastik kosong.",
+  "lab.step_2": "Tutup lubangnya, isi botol dengan air, dan letakkan di nampan di luar.",
+  "lab.step_3": "Buka lubangnya dan lihat semburan mana yang paling jauh.",
+  "lab.question": "Mengapa lubang paling bawah menyemburkan air paling jauh?",
+  "badge.name": "Pelacak Aliran",
+  "badge.text": "Kamu tahu cara tinggi air menentukan laju semburan.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Tanggul",
+  "glossary.1.def": "Gundukan tanah yang menahan air sungai tetap di alurnya.",
+  "glossary.2.term": "Kecepatan keluar",
+  "glossary.2.def": "Seberapa cepat air keluar dari lubang atau celah, dalam m/s.",
+  "glossary.3.term": "Evakuasi",
+  "glossary.3.def": "Memindahkan orang dari bahaya ke tempat aman.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Weather modification used to handle North Sumatra floods, 3 Des 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 12.3 Applications of Bernoulli's Equation (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: Basile Morin / Wikimedia Commons (CC BY-SA 4.0); FIYYNUT / Wikimedia Commons (CC BY-SA 4.0). Foto arsip, bukan Sumatera Utara.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-03"
+}
