@@ -1,0 +1,294 @@
+{
+  "_example": false,
+  "_issue": "30",
+  "_slug": "indonesia-producer-waste-sanctions-work",
+  "_theme": "waste",
+  "_formula": "work",
+  "_keywords": [
+    "waste",
+    "producers",
+    "packaging",
+    "sanctions",
+    "work",
+    "force",
+    "distance",
+    "Jakarta"
+  ],
+  "_date": "2026-12-14",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesia prepares legal sanctions for firms missing waste targets",
+      "date": "2026-12-14",
+      "url": "https://en.antaranews.com/news/449843/indonesia-prepares-legal-sanctions-for-firms-missing-waste-targets",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "NASA Glenn Research Center",
+      "title": "Work Equals Force Times Distance",
+      "date": "2026",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/work/",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Plastic_Pollution_in_Ghana.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Muntaka Chasant / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Plastic_pollution.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mandeiya flower / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 500,
+  "_graph.2.raw": 1000,
+  "_graph.3.raw": 2000,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "a"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "A force that moves something over a distance does work.",
+      "wrong": {
+        "a": "Power is work done each second.",
+        "c": "Density is mass divided by volume.",
+        "d": "Pressure is force divided by area."
+      }
+    },
+    "2": {
+      "why": "Work equals force times the distance moved, W = F × s.",
+      "wrong": {
+        "b": "Mass times acceleration gives force.",
+        "c": "Voltage times current gives electric power.",
+        "d": "Density times volume gives mass."
+      }
+    },
+    "3": {
+      "why": "Of 842 producers given guidance, only 26 carried out and reported reduction steps.",
+      "wrong": {
+        "b": "The rules ask firms to cut waste, not to stop making goods.",
+        "c": "The rules are about producers' packaging, not a full plastic ban.",
+        "d": "The plan includes rewards for reusable packaging."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What equation calculates work in physics?",
+      "options": [
+        "W = F × s",
+        "E = m × c",
+        "p = F ÷ A",
+        "v = s ÷ t"
+      ],
+      "answer": 0,
+      "explanation": "Work equals force multiplied by distance."
+    },
+    {
+      "question": "What is the standard unit of work in physics?",
+      "options": [
+        "Newton",
+        "Joule",
+        "Watt",
+        "Pascal"
+      ],
+      "answer": 1,
+      "explanation": "Work and energy are measured in joules (J)."
+    },
+    {
+      "question": "If you double the distance while keeping force constant, work...",
+      "options": [
+        "halves",
+        "stays the same",
+        "doubles",
+        "quadruples"
+      ],
+      "answer": 2,
+      "explanation": "Work is directly proportional to distance."
+    },
+    {
+      "question": "How many producers submitted implementation reports by 2025?",
+      "options": [
+        "26",
+        "79",
+        "386",
+        "842"
+      ],
+      "answer": 1,
+      "explanation": "Just 79 producers submitted reports by 2025."
+    },
+    {
+      "question": "Extended producer responsibility obligates makers to...",
+      "options": [
+        "collect post-consumer packaging",
+        "close their factories",
+        "stop selling goods",
+        "export all waste"
+      ],
+      "answer": 0,
+      "explanation": "Makers must collect post-consumer product packaging."
+    },
+    {
+      "question": "What term describes keeping materials in use instead of discarding them?",
+      "options": [
+        "Linear economy",
+        "Circular economy",
+        "Single-use model",
+        "Disposal loop"
+      ],
+      "answer": 1,
+      "explanation": "A circular economy reuses materials and packaging."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a box or book with a rubber band tied to it",
+      "distances of 1 m and 2 m marked with a ruler",
+      "pulling the box with the band stretched the same amount both times"
+    ],
+    "safety": [
+      "do not overstretch the rubber band",
+      "only hands in the photo"
+    ],
+    "pass_if": "The student pulls with the same force over 1 m and 2 m and says the 2 m pull did twice the work."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#30 · 14 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 30 · Waste and work",
+  "cover.title": "Firms face waste target sanctions",
+  "cover.subtitle": "Indonesia is preparing penalties for producers that miss waste reduction targets [1]. See how force and distance add up to work [2].",
+  "cover.image_caption": "Archive photo · plastic waste (Ghana)",
+  "cover.news_date": "News: 14 Dec 2026",
+  "cover.place": "Jakarta, Indonesia",
+  "cover.topic": "Waste and recycling",
+  "cover.subject": "Physics · Work",
+  "quest.1.desc": "Read about waste reduction goals",
+  "quest.2.desc": "Use W = F × s for moving waste",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "One joule is the work done when a force of 1 newton moves something 1 metre.",
+  "story.title": "Sanctions for missing waste targets",
+  "story.lead": "Indonesia's Environment Ministry is preparing legal sanctions for manufacturers that fail to meet waste reduction mandates under a new regulation [1].",
+  "story.image_caption": "Archive photo · plastic packaging left as litter",
+  "story.image_credit": "Mandeiya flower / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "842",
+  "stat.2.value": "79",
+  "stat.3.value": "26",
+  "stat.1.label": "producers that received government guidance on waste roadmaps",
+  "stat.2.label": "producers that sent implementation reports by 2025",
+  "stat.3.label": "producers that carried out and reported reduction steps",
+  "story.body_1": "Environment Minister Jumhur Hidayat said on 14 December that the ministry is preparing a new regulation with legal sanctions [1]. Of 842 producers given guidance, 386 registered on the tracking platform [1]. By 2025, just 79 had sent reports, and only 26 had carried out reduction steps [1].",
+  "story.body_2": "Under extended producer responsibility, manufacturers must collect the packaging of products people have used [1]. The government is also preparing incentives for firms that use a high share of reusable packaging [1].",
+  "timeline.1.date": "Guidance",
+  "timeline.2.date": "By 2025",
+  "timeline.3.date": "14 Dec 2026",
+  "timeline.1.text": "842 producers get guidance to draft waste roadmaps [1].",
+  "timeline.2.text": "Only 79 producers send implementation reports [1].",
+  "timeline.3.text": "The ministry says it is preparing legal sanctions [1].",
+  "physics.title": "Work, force and distance",
+  "physics.body_1": "Collecting used packaging means pushing carts and lifting sacks. In physics, a force that moves something over a distance does work [2].",
+  "physics.body_2": "Work is force times the distance moved, measured in joules [2]. Only the part of the force along the path counts [2].",
+  "physics.equation": "W = F × s",
+  "physics.equation_name": "Work equation",
+  "legend.1.symbol": "W",
+  "legend.1.meaning": "work done",
+  "legend.1.unit": "joule (J)",
+  "legend.2.symbol": "F",
+  "legend.2.meaning": "force applied",
+  "legend.2.unit": "newton (N)",
+  "legend.3.symbol": "s",
+  "legend.3.meaning": "distance moved",
+  "legend.3.unit": "metre (m)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We assume a steady 50 N push in the same direction the cart moves.",
+  "example.step_1": "F = 50 N, s = 20 m",
+  "example.step_2": "W = 50 × 20",
+  "example.step_3": "W = 1,000 J",
+  "example.result": "W = 1,000 J",
+  "table.h1": "Distance s (m)",
+  "table.h2": "Force F (N)",
+  "table.h3": "Work W (J)",
+  "table.r1c1": "10",
+  "table.r1c2": "50",
+  "table.r1c3": "500",
+  "table.r2c1": "20",
+  "table.r2c2": "50",
+  "table.r2c3": "1,000",
+  "table.r3c1": "40",
+  "table.r3c2": "50",
+  "table.r3c3": "2,000",
+  "table.note": "With the same push, twice the distance means twice the work.",
+  "graph.title": "Work pushing a packaging cart with 50 N",
+  "graph.1.label": "10 m",
+  "graph.2.label": "20 m",
+  "graph.3.label": "40 m",
+  "graph.1.value": "500 J",
+  "graph.2.value": "1,000 J",
+  "graph.3.value": "2,000 J",
+  "graph.note": "Work grows in step with distance when the force stays the same.",
+  "physics.tip": "Doubling the push doubles the work. Doubling the distance does too.",
+  "mission.title": "Waste reduction mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3A",
+  "quiz.1.question": "In physics, when you push a heavy bin of waste over a distance, you are doing...",
+  "quiz.1.a": "Power",
+  "quiz.1.b": "Work",
+  "quiz.1.c": "Density",
+  "quiz.1.d": "Pressure",
+  "quiz.2.question": "What two values do you multiply together to calculate work W?",
+  "quiz.2.a": "Force and distance",
+  "quiz.2.b": "Mass and acceleration",
+  "quiz.2.c": "Voltage and current",
+  "quiz.2.d": "Density and volume",
+  "quiz.3.question": "Why is Indonesia introducing legal sanctions for producers?",
+  "quiz.3.a": "Low corporate compliance",
+  "quiz.3.b": "To stop all factory production",
+  "quiz.3.c": "To ban plastic entirely",
+  "quiz.3.d": "To close recycling plants",
+  "lab.title": "Box push work test",
+  "lab.step_1": "Tie a rubber band to a small box or book on a table.",
+  "lab.step_2": "Pull it 1 metre with a rubber band and see how far the band stretches.",
+  "lab.step_3": "Pull it 2 metres the same way. Which pull did more work?",
+  "lab.question": "Same force, twice the distance: what happens to the work?",
+  "badge.name": "Waste Watcher",
+  "badge.text": "You explored waste rules and work in physics.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Work",
+  "glossary.2.term": "Sanctions",
+  "glossary.3.term": "Producer duty",
+  "glossary.1.def": "Energy transferred when a force moves an object over a distance.",
+  "glossary.2.def": "Penalties for companies that break the rules.",
+  "glossary.3.def": "A rule that makers must collect the packaging of their products.",
+  "label.sources": "Sources",
+  "source.1": "[1] ANTARA, Indonesia prepares legal sanctions for firms missing waste targets, 14 Dec 2026",
+  "source.2": "[2] NASA Glenn Research Center, Work Equals Force Times Distance",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: Muntaka Chasant and Mandeiya flower / Wikimedia Commons, CC BY-SA 4.0. Archive photos, not from Indonesia."
+}

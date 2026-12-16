@@ -1,0 +1,334 @@
+{
+  "_example": false,
+  "_issue": "30",
+  "_slug": "indonesia-producer-waste-sanctions-work",
+  "_theme": "waste",
+  "_formula": "work",
+  "_keywords": [
+    "waste",
+    "producers",
+    "packaging",
+    "sanctions",
+    "work",
+    "force",
+    "distance",
+    "Jakarta"
+  ],
+  "_date": "2026-12-14",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesia prepares legal sanctions for firms missing waste targets",
+      "date": "2026-12-14",
+      "url": "https://en.antaranews.com/news/449843/indonesia-prepares-legal-sanctions-for-firms-missing-waste-targets",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "NASA Glenn Research Center",
+      "title": "Work Equals Force Times Distance",
+      "date": "2026",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/work/",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Plastic_Pollution_in_Ghana.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Muntaka Chasant / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Plastic_pollution.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mandeiya flower / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 500,
+  "_graph.2.raw": 1000,
+  "_graph.3.raw": 2000,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "a"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Gaya yang memindahkan benda sejauh jarak tertentu melakukan usaha.",
+      "wrong": {
+        "a": "Daya adalah usaha tiap sekon.",
+        "c": "Massa jenis adalah massa dibagi volume.",
+        "d": "Tekanan adalah gaya dibagi luas."
+      }
+    },
+    "2": {
+      "why": "Usaha sama dengan gaya kali jarak perpindahan, W = F × s.",
+      "wrong": {
+        "b": "Massa kali percepatan memberi gaya.",
+        "c": "Tegangan kali arus memberi daya listrik.",
+        "d": "Massa jenis kali volume memberi massa."
+      }
+    },
+    "3": {
+      "why": "Dari 842 produsen yang dibimbing, hanya 26 yang menjalankan dan melaporkan langkah pengurangan.",
+      "wrong": {
+        "b": "Aturan meminta perusahaan mengurangi limbah, bukan berhenti produksi.",
+        "c": "Aturan ini tentang kemasan produsen, bukan larangan plastik total.",
+        "d": "Rencana ini juga memberi insentif untuk kemasan guna ulang."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Persamaan apa yang menghitung usaha dalam fisika?",
+      "options": [
+        "W = F × s",
+        "E = m × c",
+        "p = F ÷ A",
+        "v = s ÷ t"
+      ],
+      "answer": 0,
+      "explanation": "Usaha sama dengan gaya dikalikan jarak."
+    },
+    {
+      "question": "Apa satuan standar untuk usaha dalam fisika?",
+      "options": [
+        "Newton",
+        "Joule",
+        "Watt",
+        "Pascal"
+      ],
+      "answer": 1,
+      "explanation": "Usaha dan energi diukur dalam joule (J)."
+    },
+    {
+      "question": "Jika jarak dilipatgandakan dengan gaya tetap, usaha...",
+      "options": [
+        "berkurang setengah",
+        "tetap sama",
+        "berlipat ganda",
+        "menjadi empat kali"
+      ],
+      "answer": 2,
+      "explanation": "Usaha berbanding lurus dengan jarak."
+    },
+    {
+      "question": "Berapa banyak produsen yang menyerahkan laporan pada tahun 2025?",
+      "options": [
+        "26",
+        "79",
+        "386",
+        "842"
+      ],
+      "answer": 1,
+      "explanation": "Hanya 79 produsen yang menyerahkan laporan pada 2025."
+    },
+    {
+      "question": "Tanggung jawab produsen yang diperluas mewajibkan pembuat untuk...",
+      "options": [
+        "mengumpulkan kemasan pascakonsumen",
+        "menutup pabrik mereka",
+        "menghentikan penjualan",
+        "mengekspor limbah"
+      ],
+      "answer": 0,
+      "explanation": "Pembuat harus mengumpulkan kemasan produk pascakonsumen."
+    },
+    {
+      "question": "Istilah apa yang menggambarkan menjaga bahan tetap digunakan?",
+      "options": [
+        "Ekonomi linier",
+        "Ekonomi sirkular",
+        "Model sekali pakai",
+        "Siklus pembuangan"
+      ],
+      "answer": 1,
+      "explanation": "Ekonomi sirkular menggunakan kembali bahan dan kemasan."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "kotak atau buku yang diikat karet gelang",
+      "jarak 1 m dan 2 m yang ditandai dengan penggaris",
+      "menarik kotak dengan regangan karet yang sama di kedua tarikan"
+    ],
+    "safety": [
+      "jangan meregangkan karet berlebihan",
+      "hanya tangan di foto"
+    ],
+    "pass_if": "Siswa menarik dengan gaya sama sejauh 1 m dan 2 m, lalu menyebut tarikan 2 m melakukan usaha dua kali lipat."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "guide.issue_date": "#30 · 14 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 30 · Limbah dan usaha",
+  "cover.title": "Sanksi target limbah perusahaan",
+  "cover.subtitle": "Indonesia menyiapkan sanksi bagi produsen yang tidak memenuhi target pengurangan limbah [1]. Lihat cara gaya dan jarak membentuk usaha [2].",
+  "cover.image_caption": "Foto arsip · sampah plastik (Ghana)",
+  "cover.news_date": "Berita: 14 Des 2026",
+  "cover.place": "Jakarta, Indonesia",
+  "cover.topic": "Limbah dan daur ulang",
+  "cover.subject": "Fisika · Usaha",
+  "quest.1.desc": "Baca tentang target pengurangan limbah",
+  "quest.2.desc": "Gunakan W = F × s untuk limbah",
+  "quest.3.desc": "Kuis, lab mini, dan lencana",
+  "cover.read_time": "12 mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Satu joule adalah usaha saat gaya 1 newton memindahkan benda sejauh 1 meter.",
+  "story.title": "Sanksi target limbah perusahaan",
+  "story.lead": "Kementerian Lingkungan Hidup Indonesia menyiapkan sanksi hukum bagi produsen yang gagal memenuhi mandat pengurangan limbah [1].",
+  "story.image_caption": "Foto arsip · kemasan plastik yang dibuang sembarangan",
+  "story.image_credit": "Mandeiya flower / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "842",
+  "stat.2.value": "79",
+  "stat.3.value": "26",
+  "stat.1.label": "produsen yang menerima panduan peta jalan limbah",
+  "stat.2.label": "produsen yang mengirim laporan pelaksanaan hingga 2025",
+  "stat.3.label": "produsen yang menjalankan dan melaporkan langkah pengurangan",
+  "story.body_1": "Menteri Lingkungan Hidup Jumhur Hidayat mengatakan pada 14 Desember bahwa kementerian menyiapkan peraturan baru dengan sanksi hukum [1]. Dari 842 produsen yang dibimbing, 386 terdaftar di platform pemantauan [1]. Hingga 2025, hanya 79 yang mengirim laporan, dan hanya 26 yang menjalankan langkah pengurangan [1].",
+  "story.body_2": "Dalam tanggung jawab produsen yang diperluas, produsen wajib mengumpulkan kemasan produk yang sudah dipakai [1]. Pemerintah juga menyiapkan insentif bagi perusahaan yang banyak memakai kemasan guna ulang [1].",
+  "timeline.1.date": "Pembimbingan",
+  "timeline.2.date": "Hingga 2025",
+  "timeline.3.date": "14 Des 2026",
+  "timeline.1.text": "842 produsen dibimbing menyusun peta jalan limbah [1].",
+  "timeline.2.text": "Hanya 79 produsen mengirim laporan pelaksanaan [1].",
+  "timeline.3.text": "Kementerian menyiapkan sanksi hukum [1].",
+  "physics.title": "Usaha, gaya, dan jarak",
+  "physics.body_1": "Mengumpulkan kemasan bekas berarti mendorong troli dan mengangkat karung. Dalam fisika, gaya yang memindahkan benda sejauh jarak tertentu melakukan usaha [2].",
+  "physics.body_2": "Usaha adalah gaya kali jarak perpindahan, dalam joule [2]. Hanya bagian gaya yang searah lintasan yang dihitung [2].",
+  "physics.equation": "W = F × s",
+  "physics.equation_name": "Persamaan usaha",
+  "legend.1.symbol": "W",
+  "legend.1.meaning": "usaha",
+  "legend.1.unit": "joule (J)",
+  "legend.2.symbol": "F",
+  "legend.2.meaning": "gaya",
+  "legend.2.unit": "newton (N)",
+  "legend.3.symbol": "s",
+  "legend.3.meaning": "jarak",
+  "legend.3.unit": "meter (m)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kita anggap dorongan tetap 50 N searah gerak troli.",
+  "example.step_1": "F = 50 N, s = 20 m",
+  "example.step_2": "W = 50 × 20",
+  "example.step_3": "W = 1.000 J",
+  "example.result": "W = 1.000 J",
+  "table.h1": "Jarak s (m)",
+  "table.h2": "Gaya F (N)",
+  "table.h3": "Usaha W (J)",
+  "table.r1c1": "10",
+  "table.r1c2": "50",
+  "table.r1c3": "500",
+  "table.r2c1": "20",
+  "table.r2c2": "50",
+  "table.r2c3": "1.000",
+  "table.r3c1": "40",
+  "table.r3c2": "50",
+  "table.r3c3": "2.000",
+  "table.note": "Dorongan sama, jarak dua kali lipat, usaha dua kali lipat.",
+  "graph.title": "Usaha mendorong troli kemasan dengan 50 N",
+  "graph.1.label": "10 m",
+  "graph.2.label": "20 m",
+  "graph.3.label": "40 m",
+  "graph.1.value": "500 J",
+  "graph.2.value": "1.000 J",
+  "graph.3.value": "2.000 J",
+  "graph.note": "Usaha naik seiring jarak saat gayanya tetap.",
+  "physics.tip": "Dorongan dua kali lipat, usaha dua kali lipat. Jarak dua kali lipat juga sama.",
+  "mission.title": "Misi pengurangan limbah",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3A",
+  "quiz.1.question": "Saat Anda mendorong wadah limbah sejauh jarak tertentu, Anda melakukan...",
+  "quiz.1.a": "Daya",
+  "quiz.1.b": "Usaha",
+  "quiz.1.c": "Massa jenis",
+  "quiz.1.d": "Tekanan",
+  "quiz.2.question": "Dua nilai apa yang dikalikan untuk menghitung usaha W?",
+  "quiz.2.a": "Gaya dan jarak",
+  "quiz.2.b": "Massa dan percepatan",
+  "quiz.2.c": "Tegangan dan arus",
+  "quiz.2.d": "Massa jenis dan volume",
+  "quiz.3.question": "Mengapa Indonesia memberlakukan sanksi hukum bagi produsen?",
+  "quiz.3.a": "Kepatuhan korporasi rendah",
+  "quiz.3.b": "Menghentikan produksi pabrik",
+  "quiz.3.c": "Melarang plastik sepenuhnya",
+  "quiz.3.d": "Menutup pabrik daur ulang",
+  "lab.title": "Uji usaha dorong kotak",
+  "lab.step_1": "Ikat karet gelang ke kotak kecil atau buku di atas meja.",
+  "lab.step_2": "Tarik sejauh 1 meter dengan karet gelang. Lihat seberapa jauh karet meregang.",
+  "lab.step_3": "Tarik 2 meter dengan regangan sama. Tarikan mana yang usahanya lebih besar?",
+  "lab.question": "Gaya sama, jarak dua kali lipat: apa yang terjadi pada usaha?",
+  "badge.name": "Pengamat Limbah",
+  "badge.text": "Kamu menjelajahi aturan limbah dan usaha dalam fisika.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Usaha",
+  "glossary.2.term": "Sanksi",
+  "glossary.3.term": "Kewajiban produsen",
+  "glossary.1.def": "Energi saat gaya memindahkan benda sejauh jarak tertentu.",
+  "glossary.2.def": "Hukuman bagi perusahaan yang melanggar aturan.",
+  "glossary.3.def": "Aturan bahwa produsen wajib mengumpulkan kemasan produknya.",
+  "label.sources": "Sumber",
+  "source.1": "[1] ANTARA, Indonesia prepares legal sanctions for firms missing waste targets, 14 Des 2026",
+  "source.2": "[2] NASA Glenn Research Center, Work Equals Force Times Distance",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: Muntaka Chasant dan Mandeiya flower / Wikimedia Commons, CC BY-SA 4.0. Foto arsip, bukan dari Indonesia."
+}
