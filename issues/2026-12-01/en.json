@@ -1,0 +1,290 @@
+{
+  "_example": false,
+  "_issue": "21",
+  "_slug": "papua-new-guinea-chambri-drought-evaporation",
+  "_theme": "water",
+  "_formula": "latent-heat",
+  "_keywords": [
+    "drought",
+    "water",
+    "chambri",
+    "evaporation"
+  ],
+  "_date": "2026-12-01",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay",
+      "title": "Drought dries up waterways at the heart of life for Papua New Guinea’s Chambri people",
+      "date": "2026-11-30",
+      "url": "https://news.mongabay.com/2026/11/drought-dries-up-waterways-at-the-heart-of-life-for-papua-new-guineas-chambri-people/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "USGS Water Science School",
+      "title": "Evaporation and the Water Cycle",
+      "date": "2026-12-16",
+      "url": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Drought.jpg",
+      "license": "CC BY 3.0",
+      "credit": "Tomas Castelazo / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Rhine_river_drought_in_Koblenz_Germany%2C_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Choinowski / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 2260000,
+  "_graph.2.raw": 11300000,
+  "_graph.3.raw": 22600000,
+  "_answers": {
+    "1": "c",
+    "2": "a",
+    "3": "b"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Heat gives water molecules enough energy to break free and become vapour.",
+      "wrong": {
+        "a": "Salt does not make water evaporate.",
+        "b": "Magnets do not evaporate water.",
+        "d": "Darkness gives less heat, so less evaporation."
+      }
+    },
+    "2": {
+      "why": "m is the mass of water that turns to vapour, in kilograms.",
+      "wrong": {
+        "b": "Depth is not in the formula.",
+        "c": "Time is not in Q = m × L.",
+        "d": "Humidity is not a symbol in this formula."
+      }
+    },
+    "3": {
+      "why": "With passages dry, routes that remain open can mean the long way, up to fivefold more time and fuel.",
+      "wrong": {
+        "a": "Canoes did not change weight.",
+        "c": "Fuel became harder to afford, not free.",
+        "d": "Rivers do not flow uphill."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What is the unit of heat energy Q?",
+      "options": [
+        "Joule",
+        "Watt",
+        "Newton",
+        "Kelvin"
+      ],
+      "answer": 0,
+      "explanation": "Energy is measured in joules (J)."
+    },
+    {
+      "question": "If twice as much water evaporates, the heat taken in...",
+      "options": [
+        "halves",
+        "stays the same",
+        "doubles",
+        "is zero"
+      ],
+      "answer": 2,
+      "explanation": "Q is proportional to m."
+    },
+    {
+      "question": "Evaporation makes the water left behind...",
+      "options": [
+        "warmer",
+        "cooler",
+        "saltier only",
+        "heavier"
+      ],
+      "answer": 1,
+      "explanation": "Evaporation takes heat away, so it cools what is left."
+    },
+    {
+      "question": "Which province is home to the Chambri Lakes?",
+      "options": [
+        "East Sepik",
+        "Bali",
+        "Aceh",
+        "Western Australia"
+      ],
+      "answer": 0,
+      "explanation": "The Chambri Lakes are in East Sepik, Papua New Guinea."
+    },
+    {
+      "question": "When did PNG's government declare an El Niño event?",
+      "options": [
+        "January",
+        "June",
+        "October",
+        "December"
+      ],
+      "answer": 1,
+      "explanation": "It declared the event in June 2026."
+    },
+    {
+      "question": "About how much heat does 1 kg of water need to evaporate?",
+      "options": [
+        "2.26 J",
+        "226 J",
+        "2,260,000 J",
+        "2,260 kg"
+      ],
+      "answer": 2,
+      "explanation": "L for water is about 2,260,000 J/kg."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "two identical cups or dishes with the same amount of water",
+      "one dish in the sun and one in the shade",
+      "marked water levels on two different days"
+    ],
+    "safety": [
+      "no flame, no hot water, no mains electricity",
+      "only hands in the photo"
+    ],
+    "pass_if": "The photos show the sunny dish losing more water than the shaded one."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#21 · 1 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 21 · 2026",
+  "cover.title": "Drought dries lakes & evaporation",
+  "cover.subtitle": "El Niño drought has dried waterways in Papua New Guinea's Chambri Lakes. Discover how much energy it takes for water to evaporate.",
+  "cover.image_caption": "Archive photo · dry, cracked ground",
+  "cover.news_date": "News: 30 Nov 2026",
+  "cover.place": "East Sepik, PNG",
+  "cover.topic": "Water and drought",
+  "cover.subject": "Physics · Heat",
+  "quest.1.desc": "Read about the Chambri drought",
+  "quest.2.desc": "Use Q = m × L",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Evaporating just 1 kg of water takes about 2,260,000 J, enough to run a 100 W lamp for over 6 hours.",
+  "story.title": "Waterways run dry for the Chambri people",
+  "story.lead": "An El Niño drought has dried up river passages in the Chambri Lakes of East Sepik, Papua New Guinea [1]. People here travel, trade and reach clinics by canoe [1].",
+  "story.image_caption": "Archive photo · the low Rhine river at Koblenz, Germany, in a 2026 drought",
+  "story.image_credit": "Choinowski / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "5 ×",
+  "stat.2.value": "2.26 MJ",
+  "stat.3.value": "2022",
+  "stat.1.label": "times longer trips and more fuel on detour routes, at most",
+  "stat.2.label": "energy needed to evaporate 1 kg of water",
+  "stat.3.label": "year of the last East Sepik drought, despite La Niña",
+  "story.body_1": "Passages such as Yuambak and Naurenge-Kandenge have been dry since March [1]. Where routes are still open, the long way round can mean up to fivefold more travel time and fuel [1]. Some sick people skip clinic visits because the trip costs too much [1].",
+  "story.body_2": "Lakes and rivers lose water when it evaporates into the air [2]. Evaporation needs heat energy to break the bonds that hold water molecules together [2]. With little rain to refill them, the Chambri waterways keep shrinking [1].",
+  "timeline.1.date": "March",
+  "timeline.2.date": "June",
+  "timeline.3.date": "September",
+  "timeline.1.text": "Chambri river passages and tributaries begin drying up.",
+  "timeline.2.text": "Papua New Guinea's government declares an El Niño event.",
+  "timeline.3.text": "A drought bulletin puts East Sepik under drought watch.",
+  "physics.title": "Heat energy and evaporation",
+  "physics.body_1": "Water turns into vapour when its molecules gain enough energy to escape. That energy comes as heat, mostly from sunshine on the lake. It is called latent heat: it changes the state, not the temperature.",
+  "physics.body_2": "Q = m × L. Each kilogram of water needs the same large amount of heat, L, to evaporate. More water evaporated means more heat taken in, so evaporation also cools the lake.",
+  "physics.equation": "Q = m × L",
+  "physics.equation_name": "Latent heat of evaporation",
+  "legend.1.symbol": "Q",
+  "legend.1.meaning": "heat energy taken in",
+  "legend.1.unit": "joule (J)",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "mass of water evaporated",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "L",
+  "legend.3.meaning": "latent heat of evaporation",
+  "legend.3.unit": "J/kg",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "We use L = 2,260,000 J/kg, the value for water at its boiling point; at lake temperature it is a bit higher.",
+  "example.step_1": "m = 10 kg, L = 2,260,000 J/kg",
+  "example.step_2": "Q = 10 × 2,260,000",
+  "example.step_3": "Multiply: Q = 22,600,000 J",
+  "example.result": "Q = 22.6 MJ",
+  "table.h1": "Water m",
+  "table.h2": "Latent heat L",
+  "table.h3": "Heat Q",
+  "table.r1c1": "1 kg",
+  "table.r1c2": "2,260,000 J/kg",
+  "table.r1c3": "2.26 MJ",
+  "table.r2c1": "5 kg",
+  "table.r2c2": "2,260,000 J/kg",
+  "table.r2c3": "11.3 MJ",
+  "table.r3c1": "10 kg",
+  "table.r3c2": "2,260,000 J/kg",
+  "table.r3c3": "22.6 MJ",
+  "table.note": "1 MJ = 1,000,000 J. Ten times the water, ten times the heat.",
+  "graph.title": "Heat needed to evaporate water",
+  "graph.1.label": "1 kg",
+  "graph.2.label": "5 kg",
+  "graph.3.label": "10 kg",
+  "graph.1.value": "2.26 MJ",
+  "graph.2.value": "11.3 MJ",
+  "graph.3.value": "22.6 MJ",
+  "graph.note": "Heat grows in step with the mass of water that evaporates.",
+  "physics.tip": "Sunny, dry days give a lake a lot of heat, so more water escapes as vapour. Without rain, nothing refills it.",
+  "mission.title": "Drought and evaporation mission",
+  "quiz.answer_key": "Answer key: 1C · 2A · 3B",
+  "quiz.1.question": "What does water need in order to evaporate?",
+  "quiz.1.a": "More salt",
+  "quiz.1.b": "A strong magnet",
+  "quiz.1.c": "Heat energy",
+  "quiz.1.d": "Darkness",
+  "quiz.2.question": "In Q = m × L, what is m?",
+  "quiz.2.a": "Mass of water evaporated",
+  "quiz.2.b": "Metres of depth",
+  "quiz.2.c": "Minutes of sunshine",
+  "quiz.2.d": "Moisture in the air",
+  "quiz.3.question": "Why do Chambri families now spend more on travel?",
+  "quiz.3.a": "Canoes got heavier",
+  "quiz.3.b": "Dry passages mean long routes",
+  "quiz.3.c": "Fuel became free",
+  "quiz.3.d": "Rivers flow uphill",
+  "lab.title": "Sun or shade evaporation test",
+  "lab.step_1": "Pour the same amount of water into two identical cups or dishes.",
+  "lab.step_2": "Put one in the sun and one in the shade. Mark the water level on each.",
+  "lab.step_3": "Check and mark the levels again after one and two days.",
+  "lab.question": "Which dish lost more water, and where did the energy come from?",
+  "badge.name": "Drought Detective",
+  "badge.text": "You mastered evaporation and drought physics.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Evaporation",
+  "glossary.2.term": "Latent heat",
+  "glossary.3.term": "El Niño",
+  "glossary.1.def": "Liquid water turning into water vapour, a gas.",
+  "glossary.2.def": "Heat that changes a substance's state, not its temperature.",
+  "glossary.3.def": "A warm Pacific Ocean pattern that can bring drought to PNG.",
+  "label.sources": "Sources",
+  "source.1": "[1] Mongabay, Drought dries up waterways at the heart of life for PNG’s Chambri people, 30 Nov 2026",
+  "source.2": "[2] USGS Water Science School, Evaporation and the Water Cycle, read 16 Dec 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Archive photos from Wikimedia Commons; credits are shown with each photo."
+}
