@@ -15,7 +15,9 @@ jobs:
     steps:
       - name: Require today's published issue
         run: |
-          TODAY=$(TZ=Asia/Jakarta date +%F)
+          # Scheduled runs often start many hours late. Before 08:00 WIB today's issue is not due yet,
+          # so a run that lands after midnight WIB checks the previous day instead of failing falsely.
+          TODAY=$(TZ=Asia/Jakarta date -d '8 hours ago' +%F)
           curl --fail --retry 2 --max-time 30 -H 'Cache-Control: no-cache' \
             https://physicsedu-boris.github.io/elios-guides/manifest.json \
             | jq -e --arg today "$TODAY" 'any(.guides[]; .date == $today)'

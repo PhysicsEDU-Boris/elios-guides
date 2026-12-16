@@ -428,6 +428,38 @@ jobs:
           FACTCHECK_MODEL: gemini-3.1-flash-lite
         run: python scripts/factcheck.py "issues/$DATE" .gemini/source-evidence.json
 
+      # Same fallback chain as the first fact-check: a single Gemini 503 here used to leave the repaired
+      # issue without check.json, so an otherwise valid issue failed with "fact-check did not run".
+      - name: Retry the repaired fact-check with the other Flash-Lite model
+        id: recheck_lite
+        if: steps.repair.outcome != 'skipped' && hashFiles(format('issues/{0}/check.json', env.DATE)) == ''
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FACTCHECK_MODEL: ${{ vars.FACTCHECK_MODEL || 'gemini-3.5-flash-lite' }}
+        run: python scripts/factcheck.py "issues/$DATE" .gemini/source-evidence.json
+
+      - name: Fact-check the repaired files with the fallback provider
+        if: steps.repair.outcome != 'skipped' && vars.FALLBACK_BASE_URL != '' && hashFiles(format('issues/{0}/check.json', env.DATE)) == ''
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          FALLBACK_BASE_URL: ${{ vars.FALLBACK_BASE_URL }}
+          FALLBACK_MODEL: ${{ vars.FALLBACK_MODEL }}
+          FALLBACK_API_KEY: ${{ secrets.FALLBACK_API_KEY }}
+        run: python scripts/factcheck.py "issues/$DATE" .gemini/source-evidence.json
+
+      - name: Fact-check the repaired files with the second fallback provider
+        if: steps.repair.outcome != 'skipped' && vars.FALLBACK2_BASE_URL != '' && hashFiles(format('issues/{0}/check.json', env.DATE)) == ''
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          FALLBACK_BASE_URL: ${{ vars.FALLBACK2_BASE_URL }}
+          FALLBACK_MODEL: ${{ vars.FALLBACK2_MODEL }}
+          FALLBACK_API_KEY: ${{ secrets.FALLBACK2_API_KEY }}
+        run: python scripts/factcheck.py "issues/$DATE" .gemini/source-evidence.json
+
       - name: Validate
         id: validate
         env:
@@ -436,6 +468,7 @@ jobs:
           FACTCHECK: ${{ steps.factcheck.outcome }}
           FACTCHECK_LITE: ${{ steps.factcheck_lite.outcome }}
           RECHECK: ${{ steps.recheck.outcome }}
+          RECHECK_LITE: ${{ steps.recheck_lite.outcome }}
           DRY_RUN: ${{ inputs.dry_run }}
           IMAGES: ${{ steps.images.outcome }}
           REPAIR: ${{ steps.repair.outcome }}
@@ -458,7 +491,7 @@ jobs:
           {
             echo "Automated research for **$DATE** (run $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
             echo
-            echo "Steps: research **$RESEARCH** · calc **$CALC** · fact-check **$FACTCHECK** (Flash-Lite fallback **$FACTCHECK_LITE**) · images **$IMAGES** · repair **$REPAIR** · repaired fact-check **$RECHECK**"
+            echo "Steps: research **$RESEARCH** · calc **$CALC** · fact-check **$FACTCHECK** (Flash-Lite fallback **$FACTCHECK_LITE**) · images **$IMAGES** · repair **$REPAIR** · repaired fact-check **$RECHECK** (Flash-Lite fallback **$RECHECK_LITE**)"
             echo
             echo "Photos (long side px, Laplacian variance, estimated JPEG quality):"
             echo '```'

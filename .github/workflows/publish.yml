@@ -28,7 +28,7 @@ jobs:
     timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - name: Validate date
         env:
@@ -75,6 +75,16 @@ jobs:
           path: site
       - name: Deploy
         id: deployment
+        # Pages sometimes cannot find the artifact that was uploaded seconds earlier
+        # ("Fetching artifact metadata failed"); the error itself says to re-run later, so try once more.
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before retrying the deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy (second try)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: Record publication
         env:
