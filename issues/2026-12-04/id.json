@@ -1,0 +1,330 @@
+{
+  "_example": false,
+  "_issue": "24",
+  "_slug": "aceh-sumatra-landslide-risks-potential-energy",
+  "_theme": "water",
+  "_formula": "potential-energy",
+  "_keywords": [
+    "longsor",
+    "bnpb",
+    "sumatera",
+    "aceh",
+    "air",
+    "gaya",
+    "tanah"
+  ],
+  "_date": "2026-12-04",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA News",
+      "title": "BNPB warns Aceh, N Sumatra of peak December landslide risks",
+      "date": "2026-12-03",
+      "url": "https://en.antaranews.com/news/447283/bnpb-warns-aceh-n-sumatra-of-peak-december-landslide-risks",
+      "primary": true
+    },
+    {
+      "n": 2,
+      "publisher": "USGS",
+      "title": "What is a landslide and what causes one?",
+      "date": "2026-12-16",
+      "url": "https://www.usgs.gov/faqs/what-a-landslide-and-what-causes-one",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Landslide_on_Kentucky_Route_8.jpg",
+      "license": "CC0",
+      "credit": "CaseGrillot / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Nefyn_marine_landslide_-_coastal_erosion_as_a_result_of_Climate_Change_-_Wales_19_April_2021_16.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "ClwydianRanger / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 98000,
+  "_graph.2.raw": 196000,
+  "_graph.3.raw": 294000,
+  "_answers": {
+    "1": "b",
+    "2": "d",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Air mengisi celah tanah, jadi lereng menahan massa lebih besar dan makin dekat untuk runtuh.",
+      "wrong": {
+        "a": "Suhu bukan penyebab lereng basah runtuh.",
+        "c": "Air tidak membuat tanah jadi magnet.",
+        "d": "Gravitasi tidak berhenti; ia terus menarik tanah ke bawah."
+      }
+    },
+    "2": {
+      "why": "Ep sebanding dengan h, jadi tinggi dua kali lipat membuat energi tersimpan dua kali lipat.",
+      "wrong": {
+        "a": "Tanah lebih tinggi menyimpan energi lebih besar, bukan lebih kecil.",
+        "b": "h ada dalam rumus, jadi Ep ikut berubah.",
+        "c": "Empat kali berarti Ep bergantung pada h kuadrat."
+      }
+    },
+    "3": {
+      "why": "BNPB menyarankan tidak memotong lereng curam dan memantau retakan agar warga sempat mengungsi.",
+      "wrong": {
+        "a": "Memotong lereng curam membuatnya kurang stabil.",
+        "b": "Retakan adalah tanda awal pergerakan tanah.",
+        "d": "Rumah di tebing berada di jalur longsor."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti h dalam Ep = m × g × h?",
+      "options": [
+        "Tinggi",
+        "Panas",
+        "Kekerasan",
+        "Kelembapan"
+      ],
+      "answer": 0,
+      "explanation": "h adalah tinggi dalam meter."
+    },
+    {
+      "question": "Apa satuan energi potensial Ep?",
+      "options": [
+        "Newton",
+        "Joule",
+        "Pascal",
+        "Watt"
+      ],
+      "answer": 1,
+      "explanation": "Energi diukur dalam joule (J)."
+    },
+    {
+      "question": "Jika massa tanah m dua kali lipat, energi tersimpan...",
+      "options": [
+        "jadi setengah",
+        "tetap sama",
+        "jadi dua kali lipat",
+        "jadi empat kali"
+      ],
+      "answer": 2,
+      "explanation": "Ep sebanding dengan m."
+    },
+    {
+      "question": "Kira-kira berapa nilai g di Bumi?",
+      "options": [
+        "1,5 m/s²",
+        "9,8 m/s²",
+        "50 m/s²",
+        "300 m/s²"
+      ],
+      "answer": 1,
+      "explanation": "Gravitasi memberi g sekitar 9,8 m/s²."
+    },
+    {
+      "question": "Lembaga mana yang mengeluarkan peringatan longsor Desember untuk Aceh dan Sumatra Utara?",
+      "options": [
+        "BMKG",
+        "BNPB",
+        "NASA",
+        "WMO"
+      ],
+      "answer": 1,
+      "explanation": "BNPB, badan penanggulangan bencana Indonesia, mengeluarkannya."
+    },
+    {
+      "question": "Tanda awal tanah longsor adalah...",
+      "options": [
+        "retakan tanah dan pohon miring",
+        "langit cerah",
+        "angin dingin kencang",
+        "dasar sungai kering"
+      ],
+      "answer": 0,
+      "explanation": "Retakan serta pohon atau tiang miring menandakan tanah bergerak."
+    },
+    {
+      "question": "Saat lereng longsor, energi tersimpannya sebagian besar berubah menjadi...",
+      "options": [
+        "gerak",
+        "cahaya",
+        "hanya bunyi",
+        "listrik"
+      ],
+      "answer": 0,
+      "explanation": "Energi potensial berubah jadi energi kinetik, energi gerak."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "wadah berisi tanah atau pasir",
+      "menambahkan air untuk melihat pergerakan tanah",
+      "tangan menunjukkan model dengan aman"
+    ],
+    "safety": [
+      "tanpa nyala api, tanpa bahan kimia, tanpa listrik",
+      "hanya tangan dalam foto"
+    ],
+    "pass_if": "Foto menunjukkan bagaimana penambahan air pada tanah menaikkan gaya longsor."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#24 · 4 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 24 · 2026",
+  "cover.title": "Risiko longsor & energi tersimpan",
+  "cover.subtitle": "Hujan deras Desember menguji lereng di Aceh dan Sumatra Utara. Pelajari energi yang tersimpan di tanah tinggi dan dilepas saat longsor.",
+  "cover.image_caption": "Foto arsip · longsor di tepi jalan",
+  "cover.news_date": "Berita: 3 Des 2026",
+  "cover.place": "Aceh & Sumut, ID",
+  "cover.topic": "Air dan tanah longsor",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca peringatan longsor BNPB",
+  "quest.2.desc": "Gunakan Ep = m × g × h",
+  "quest.3.desc": "Kuis, lab mini, dan lencana",
+  "cover.read_time": "12 menit baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "1.000 kg tanah setinggi 20 m di lereng menyimpan 196.000 J energi, yang jadi gerak saat longsor.",
+  "story.title": "Puncak risiko longsor Desember",
+  "story.lead": "Badan Nasional Penanggulangan Bencana (BNPB) mengimbau warga di Aceh dan Sumatra Utara untuk waspada seiring puncak curah hujan Desember yang menaikkan risiko longsor [1].",
+  "story.image_caption": "Foto arsip · longsor pantai di Wales, 2021",
+  "story.image_credit": "ClwydianRanger / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "322",
+  "stat.2.value": "224",
+  "stat.3.value": "61",
+  "stat.1.label": "kecamatan rawan di Sumatra Utara",
+  "stat.2.label": "kecamatan rawan di Aceh",
+  "stat.3.label": "korban jiwa di Sumatra Utara tahun 2021–2025",
+  "story.body_1": "BNPB menyebut ratusan kecamatan di Sumatra Utara dan Aceh berisiko sedang hingga tinggi terhadap pergerakan tanah dan banjir bandang [1]. Lereng longsor saat tarikan gravitasi ke bawah lebih besar daripada kekuatan tanah dan batuannya, dan hujan lebat bisa mendorong lereng lemah melewati batas itu [2].",
+  "story.body_2": "Pihak berwenang menyarankan masyarakat menghindari pemotongan lereng curam serta memantau tanda awal seperti retakan tanah, pohon miring, dan mata air keruh [1].",
+  "timeline.1.date": "Hujan",
+  "timeline.2.date": "Jenuh",
+  "timeline.3.date": "Longsor",
+  "timeline.1.text": "Hujan monsun Desember turun lebat di lereng bukit yang curam.",
+  "timeline.2.text": "Air mengisi celah tanah, menambah massa di atas lereng.",
+  "timeline.3.text": "Lereng runtuh dan energi tersimpan berubah jadi gerak cepat.",
+  "physics.title": "Ketinggian, massa, dan energi",
+  "physics.body_1": "Tanah di atas bukit menyimpan energi potensial gravitasi: energi karena ketinggiannya. Air hujan yang meresap menambah massa, jadi lereng basah menyimpan energi lebih besar.",
+  "physics.body_2": "Ep = m × g × h. Massa atau ketinggian lebih besar berarti energi lebih besar. Saat lereng runtuh, energi itu berubah jadi gerak yang membuat longsor sangat merusak.",
+  "physics.equation": "Ep = m × g × h",
+  "physics.equation_name": "Energi potensial gravitasi",
+  "legend.1.symbol": "Ep",
+  "legend.1.meaning": "energi potensial",
+  "legend.1.unit": "joule (J)",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "massa tanah",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "g",
+  "legend.3.meaning": "gravitasi",
+  "legend.3.unit": "9,8 m/s²",
+  "legend.4.symbol": "h",
+  "legend.4.meaning": "tinggi dari dasar lembah",
+  "legend.4.unit": "meter (m)",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Contoh: 1.000 kg tanah dan g = 9,8 m/s². Lereng nyata menahan jauh lebih banyak tanah.",
+  "example.step_1": "m = 1.000 kg, g = 9,8, h = 20 m",
+  "example.step_2": "Ep = 1.000 × 9,8 × 20",
+  "example.step_3": "Kalikan: Ep = 196.000 J",
+  "example.result": "Ep = 196.000 J",
+  "table.h1": "Tinggi h",
+  "table.h2": "Massa m",
+  "table.h3": "Energi Ep",
+  "table.r1c1": "10 m",
+  "table.r1c2": "1.000 kg",
+  "table.r1c3": "98.000 J",
+  "table.r2c1": "20 m",
+  "table.r2c2": "1.000 kg",
+  "table.r2c3": "196.000 J",
+  "table.r3c1": "30 m",
+  "table.r3c2": "1.000 kg",
+  "table.r3c3": "294.000 J",
+  "table.note": "Energi tersimpan naik sebanding dengan ketinggian.",
+  "graph.title": "Energi tersimpan dan tinggi lereng",
+  "graph.1.label": "10 m",
+  "graph.2.label": "20 m",
+  "graph.3.label": "30 m",
+  "graph.1.value": "98.000 J",
+  "graph.2.value": "196.000 J",
+  "graph.3.value": "294.000 J",
+  "graph.note": "Tanah dua kali lebih tinggi simpan dua kali energi: 98.000 J di 10 m, 196.000 J di 20 m.",
+  "physics.tip": "Lereng tinggi yang basah menyimpan energi terbesar. Jauhi saat hujan panjang dan laporkan retakan segera.",
+  "mission.title": "Misi siaga longsor",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "quiz.answer_key": "Kunci: 1B · 2D · 3C",
+  "quiz.1.question": "Mengapa hujan lebat membuat lereng lebih berbahaya?",
+  "quiz.1.a": "Hujan mendinginkan batu",
+  "quiz.1.b": "Air menambah massa tanah",
+  "quiz.1.c": "Hujan membuat tanah magnet",
+  "quiz.1.d": "Air menghentikan gravitasi",
+  "quiz.2.question": "Dalam Ep = m × g × h, apa yang terjadi pada Ep jika tinggi h dua kali lipat?",
+  "quiz.2.a": "Jadi setengahnya",
+  "quiz.2.b": "Tetap sama",
+  "quiz.2.c": "Jadi empat kali",
+  "quiz.2.d": "Jadi dua kali lipat",
+  "quiz.3.question": "Tindakan apa yang mencegah bencana tanah longsor?",
+  "quiz.3.a": "Memotong lereng curam",
+  "quiz.3.b": "Mengabaikan retakan",
+  "quiz.3.c": "Pantau retak & hindari potong",
+  "quiz.3.d": "Bangun rumah di tebing",
+  "lab.title": "Model lereng air dan tanah",
+  "lab.step_1": "Buat model lereng tanah di dalam wadah.",
+  "lab.step_2": "Tuang air perlahan untuk membasahi lereng tanah.",
+  "lab.step_3": "Amati bagaimana tanah basah merosot atau runtuh.",
+  "lab.question": "Mengapa penambahan air menyebabkan tanah merosot turun?",
+  "badge.name": "Pengamat Lereng",
+  "badge.text": "Kamu menguasai energi longsor dan keselamatannya.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Tanah longsor",
+  "glossary.2.term": "Energi potensial",
+  "glossary.3.term": "Massa",
+  "glossary.1.def": "Pergerakan ke bawah tanah dan batuan pada lereng.",
+  "glossary.2.def": "Energi yang disimpan benda karena ketinggiannya (Ep = m × g × h).",
+  "glossary.3.def": "Jumlah materi dalam suatu benda, diukur dalam kg.",
+  "label.sources": "Sumber",
+  "source.1": "[1] ANTARA News, BNPB warns Aceh, N Sumatra of peak December landslide risks, 3 Dec 2026",
+  "source.2": "[2] USGS, What is a landslide and what causes one?, read 16 Dec 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Sampul dan gambar: Ilustrasi oleh ELIOS."
+}

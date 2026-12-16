@@ -1,0 +1,107 @@
+[
+  {
+    "item": "Main event",
+    "claim": "BNPB urged residents of Aceh and North Sumatra to watch for landslides as the December rainy season peaks.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 (3 Dec 2026) quotes BNPB's Berton Panjaitan urging vigilance in both provinces as rain peaks in December."
+  },
+  {
+    "item": "stat.1",
+    "claim": "322 subdistricts in North Sumatra are vulnerable to ground movement.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1: about 322 subdistricts in 28 districts and cities."
+  },
+  {
+    "item": "stat.2",
+    "claim": "224 subdistricts in Aceh face ground movement threats.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1: about 224 subdistricts across 21 districts and cities in Aceh."
+  },
+  {
+    "item": "stat.3",
+    "claim": "61 people died in North Sumatra landslides from 2021 to 2025.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1: 72 landslides killed 61 people, 2021-2025."
+  },
+  {
+    "item": "story.body_1",
+    "claim": "Hundreds of subdistricts face moderate-to-high risk of ground movement and flash floods.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1: 224 moderate-to-high in North Sumatra, 130 in Aceh; 24 subdistricts face flash floods and debris flows."
+  },
+  {
+    "item": "story.body_1",
+    "claim": "A slope slides when downslope gravity exceeds the strength of its materials; rainfall can trigger slopes near failure.",
+    "source": "2",
+    "pass": true,
+    "note": "USGS FAQ: movement occurs when forces acting down-slope, mainly gravity, exceed material strength; rainfall is a listed trigger."
+  },
+  {
+    "item": "story.body_2",
+    "claim": "Residents are advised to avoid cutting steep slopes and to watch for ground cracks, tilting trees and muddy spring water.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 lists these exact warning signs and the advice on slope cutting."
+  },
+  {
+    "item": "cover.news_date",
+    "claim": "The news is dated 3 Dec 2026.",
+    "source": "1",
+    "pass": true,
+    "note": "Article date 3 December 2026."
+  },
+  {
+    "item": "Worked example",
+    "claim": "Ep = 1,000 × 9.8 × 20 = 196,000 J.",
+    "source": "calc",
+    "pass": true,
+    "note": "calc.py gives 196000."
+  },
+  {
+    "item": "Table and graph",
+    "claim": "At 10, 20 and 30 m, 1,000 kg of soil stores 98,000, 196,000 and 294,000 J.",
+    "source": "calc",
+    "pass": true,
+    "note": "calc.py table and graph match; labelled as example inputs in physics.assumptions."
+  },
+  {
+    "item": "Formula",
+    "claim": "Ep = m × g × h with symbols Ep, m, g, h matches schema/formulas.json potential-energy.",
+    "source": "calc",
+    "pass": true,
+    "note": "Equation text and legend symbols copied from the bank."
+  },
+  {
+    "item": "Quiz 1",
+    "claim": "B: water adds mass to the soil.",
+    "source": "calc",
+    "pass": true,
+    "note": "Consistent with physics.body_1; other options are physically wrong."
+  },
+  {
+    "item": "Quiz 2",
+    "claim": "D: doubling h doubles Ep.",
+    "source": "calc",
+    "pass": true,
+    "note": "Ep is linear in h."
+  },
+  {
+    "item": "Quiz 3",
+    "claim": "C: monitor cracks and avoid cutting slopes.",
+    "source": "1",
+    "pass": true,
+    "note": "Matches the BNPB advice in source 1."
+  },
+  {
+    "item": "Bilingual",
+    "claim": "en.json and id.json carry the same numbers, answers (1B 2D 3C) and sources; Indonesian uses decimal comma and dot thousands.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Checked key by key."
+  }
+]
