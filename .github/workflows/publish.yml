@@ -1,15 +1,20 @@
 name: publish
 
+# A guide goes live only when its pull request is merged into main. This runs on that merge (or by hand
+# for one date), renders both PDFs and covers from main's files, validates again, adds the public files
+# to the `published` archive and deploys GitHub Pages. Pushing to a guide/<date> branch publishes nothing.
 on:
-  workflow_call:
-    inputs:
-      date:
-        required: true
-        type: string
+  push:
+    branches: [main]
+    paths:
+      - "issues/*/en.json"
+      - "issues/*/id.json"
+      - "issues/*/calc.py"
+      - "issues/*/check.json"
   workflow_dispatch:
     inputs:
       date:
-        description: 'Validated exported issue date (YYYY-MM-DD)'
+        description: "Issue date YYYY-MM-DD, already merged into main"
         required: true
         type: string
 
@@ -25,56 +30,93 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
-      - name: Validate date
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: Pick the merged issue dates
+        id: dates
         env:
-          ISSUE_DATE: ${{ inputs.date }}
+          INPUT_DATE: ${{ inputs.date }}
+          BEFORE: ${{ github.event.before }}
         run: |
-          [[ "$ISSUE_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || exit 1
+          if [ -n "$INPUT_DATE" ]; then
+            DATES="$INPUT_DATE"
+          else
+            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+              git fetch --depth=1 origin "$BEFORE" 2>/dev/null || BEFORE="HEAD~1"
+            fi
+            DATES=$(git diff --name-only "$BEFORE" HEAD -- issues | sed -nE 's#^issues/([0-9]{4}-[0-9]{2}-[0-9]{2})/.*#\1#p' | sort -u)
+          fi
+          KEEP=""
+          for d in $DATES; do
+            [[ "$d" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "::error::bad date '$d'"; exit 1; }
+            if [ -f "issues/$d/en.json" ]; then KEEP="$KEEP $d"; else echo "issues/$d has no en.json on main; skipped"; fi
+          done
+          KEEP="${KEEP# }"
+          if [ -z "$KEEP" ]; then echo "No issue to publish."; fi
+          echo "dates=$KEEP" >> "$GITHUB_OUTPUT"
+
       - uses: actions/checkout@v4
-        with:
-          ref: main # the checks that apply are main's, also when called from a guide/<date> push
-          path: tools
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          ref: guide/${{ inputs.date }}
-          path: source
-          persist-credentials: false
-      - uses: actions/checkout@v4
+        if: steps.dates.outputs.dates != ''
         with:
           ref: published
           path: site
+
       - uses: actions/setup-python@v5
+        if: steps.dates.outputs.dates != ''
         with:
-          python-version: '3.12'
+          python-version: "3.12"
           cache: pip
-          cache-dependency-path: tools/requirements.txt
-      - run: pip install -r tools/requirements.txt
-      - name: Validate and prepare public files
+      - if: steps.dates.outputs.dates != ''
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Compute, fetch photos, render and validate each issue
+        if: steps.dates.outputs.dates != ''
         env:
-          ISSUE_DATE: ${{ inputs.date }}
-        run: python tools/scripts/publish.py "$ISSUE_DATE" source site --check-sources
+          DATES: ${{ steps.dates.outputs.dates }}
+        run: |
+          for d in $DATES; do
+            echo "::group::$d"
+            python scripts/run_calc.py "issues/$d"
+            python scripts/fetch_images.py "issues/$d"
+            python scripts/render_guide.py "$d"
+            python scripts/publish.py "$d" . site --check-sources
+            echo "Published ELIOS Guide $d (EN + ID)." >> "$GITHUB_STEP_SUMMARY"
+            echo "::endgroup::"
+          done
+
       - name: Save published archive
+        if: steps.dates.outputs.dates != ''
         env:
-          ISSUE_DATE: ${{ inputs.date }}
+          DATES: ${{ steps.dates.outputs.dates }}
         working-directory: site
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add manifest.json .nojekyll "issues/$ISSUE_DATE"
-          git diff --cached --quiet || git commit -m "publish: issue $ISSUE_DATE"
+          git add manifest.json .nojekyll
+          for d in $DATES; do git add "issues/$d"; done
+          git diff --cached --quiet || git commit -m "publish: issue $DATES"
           git push origin HEAD:published
+
       - uses: actions/configure-pages@v5
+        if: steps.dates.outputs.dates != ''
       - uses: actions/upload-pages-artifact@v3
+        if: steps.dates.outputs.dates != ''
         with:
           path: site
       - name: Deploy
         id: deployment
+        if: steps.dates.outputs.dates != ''
         # Pages sometimes cannot find the artifact that was uploaded seconds earlier
         # ("Fetching artifact metadata failed"); the error itself says to re-run later, so try once more.
         continue-on-error: true
@@ -86,7 +128,3 @@ jobs:
         id: deployment_retry
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
-      - name: Record publication
-        env:
-          ISSUE_DATE: ${{ inputs.date }}
-        run: echo "Published ELIOS Guide $ISSUE_DATE (EN + ID)." >> "$GITHUB_STEP_SUMMARY"

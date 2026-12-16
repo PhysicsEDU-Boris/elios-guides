@@ -1,0 +1,90 @@
+name: guide-check
+
+# Checks a guide pull request into main before the owner merges it, exactly as publish will after the merge:
+# calc.py, licensed photos, every validation and source check, and a render of both PDFs. The PDFs and cover
+# PNGs are attached to the run as the artifact "guide-preview". Nothing is pushed or published.
+on:
+  pull_request:
+    branches: [main]
+    paths: ["issues/**"]
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Issue date YYYY-MM-DD on the dispatched branch"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Pick the issue dates in this pull request
+        id: dates
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ -n "$INPUT_DATE" ]; then
+            DATES="$INPUT_DATE"
+          else
+            DATES=$(git diff --name-only "$BASE" HEAD -- issues | sed -nE 's#^issues/([0-9]{4}-[0-9]{2}-[0-9]{2})/.*#\1#p' | sort -u)
+          fi
+          KEEP=""
+          for d in $DATES; do
+            [[ "$d" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "::error::bad date '$d'"; exit 1; }
+            [ -f "issues/$d/en.json" ] && KEEP="$KEEP $d"
+          done
+          echo "dates=${KEEP# }" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.dates.outputs.dates != ''
+        with:
+          python-version: "3.12"
+          cache: pip
+      - if: steps.dates.outputs.dates != ''
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Check and render each issue
+        if: steps.dates.outputs.dates != ''
+        env:
+          DATES: ${{ steps.dates.outputs.dates }}
+        run: |
+          git fetch --depth=1 origin published
+          mkdir -p "$RUNNER_TEMP/preview"
+          status=0
+          for d in $DATES; do
+            echo "::group::$d"
+            git show FETCH_HEAD:manifest.json | jq --arg d "$d" 'del(.guides[] | select(.date == $d))' > "$RUNNER_TEMP/manifest.json"
+            ok=true
+            python scripts/run_calc.py "issues/$d" || ok=false
+            python scripts/fetch_images.py "issues/$d" || ok=false
+            python scripts/validate.py "issues/$d" --manifest "$RUNNER_TEMP/manifest.json" --check-sources > "$RUNNER_TEMP/validate-$d.txt" 2>&1 || ok=false
+            cat "$RUNNER_TEMP/validate-$d.txt"
+            if python scripts/render_guide.py "$d"; then
+              cp issues/"$d"/elios-guide-*.pdf issues/"$d"/elios-guide-*-cover-*.png "$RUNNER_TEMP/preview/"
+            else
+              ok=false
+            fi
+            echo "::endgroup::"
+            { echo "### $d: $([ "$ok" = true ] && echo 'ready to merge' || echo 'NEEDS FIX')"; echo '```'; cat "$RUNNER_TEMP/validate-$d.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            [ "$ok" = true ] || status=1
+          done
+          exit $status
+
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.dates.outputs.dates != ''
+        with:
+          name: guide-preview
+          path: ${{ runner.temp }}/preview
+          if-no-files-found: ignore
