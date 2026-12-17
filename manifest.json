@@ -218,6 +218,83 @@
       "pages": 4
     },
     {
+      "revision": "041589d238b0afb32ff5e9ef11a78b24c905dc505cc282e05c2a4e2d52ded55f",
+      "date": "2026-12-08",
+      "issue": "26",
+      "slug": "thai-border-rivers-arsenic-groundwater",
+      "xp": 60,
+      "title": {
+        "en": "Arsenic in Thai border rivers",
+        "id": "Arsenik di sungai perbatasan"
+      },
+      "topic": {
+        "en": "Water and groundwater",
+        "id": "Air dan air tanah"
+      },
+      "cover": {
+        "en": "issues/2026-12-08/elios-guide-26-thai-border-rivers-arsenic-groundwater-cover-en.png",
+        "id": "issues/2026-12-08/elios-guide-26-thai-border-rivers-arsenic-groundwater-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-12-08/elios-guide-26-thai-border-rivers-arsenic-groundwater-en.pdf",
+        "id": "issues/2026-12-08/elios-guide-26-thai-border-rivers-arsenic-groundwater-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-12-08/en.json",
+        "id": "issues/2026-12-08/id.json"
+      },
+      "schema": 2,
+      "theme": "water",
+      "photo": {
+        "src": "issues/2026-12-08/photo.jpg",
+        "thumb": "issues/2026-12-08/photo-800.jpg",
+        "w": 1500,
+        "h": 2000,
+        "caption": {
+          "en": "Archive photo · mine water (UK)",
+          "id": "Foto arsip · air tambang (Inggris)"
+        },
+        "credit": "Alan Hughes / geograph.org.uk / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Mine_water_pollution_-_geograph.org.uk_-_8185201.jpg"
+      },
+      "content_sha": {
+        "en": "e0f93fd587feac6535ba7f79c34c4a525dd004780682aff0bc27832c19f24e1a",
+        "id": "0b55abdca13f006c95b1d063431bb990a6aaf21b965ee611249f3df461242055"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "darcy-law",
+      "sources": [
+        "courses.ems.psu.edu/earth111/book/export/html/681",
+        "news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand"
+      ],
+      "terms": [
+        "aquifer",
+        "arsenic",
+        "border",
+        "chiang",
+        "downstream",
+        "groundwater",
+        "mekong",
+        "mine",
+        "mining",
+        "poisoned",
+        "pollution",
+        "rai",
+        "river",
+        "thai",
+        "thailand",
+        "upstream",
+        "water"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "4a2c43a00ef9580eacb080546f15f3cc0d6cb91a0b2e8211475e551a5a43287f",
       "date": "2026-12-07",
       "issue": "17",
@@ -1539,5 +1616,5 @@
       }
     }
   ],
-  "updated": "2026-12-17T10:07:31+07:00"
+  "updated": "2026-12-17T10:08:57+07:00"
 }
