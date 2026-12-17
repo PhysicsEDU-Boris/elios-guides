@@ -1,0 +1,302 @@
+{
+  "_example": false,
+  "_issue": "18",
+  "_slug": "jakarta-mrt-train-acceleration",
+  "_theme": "energy",
+  "_formula": "acceleration",
+  "_keywords": [
+    "mrt",
+    "train",
+    "rail",
+    "acceleration",
+    "speed",
+    "transportation"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Jakarta targets MRT network as transportation backbone by 2029",
+      "short": "Jakarta targets MRT network as transportation backbone by 2029",
+      "date": "2026-12-06",
+      "url": "https://en.antaranews.com/news/447819/jakarta-targets-mrt-network-as-transportation-backbone-by-2029",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "2.4 Acceleration",
+      "short": "2.4 Acceleration",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/2-4-acceleration",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 1.0,
+  "_graph.2.raw": 0.8,
+  "_graph.3.raw": 0.5,
+  "_answers": {
+    "1": "c",
+    "2": "b",
+    "3": "d"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Percepatan adalah perubahan kelajuan dibagi waktu, a = Δv ÷ t.",
+      "wrong": {
+        "a": "Mengalikan memberi satuan yang salah.",
+        "b": "t ÷ Δv terbalik.",
+        "d": "Laju dan waktu tidak bisa dijumlah."
+      }
+    },
+    "2": {
+      "why": "20 ÷ 25 = 0,8 m/s².",
+      "wrong": {
+        "a": "500 berasal dari mengalikan, bukan membagi.",
+        "c": "1,25 adalah 25 ÷ 20, terbalik.",
+        "d": "45 adalah hasil menjumlah."
+      }
+    },
+    "3": {
+      "why": "Gubernur menyebut transportasi umum menjangkau 93 persen kota.",
+      "wrong": {
+        "a": "Angka 29 tidak ada di berita.",
+        "b": "50 persen terlalu kecil.",
+        "c": "70 persen bukan yang ia sebut."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa satuan percepatan?",
+      "options": [
+        "m/s²",
+        "m/s",
+        "km",
+        "s"
+      ],
+      "answer": 0,
+      "explanation": "Percepatan adalah meter per sekon tiap sekon: m/s²."
+    },
+    {
+      "question": "Kereta menambah laju 10 m/s dalam 20 s. Berapa a?",
+      "options": [
+        "0,5 m/s²",
+        "2 m/s²",
+        "200 m/s²",
+        "30 m/s²"
+      ],
+      "answer": 0,
+      "explanation": "10 ÷ 20 = 0,5 m/s²."
+    },
+    {
+      "question": "Berapa m/s 72 km/jam?",
+      "options": [
+        "20 m/s",
+        "72 m/s",
+        "7,2 m/s",
+        "260 m/s"
+      ],
+      "answer": 0,
+      "explanation": "72 ÷ 3,6 = 20 m/s."
+    },
+    {
+      "question": "Jalur MRT mana yang ditargetkan sampai Monas pada 2027?",
+      "options": [
+        "Jalur Utara-Selatan",
+        "Jalur Timur-Barat",
+        "Jalur bandara",
+        "Jalur lingkar"
+      ],
+      "answer": 0,
+      "explanation": "Jalur MRT Utara-Selatan ditargetkan sampai Monas pada 2027."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "bidang miring 1 m dengan mobil mainan mulai dari diam",
+      "waktu meluncur dan laju akhir dihitung",
+      "a = v ÷ t untuk dua ketinggian bidang"
+    ],
+    "safety": [
+      "taruh bidang miring di lantai",
+      "jangan berdiri di atas buku atau kursi"
+    ],
+    "pass_if": "Siswa menunjukkan dua waktu dan dua percepatan serta mengaitkan bidang lebih curam dengan percepatan lebih besar."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#18 · 09 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 18 · Percepatan",
+  "cover.title": "Tulang punggung MRT Jakarta",
+  "cover.subtitle": "Jakarta ingin MRT jadi transportasi utama pada 2029 [1]. Pelajari cara percepatan kereta menunjukkan seberapa cepat lajunya bertambah [2].",
+  "cover.image_caption": "Ilustrasi ELIOS · Percepatan",
+  "cover.news_date": "Berita: 6 Des 2026",
+  "cover.place": "Jakarta",
+  "cover.topic": "Kereta dan percepatan",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca tentang rencana MRT Jakarta",
+  "quest.2.desc": "Gunakan a = Δv ÷ t",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Kereta yang melaju dari 0 ke 72 km/jam (20 m/s) dalam 25 s menambah laju 0,8 m/s tiap detik.",
+  "story.title": "Rel sebagai tulang punggung kota",
+  "story.lead": "Gubernur Jakarta Pramono Anung mengatakan pada hari Minggu bahwa pemprov akan mempercepat pembangunan jaringan MRT agar rel menjadi transportasi utama ibu kota [1].",
+  "story.image_caption": "Ilustrasi ELIOS · Percepatan",
+  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "stat.1.value": "93%",
+  "stat.2.value": "2029",
+  "stat.3.value": "2027",
+  "stat.1.label": "wilayah Jakarta yang terlayani transportasi umum",
+  "stat.2.label": "target tahun tulang punggung rel",
+  "stat.3.label": "tahun MRT ditargetkan sampai Monas",
+  "story.body_1": "Ia berharap tulang punggung itu selesai pada 2029, atau paling lambat 2030 [1]. Transportasi umum sudah menjangkau 93 persen kota, tetapi kemacetan jam sibuk menunjukkan kebutuhan warga belum terpenuhi [1].",
+  "story.body_2": "Jalur MRT Utara-Selatan ditargetkan sampai Monumen Nasional (Monas) pada 2027 dan Kota Tua pada 2029 [1]. Ia berbicara saat peluncuran Calendar of Events 2027 di Pasar Baru [1].",
+  "timeline.1.date": "2027",
+  "timeline.2.date": "2029",
+  "timeline.3.date": "2030",
+  "timeline.1.text": "Jalur MRT Utara-Selatan sampai Monas [1].",
+  "timeline.2.text": "Jalur sampai Kota Tua; target tulang punggung rel [1].",
+  "timeline.3.text": "Batas paling lambat tulang punggung rel [1].",
+  "physics.title": "Seberapa cepat kereta menambah laju",
+  "physics.body_1": "Setiap kali kereta MRT meninggalkan stasiun, lajunya naik dari nol. Percepatan adalah perubahan kelajuan dibagi waktu yang diperlukan [2].",
+  "physics.body_2": "Stasiun di kota saling berdekatan, jadi kereta sering mempercepat dan memperlambat. Percepatan yang lembut menjaga penumpang berdiri tetap seimbang.",
+  "physics.equation": "a = Δv ÷ t",
+  "physics.equation_name": "Percepatan",
+  "legend.1.symbol": "a",
+  "legend.1.meaning": "percepatan",
+  "legend.1.unit": "m/s²",
+  "legend.2.symbol": "Δv",
+  "legend.2.meaning": "perubahan kelajuan",
+  "legend.2.unit": "m/s",
+  "legend.3.symbol": "t",
+  "legend.3.meaning": "waktu",
+  "legend.3.unit": "sekon (s)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Contoh: kereta melaju dari 0 ke 20 m/s (72 km/jam). Ini bukan angka resmi MRT.",
+  "example.step_1": "Δv = 20 m/s, t = 25 s",
+  "example.step_2": "a = 20 ÷ 25",
+  "example.step_3": "a = 0,8 m/s²",
+  "example.result": "a = 0,8 m/s²",
+  "table.h1": "Δv (m/s)",
+  "table.h2": "Waktu t (s)",
+  "table.h3": "a (m/s²)",
+  "table.r1c1": "20",
+  "table.r1c2": "20",
+  "table.r1c3": "1,0",
+  "table.r2c1": "20",
+  "table.r2c2": "25",
+  "table.r2c3": "0,8",
+  "table.r3c1": "20",
+  "table.r3c2": "40",
+  "table.r3c3": "0,5",
+  "table.note": "Laju naik sama dalam waktu lebih lama, start lebih lembut.",
+  "graph.title": "Percepatan untuk tiga waktu start",
+  "graph.1.label": "20 s",
+  "graph.2.label": "25 s",
+  "graph.3.label": "40 s",
+  "graph.1.value": "1,0 m/s²",
+  "graph.2.value": "0,8 m/s²",
+  "graph.3.value": "0,5 m/s²",
+  "graph.note": "Mencapai 20 m/s dalam 40 s, bukan 20 s, membuat percepatan jadi setengah.",
+  "physics.tip": "Laju dalam km/jam? Bagi dengan 3,6 agar jadi m/s sebelum memakai rumus.",
+  "mission.title": "Misi start kereta",
+  "quiz.answer_key": "Kunci: 1C · 2B · 3D",
+  "quiz.1.question": "Rumus manakah yang memberi percepatan?",
+  "quiz.1.a": "a = Δv × t",
+  "quiz.1.b": "a = t ÷ Δv",
+  "quiz.1.c": "a = Δv ÷ t",
+  "quiz.1.d": "a = Δv + t",
+  "quiz.2.question": "Kereta melaju dari 0 ke 20 m/s dalam 25 s. Berapa percepatannya?",
+  "quiz.2.a": "500 m/s²",
+  "quiz.2.b": "0,8 m/s²",
+  "quiz.2.c": "1,25 m/s²",
+  "quiz.2.d": "45 m/s²",
+  "quiz.3.question": "Menurut gubernur, berapa wilayah Jakarta yang terlayani transportasi umum?",
+  "quiz.3.a": "29 persen",
+  "quiz.3.b": "50 persen",
+  "quiz.3.c": "70 persen",
+  "quiz.3.d": "93 persen",
+  "lab.title": "Lab bidang miring mobil mainan",
+  "lab.step_1": "Buat bidang miring 1 m dari papan dan buku, lalu lepas mobil mainan dari diam.",
+  "lab.step_2": "Catat waktunya dengan stopwatch HP, lalu cari laju akhir v = 2 × 1 m ÷ waktu.",
+  "lab.step_3": "Hitung a = v ÷ t. Tambah satu buku dan coba lagi.",
+  "lab.question": "Apa yang terjadi pada percepatan saat bidang makin curam?",
+  "badge.name": "Pemula Rel",
+  "badge.text": "Kamu mengukur seberapa cepat benda menambah laju.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Percepatan",
+  "glossary.1.def": "Besar perubahan laju tiap detik, dalam m/s².",
+  "glossary.2.term": "MRT",
+  "glossary.2.def": "Moda Raya Terpadu, kereta listrik cepat untuk kota besar.",
+  "glossary.3.term": "Tulang punggung",
+  "glossary.3.def": "Bagian utama jaringan yang menjadi tempat bagian lain tersambung.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Jakarta targets MRT network as transportation backbone by 2029, 6 Des 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 2.4 Acceleration (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-09"
+}

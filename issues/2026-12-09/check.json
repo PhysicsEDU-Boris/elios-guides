@@ -1,0 +1,37 @@
+[
+  {
+    "item": "story, stats, timeline",
+    "claim": "MRT to become Jakarta's main transport; backbone by 2029 or 2030 at the latest; public transport covers 93 percent; North-South corridor to Monas by 2027 and Kota Tua by 2029; launch of the 2027 Calendar of Events in Pasar Baru",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page, published 6 Dec 2026."
+  },
+  {
+    "item": "physics",
+    "claim": "Acceleration a = Δv / Δt, unit m/s²",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the OpenStax page."
+  },
+  {
+    "item": "physics.body_2",
+    "claim": "Close stations mean frequent speeding up and slowing down; gentle acceleration helps standing passengers",
+    "source": "general physics",
+    "pass": true,
+    "note": "Plain reasoning, no figures."
+  },
+  {
+    "item": "example, table, graph, fun fact",
+    "claim": "Δv = 20 m/s (72 km/h); t = 20, 25, 40 s give 1.0, 0.8, 0.5 m/s²",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Example values stated in physics.assumptions as not official MRT figures."
+  },
+  {
+    "item": "images",
+    "claim": "No photos",
+    "source": "none",
+    "pass": true,
+    "note": "Both image slots are empty, so the PDF shows the ELIOS formula cover and illustration."
+  }
+]
