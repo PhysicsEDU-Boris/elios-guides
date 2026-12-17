@@ -314,3 +314,16 @@ def test_cover_png_scale_2(issue):
     from PIL import Image
     Image.new("RGB", (595, 842)).save(issue.folder / "elios-guide-00-x-cover-en.png")
     has(issue.errors(), "is 595x842, needs at least 1190x1684")
+
+
+def test_topic_repeat_of_published_guide():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import validate
+    published = [{"date": "2026-11-16", "slug": "heavy-rain-and-river-floods",
+                  "topic": {"en": "Heavy rain and river floods"}}]
+    repeat = {"_slug": "north-sumatra-floods", "cover.topic": "Floods in North Sumatra"}
+    fresh = {"_slug": "sumatra-landslide-slope", "cover.topic": "Landslides on steep slopes"}
+    broad = {"_slug": "river-water-temperature", "cover.topic": "Why river water warms up"}
+    has(validate.check_topic_repeat(repeat, published), "topic repeats")
+    assert validate.check_topic_repeat(fresh, published) == []
+    assert validate.check_topic_repeat(broad, published) == []

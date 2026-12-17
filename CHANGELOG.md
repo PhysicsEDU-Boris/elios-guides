@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — 17 December 2026 (new formulas, no repeated topics)
+
+- `schema/formulas.json`: 10 new core formulas (momentum, impulse, weight, moment, mechanical power, flow rate, river discharge, rainfall volume, concentration, fuel energy), 56 in all, so the 30-guide no-repeat window has room.
+- `validate.py`: a new guide may not repeat the subject of any published guide. Words from the slug and topic are compared after places, filler and broad words (water, energy, flow...) are dropped; one shared subject word (flood, solar, wave...) or three shared words of any kind is a repeat.
+
 ## Unreleased — 19 November 2026 (source rule)
 
 - `check_sources.py`: `stat.N.value` and `cover.fun_fact` may use the worked example's typed-in `calc.py` inputs (it rejected `0.2 Hz`/`15 m` and `200 W` on two days running); story and news numbers still need a source.

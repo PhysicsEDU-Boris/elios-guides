@@ -90,7 +90,7 @@ def run(folder, base, key, model, problems=None, root=ROOT):
     system = (f"{guide}\n\n## Example en.json\n{read(root / 'schema/example.en.json', 20000)}\n\n"
               f"## Example calc.py\n{read(root / 'schema/example.calc.py')}\n\n"
               f"## Limits (schema/limits.json)\n{read(root / 'schema/limits.json')}\n\n"
-              f"## Formula bank (schema/formulas.json)\n{read(root / 'schema/formulas.json', 20000)}\n\n"
+              f"## Formula bank (schema/formulas.json)\n{read(root / 'schema/formulas.json', 30000)}\n\n"
               "You have no file tools: reply with the requested file content only. Search the web and open "
               "real pages for every source; never invent a URL, title, date or number.")
     catalogue = read(root / ".gemini/published-manifest.json") or read(root / "manifest.json")

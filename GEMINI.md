@@ -56,7 +56,7 @@ Every reference to manifest.json below means this catalogue. It contains the dep
   "<guide_date>#<question_id>" taken from the brief]}.
 
 ## Physics
-- Choose the equation from schema/formulas.json (read it; 46 entries, core = SMP, stretch = SMA and
+- Choose the equation from schema/formulas.json (read it; 56 entries, core = SMP, stretch = SMA and
   above). Pick the one that explains the event best and whose `themes` include your _theme. Set
   `_formula` to its `id` in both files. Prefer a formula you have not used lately (validate.py rejects
   one used in the last 30 issues) and a core one unless a stretch formula really fits; never two stretch

@@ -67,7 +67,7 @@ the same event reported from entirely different sources in different words.
 
 ## Formula bank
 
-The key equation comes from [`schema/formulas.json`](schema/formulas.json): 46 formulas (21 core for SMP,
+The key equation comes from [`schema/formulas.json`](schema/formulas.json): 56 formulas (31 core for SMP,
 25 stretch for SMA and above) across the six themes. Each has an `id`, `level`, `themes`, `text`
 (Unicode, shown in the app), `latex` (typeset in the PDF by the bundled KaTeX in `render/katex/`) and up
 to five `symbols` with a meaning and unit hint. The writer sets `_formula` to an id in both files;
