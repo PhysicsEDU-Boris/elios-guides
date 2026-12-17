@@ -1,0 +1,65 @@
+[
+  {
+    "item": "story.lead, story.body_1, timeline.1",
+    "claim": "Hurricane Lala in mid-August passed along Hawai'i Island's west coast; swells damaged West Hawai'i reef; Lowell in early September",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the Mongabay page. The old draft said Lala 'roared along the coast' and 'pulverized' the reef; reworded to what the article says."
+  },
+  {
+    "item": "stat.1, stat.2, cover.fun_fact, timeline.2",
+    "claim": "$200,000 first U.S. payout after Lala; $300,000 after Lowell",
+    "source": "[1]",
+    "pass": true,
+    "note": "Matches Mongabay."
+  },
+  {
+    "item": "stat.3",
+    "claim": "More than 7,000 corals given a second chance",
+    "source": "[1]",
+    "pass": true,
+    "note": "Julia Rose of The Nature Conservancy, quoted in Mongabay."
+  },
+  {
+    "item": "story.body_2, timeline.3",
+    "claim": "Parametric policy pays when a threshold is crossed; money for staff, vessels, fuel and cement; payouts called insufficient",
+    "source": "[1]",
+    "pass": true,
+    "note": "Matches Mongabay."
+  },
+  {
+    "item": "cover.fun_fact",
+    "claim": "Mexico policy triggers at 100-knot winds, about 51 m/s",
+    "source": "[1] and calc.py",
+    "pass": true,
+    "note": "100 x 0.514 = 51.4."
+  },
+  {
+    "item": "story.body_1",
+    "claim": "Reefs protect shorelines from waves and storms",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the NOAA page."
+  },
+  {
+    "item": "physics",
+    "claim": "P = 1/2 rho A v^3; power proportional to v cubed",
+    "source": "[3]",
+    "pass": true,
+    "note": "Read on the Kirkwood Wind Energy page (8x power for 2x speed). Formula changed from Newton's second law, used in the last 30 guides; the old draft's '500 kg of water at 4 m/s2' example had no basis."
+  },
+  {
+    "item": "example, table, graph",
+    "claim": "v = 10, 20, 40 m/s through 1 m2 gives 613, 4,900, 39,200 W",
+    "source": "calc.py",
+    "pass": true,
+    "note": ""
+  },
+  {
+    "item": "images",
+    "claim": "Coral reef (CC0, Bruxton); tropical cyclone over the Coral Sea 2019 (NOAA NESDIS, public domain)",
+    "source": "Wikimedia Commons",
+    "pass": true,
+    "note": "Captions now say what the pictures show."
+  }
+]
