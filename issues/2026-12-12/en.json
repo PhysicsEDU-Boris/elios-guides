@@ -1,0 +1,294 @@
+{
+  "_example": false,
+  "_issue": "29",
+  "_slug": "mount-dukono-ash-plume-inverse-square",
+  "_theme": "air",
+  "_formula": "inverse-square",
+  "_keywords": [
+    "volcano",
+    "Dukono",
+    "plume",
+    "eruption",
+    "sound",
+    "intensity",
+    "distance",
+    "energy"
+  ],
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Mount Dukono in North Maluku emits 800-meter high crater plume to west",
+      "date": "2026-12-06",
+      "url": "https://en.antaranews.com/news/447783/mount-dukono-in-north-maluku-emits-800-meter-high-crater-plume-to-west",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, University Physics Volume 1",
+      "title": "17.3 Sound Intensity",
+      "date": "2026",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/ever-restless-mount-dukono-erupts/dukonovolcano_oli2_20260513_lrg.jpg",
+      "license": "Public domain (NASA)",
+      "credit": "NASA Earth Observatory / Lauren Dauphin, Landsat data from USGS"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/39000/39713/dukono_tmo_2009216_lrg.jpg",
+      "license": "Public domain (NASA)",
+      "credit": "NASA MODIS Rapid Response Team, Goddard Space Flight Center"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 0.0796,
+  "_graph.2.raw": 0.0199,
+  "_graph.3.raw": 0.00497,
+  "_answers": {
+    "1": "c",
+    "2": "a",
+    "3": "b"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Power spreads over a sphere of area 4π × r², so I = P ÷ (4π × r²).",
+      "wrong": {
+        "a": "P × r would grow with distance.",
+        "b": "P ÷ r misses the square and the 4π.",
+        "d": "That is the upside-down formula."
+      }
+    },
+    "2": {
+      "why": "Twice the distance gives four times the area, so a quarter of the intensity.",
+      "wrong": {
+        "b": "It falls faster than half because of the square.",
+        "c": "Sound gets weaker, not stronger, farther away.",
+        "d": "The same power covers a bigger area, so it changes."
+      }
+    },
+    "3": {
+      "why": "People are urged to stay at least 4 km from the crater.",
+      "wrong": {
+        "a": "1 km is far too close.",
+        "c": "The advisory gives 4 km, not 10 km.",
+        "d": "100 m is right next to the crater."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does r stand for in the inverse-square law?",
+      "options": [
+        "Distance from the source",
+        "Radius of the Earth",
+        "Rate of flow",
+        "Rock size"
+      ],
+      "answer": 0,
+      "explanation": "r is the distance from the source."
+    },
+    {
+      "question": "What is the unit of intensity I?",
+      "options": [
+        "W/m²",
+        "Newton",
+        "Metre",
+        "Kelvin"
+      ],
+      "answer": 0,
+      "explanation": "Intensity is power per square metre."
+    },
+    {
+      "question": "At 1 km the intensity is 0.080 W/m². What is it at 2 km?",
+      "options": [
+        "0.160 W/m²",
+        "0.040 W/m²",
+        "0.020 W/m²",
+        "0.080 W/m²"
+      ],
+      "answer": 2,
+      "explanation": "Double the distance gives a quarter: 0.080 ÷ 4 = 0.020."
+    },
+    {
+      "question": "What is the area of a sphere of radius r?",
+      "options": [
+        "2π × r",
+        "4π × r²",
+        "π × r",
+        "r³"
+      ],
+      "answer": 1,
+      "explanation": "A sphere's area is 4π × r²."
+    },
+    {
+      "question": "Why should people near a volcano wear masks?",
+      "options": [
+        "Ash can harm breathing",
+        "To stay warm",
+        "To hear better",
+        "To see farther"
+      ],
+      "answer": 0,
+      "explanation": "Volcanic ash can hurt the lungs and airways."
+    },
+    {
+      "question": "Four times farther from a sound, the intensity is...",
+      "options": [
+        "One sixteenth",
+        "One quarter",
+        "Four times bigger",
+        "The same"
+      ],
+      "answer": 0,
+      "explanation": "4² = 16, so it is one sixteenth."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a torch shining on a wall from 50 cm and from 100 cm",
+      "the two lit circles traced on paper",
+      "comparing the size and brightness of the circles"
+    ],
+    "safety": [
+      "never shine the torch into anyone's eyes",
+      "clear the floor before working in the dark"
+    ],
+    "pass_if": "The student shows both circles and explains that the same light over a bigger area looks dimmer."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#29 · 12 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 29 · Spreading sound",
+  "cover.title": "Mount Dukono's ash plume",
+  "cover.subtitle": "Mount Dukono in North Maluku sent an ash plume about 800 m above its crater [1]. Learn why sound and energy fade as they spread out [2].",
+  "cover.image_caption": "Archive satellite image · Dukono",
+  "cover.news_date": "News: 6 Dec 2026",
+  "cover.place": "Halmahera, N. Maluku",
+  "cover.topic": "Spreading energy",
+  "cover.subject": "Physics · Waves",
+  "quest.1.desc": "Read about the Dukono plume",
+  "quest.2.desc": "Use I = P ÷ (4π × r²)",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Move from 1 km to 4 km away and the sound intensity drops to one sixteenth.",
+  "story.title": "A thick plume drifts west",
+  "story.lead": "Mount Dukono in North Maluku sent a thick white-gray ash plume about 800 metres above its crater on the morning of 6 December [1].",
+  "story.image_caption": "Archive satellite image · a faint plume over Halmahera",
+  "story.image_credit": "NASA MODIS Rapid Response Team, public domain",
+  "stat.1.value": "800 m",
+  "stat.2.value": "4 km",
+  "stat.3.value": "Level II",
+  "stat.1.label": "height of the ash plume above the crater",
+  "stat.2.label": "distance people are urged to keep from the crater",
+  "stat.3.label": "the volcano's alert level, called Alert",
+  "story.body_1": "An officer at the Dukono Volcano Observation Post saw the plume at 6:39 a.m. Eastern Indonesia time, drifting west [1]. The day before, the plume had risen 400 metres [1].",
+  "story.body_2": "The volcano remains at Level II, or Alert [1]. People are urged to stay at least 4 kilometres from the Malupang Warirang Crater and to wear masks, because ash can harm breathing [1].",
+  "timeline.1.date": "3 Dec 2026",
+  "timeline.2.date": "5 Dec 2026",
+  "timeline.3.date": "6 Dec 2026",
+  "timeline.1.text": "An earlier report gives a 100 m plume [1].",
+  "timeline.2.text": "The plume rises 400 m above the crater [1].",
+  "timeline.3.text": "The plume reaches about 800 m and drifts west [1].",
+  "physics.title": "Why sound fades with distance",
+  "physics.body_1": "Sound from a blast spreads out in all directions, so its energy covers a bigger and bigger sphere as distance grows, and the intensity falls [2].",
+  "physics.body_2": "The sphere's area is 4π × r² [2]. So when you double the distance, the intensity drops to one quarter [2].",
+  "physics.equation": "I = P ÷ (4π × r²)",
+  "physics.equation_name": "Inverse-square law",
+  "legend.1.symbol": "I",
+  "legend.1.meaning": "intensity",
+  "legend.1.unit": "W/m²",
+  "legend.2.symbol": "P",
+  "legend.2.meaning": "source power",
+  "legend.2.unit": "watt (W)",
+  "legend.3.symbol": "r",
+  "legend.3.meaning": "distance",
+  "legend.3.unit": "metre (m)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Example: a blast that gives out 1,000,000 W of sound evenly in all directions, with no losses.",
+  "example.step_1": "P = 1,000,000 W, r = 1,000 m",
+  "example.step_2": "I = 1,000,000 ÷ 12,566,371",
+  "example.step_3": "I ≈ 0.080 W/m²",
+  "example.result": "I ≈ 0.080 W/m²",
+  "table.h1": "Distance r (m)",
+  "table.h2": "4π × r² (m²)",
+  "table.h3": "Intensity I (W/m²)",
+  "table.r1c1": "1,000",
+  "table.r1c2": "12,566,371",
+  "table.r1c3": "0.080",
+  "table.r2c1": "2,000",
+  "table.r2c2": "50,265,482",
+  "table.r2c3": "0.020",
+  "table.r3c1": "4,000",
+  "table.r3c2": "201,061,930",
+  "table.r3c3": "0.005",
+  "table.note": "Each time distance doubles, intensity drops to a quarter.",
+  "graph.title": "Sound intensity at three distances",
+  "graph.1.label": "1 km",
+  "graph.2.label": "2 km",
+  "graph.3.label": "4 km",
+  "graph.1.value": "0.080 W/m²",
+  "graph.2.value": "0.020 W/m²",
+  "graph.3.value": "0.005 W/m²",
+  "graph.note": "Four times farther away gives one sixteenth of the intensity.",
+  "physics.tip": "Square the distance first, then multiply by 4π.",
+  "mission.title": "Volcano sound mission",
+  "quiz.answer_key": "Answer key: 1C · 2A · 3B",
+  "quiz.1.question": "Which formula gives the intensity at a distance r?",
+  "quiz.1.a": "I = P × r",
+  "quiz.1.b": "I = P ÷ r",
+  "quiz.1.c": "I = P ÷ (4π × r²)",
+  "quiz.1.d": "I = 4π × r² ÷ P",
+  "quiz.2.question": "You move twice as far from a sound. What happens to its intensity?",
+  "quiz.2.a": "It drops to a quarter",
+  "quiz.2.b": "It halves",
+  "quiz.2.c": "It doubles",
+  "quiz.2.d": "It stays the same",
+  "quiz.3.question": "How far from the crater are people urged to stay?",
+  "quiz.3.a": "1 km",
+  "quiz.3.b": "4 km",
+  "quiz.3.c": "10 km",
+  "quiz.3.d": "100 m",
+  "lab.title": "Torch spreading lab",
+  "lab.step_1": "In a dark room, shine a torch at paper on a wall from 50 cm. Trace the circle.",
+  "lab.step_2": "Step back so the torch is 100 cm away and trace the circle again.",
+  "lab.step_3": "Compare the two circles and how bright each one looks.",
+  "lab.question": "Why does the light look dimmer when it covers a bigger area?",
+  "badge.name": "Wave Spreader",
+  "badge.text": "You found out why sound fades as it spreads out.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Ash plume",
+  "glossary.1.def": "A cloud of ash and gas that rises from a volcano's crater.",
+  "glossary.2.term": "Intensity",
+  "glossary.2.def": "Power passing through each square metre, in W/m².",
+  "glossary.3.term": "Alert level",
+  "glossary.3.def": "A warning step that tells people how active a volcano is.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, Mount Dukono in North Maluku emits 800-meter high crater plume to west, 6 Dec 2026",
+  "source.2": "[2] OpenStax, University Physics Volume 1, 17.3 Sound Intensity (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: NASA Earth Observatory / Lauren Dauphin (Landsat, USGS); NASA MODIS Rapid Response Team. Public domain archive images.",
+  "_date": "2026-12-12"
+}

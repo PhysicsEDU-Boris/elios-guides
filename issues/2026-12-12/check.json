@@ -1,0 +1,30 @@
+[
+  {
+    "item": "story, stats, timeline",
+    "claim": "Mount Dukono, North Maluku: thick white-gray plume about 800 m above the crater, drifting west, at 6:39 a.m. WIT on 6 Dec; 400 m the day before; Level II (Alert); stay at least 4 km from the Malupang Warirang Crater; masks against ash; earlier 3 Dec report of a 100 m plume",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page, published 6 Dec 2026. The 100 m figure is from the earlier report linked on that page."
+  },
+  {
+    "item": "physics",
+    "claim": "Energy spreads over a sphere of area 4 pi r^2, so intensity falls with distance; doubling the distance gives one quarter",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the OpenStax page."
+  },
+  {
+    "item": "example, table, graph",
+    "claim": "P = 1,000,000 W at 1, 2, 4 km gives 0.080, 0.020, 0.005 W/m2",
+    "source": "calc.py",
+    "pass": true,
+    "note": "An example source power, stated in physics.assumptions; not a measured figure for Dukono. The 4 km zone in the story is the ash and rock advisory, not a sound limit."
+  },
+  {
+    "item": "images",
+    "claim": "Landsat 9 image of a Dukono plume (13 May 2026) and a MODIS image of a faint Dukono plume (2009)",
+    "source": "NASA Earth Observatory",
+    "pass": true,
+    "note": "Public domain. Captioned as archive satellite images, not of the 6 Dec plume."
+  }
+]
