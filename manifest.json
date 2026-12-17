@@ -147,6 +147,78 @@
       "pages": 4
     },
     {
+      "revision": "afe7a1f2c519fd5e652d604c85876aaa1ed57afc3d9bd9340b79823d69bf8543",
+      "date": "2026-12-10",
+      "issue": "27",
+      "slug": "hawaii-coral-reef-insurance-wind-power",
+      "xp": 60,
+      "title": {
+        "en": "Insurance that pays to fix coral",
+        "id": "Asuransi untuk memperbaiki karang"
+      },
+      "topic": {
+        "en": "Coral reef insurance",
+        "id": "Asuransi karang"
+      },
+      "cover": {
+        "en": "issues/2026-12-10/elios-guide-27-hawaii-coral-reef-insurance-wind-power-cover-en.png",
+        "id": "issues/2026-12-10/elios-guide-27-hawaii-coral-reef-insurance-wind-power-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-12-10/elios-guide-27-hawaii-coral-reef-insurance-wind-power-en.pdf",
+        "id": "issues/2026-12-10/elios-guide-27-hawaii-coral-reef-insurance-wind-power-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-12-10/en.json",
+        "id": "issues/2026-12-10/id.json"
+      },
+      "schema": 2,
+      "theme": "storm",
+      "photo": {
+        "src": "issues/2026-12-10/photo.jpg",
+        "thumb": "issues/2026-12-10/photo-800.jpg",
+        "w": 2000,
+        "h": 1500,
+        "caption": {
+          "en": "Archive photo · coral reef",
+          "id": "Foto arsip · terumbu karang"
+        },
+        "credit": "Bruxton / Wikimedia Commons",
+        "license": "CC0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Black_storm_Clownfish_among_coral.jpg"
+      },
+      "content_sha": {
+        "en": "80d47dd90325d303877f08d78bc79d8b3b536d7c56a3bd7035153a06928e2423",
+        "id": "0f96b9782d4da14aaf365b9c4d3103e1a7d68ff5dc803171f7829a5014a45864"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "wind-power",
+      "sources": [
+        "kirkwood.pressbooks.pub/windenergy/chapter/theoretical-power-of-wind",
+        "news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum",
+        "oceanservice.noaa.gov/facts/coral_protect.html"
+      ],
+      "terms": [
+        "coral",
+        "fix",
+        "hawaii",
+        "hurricane",
+        "insurance",
+        "out",
+        "pay",
+        "power",
+        "reef",
+        "speed",
+        "wind"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "6e58880c3c0f016e3c9e4f09816319e1d4b5123d101eb6befb05c86dfd0f9135",
       "date": "2026-12-09",
       "issue": "18",
@@ -1616,5 +1688,5 @@
       }
     }
   ],
-  "updated": "2026-12-17T10:08:57+07:00"
+  "updated": "2026-12-17T10:10:14+07:00"
 }
