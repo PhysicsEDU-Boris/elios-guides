@@ -1,0 +1,289 @@
+{
+  "_issue": "22",
+  "_slug": "pvc-plastic-upcycling-heat-conduction",
+  "_theme": "waste",
+  "_formula": "heat-conduction",
+  "_keywords": [
+    "plastic",
+    "pvc",
+    "lubricant",
+    "recycling"
+  ],
+  "_date": "2026-12-02",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ScienceDaily",
+      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+      "date": "2026-11-27",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "Nature",
+      "title": "Upcycling of polyvinyl chloride into polyalphaolefin lubricants",
+      "date": "2026",
+      "url": "https://www.nature.com/articles/s41586-026-10867-z",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Plastic_Pollution_in_Ghana.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Muntaka Chasant / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Plastic_pollution.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mandeiya flower / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 100,
+  "_graph.2.raw": 50,
+  "_graph.3.raw": 25,
+  "_answers": {
+    "1": "c",
+    "2": "b",
+    "3": "a"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Heat always flows from a hotter place to a colder one.",
+      "wrong": {
+        "a": "Heat never flows from cold to hot by itself.",
+        "b": "Heat flows whenever there is a temperature difference.",
+        "d": "Conduction goes from hot to cold in any direction."
+      }
+    },
+    "2": {
+      "why": "d is on the bottom of the fraction, so doubling it halves P.",
+      "wrong": {
+        "a": "A thicker wall slows heat, it does not speed it up.",
+        "c": "d is in the formula, so P changes.",
+        "d": "Some heat still flows through a thick wall."
+      }
+    },
+    "3": {
+      "why": "The article says PVC's chlorine and many chemical additives complicate normal recycling.",
+      "wrong": {
+        "b": "PVC is a plastic, not wood.",
+        "c": "PVC is solid at room temperature.",
+        "d": "Weight is not the problem."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does k stand for in P = k × A × ΔT ÷ d?",
+      "options": [
+        "How well a material conducts heat",
+        "Kinetic energy",
+        "Kilograms",
+        "Time"
+      ],
+      "answer": 0,
+      "explanation": "k is thermal conductivity."
+    },
+    {
+      "question": "What unit is heat flow P measured in?",
+      "options": [
+        "Joule",
+        "Watt",
+        "Newton",
+        "Metre"
+      ],
+      "answer": 1,
+      "explanation": "P is energy per second, in watts."
+    },
+    {
+      "question": "If the temperature gap ΔT doubles, P...",
+      "options": [
+        "halves",
+        "stays the same",
+        "doubles",
+        "quadruples"
+      ],
+      "answer": 2,
+      "explanation": "P is proportional to ΔT."
+    },
+    {
+      "question": "158°F is about...",
+      "options": [
+        "70 °C",
+        "158 °C",
+        "15 °C",
+        "300 °C"
+      ],
+      "answer": 0,
+      "explanation": "(158 − 32) × 5 ÷ 9 = 70 °C."
+    },
+    {
+      "question": "Which university developed the PVC-to-oil process?",
+      "options": [
+        "Virginia Tech",
+        "Oxford",
+        "ITB",
+        "MIT"
+      ],
+      "answer": 0,
+      "explanation": "The team is at Virginia Tech."
+    },
+    {
+      "question": "Which is a common use of PVC?",
+      "options": [
+        "Plumbing pipes",
+        "Glass bottles",
+        "Cotton shirts",
+        "Steel beams"
+      ],
+      "answer": 0,
+      "explanation": "PVC is used in plumbing pipes, window frames and credit cards."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a thin cup and a thick mug with cold water",
+      "both standing in a tray of warm tap water",
+      "hands checking the water in each"
+    ],
+    "safety": [
+      "no flame, no boiling water, no mains electricity",
+      "only hands in the photo"
+    ],
+    "pass_if": "The photos show both containers warmed in the same tray so their warming can be compared."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#22 · 2 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 22 · 2026",
+  "cover.title": "Turning PVC waste into oil",
+  "cover.subtitle": "PVC is one of the hardest plastics to recycle. Scientists turned it into engine-grade oil by gently heating it. Discover how heat flows in.",
+  "cover.image_caption": "Archive photo · plastic waste",
+  "cover.news_date": "News: 27 Nov 2026",
+  "cover.place": "Blacksburg, VA",
+  "cover.topic": "Waste and recycling",
+  "cover.subject": "Physics · Heat",
+  "quest.1.desc": "Read about plastic upcycling",
+  "quest.2.desc": "Use P = k × A × ΔT ÷ d",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Halve the thickness of a glass wall and twice as much heat flows through it each second.",
+  "story.title": "Giving stubborn plastic a second life",
+  "story.lead": "Scientists at Virginia Tech have turned PVC, a plastic that is very hard to recycle, into a high-quality lubricating oil [1]. They published the method in the journal Nature [2].",
+  "story.image_caption": "Archive photo · plastic pollution",
+  "story.image_credit": "Mandeiya flower / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "158",
+  "stat.2.value": "70",
+  "stat.3.value": "3",
+  "stat.1.label": "degrees Fahrenheit: the reaction temperature",
+  "stat.2.label": "degrees Celsius: the same temperature",
+  "stat.3.label": "hours of heating",
+  "story.body_1": "PVC is used in plumbing pipes, window frames and credit cards. Its chlorine and its many chemical additives make normal recycling hard, so much of it ends up in landfills [1].",
+  "story.body_2": "The team dissolves PVC in a solvent, adds aluminium trichloride and alpha-olefins, and heats the mix to 158°F for three hours [1]. The product is polyalphaolefin, a synthetic base oil for high-performance lubricants [1].",
+  "timeline.1.date": "Collect",
+  "timeline.2.date": "Heat",
+  "timeline.3.date": "Extract",
+  "timeline.1.text": "Old PVC, such as pipes and window frames, is gathered.",
+  "timeline.2.text": "PVC in a solvent is heated to 158°F for three hours.",
+  "timeline.3.text": "Researchers extract the oil, polyalphaolefin.",
+  "physics.title": "How heat flows into a reactor",
+  "physics.body_1": "Heat always flows from hot to cold. To warm the mixture, heat must pass through the wall of its container. This is conduction: energy passed from particle to particle.",
+  "physics.body_2": "P is heat flow each second. k says how well the wall conducts, A is its area, ΔT the temperature gap and d its thickness. Bigger k, A or ΔT means more flow; a thicker wall means less.",
+  "physics.equation": "P = k × A × ΔT ÷ d",
+  "physics.equation_name": "Heat conduction (Fourier's law)",
+  "legend.1.symbol": "P",
+  "legend.1.meaning": "heat flow per second",
+  "legend.1.unit": "watt (W)",
+  "legend.2.symbol": "k",
+  "legend.2.meaning": "how well the wall conducts",
+  "legend.2.unit": "W/m·K",
+  "legend.3.symbol": "A",
+  "legend.3.meaning": "area of the wall",
+  "legend.3.unit": "m²",
+  "legend.4.symbol": "ΔT",
+  "legend.4.meaning": "temperature difference",
+  "legend.4.unit": "°C",
+  "legend.5.symbol": "d",
+  "legend.5.meaning": "wall thickness",
+  "legend.5.unit": "metre (m)",
+  "physics.assumptions": "Example inputs: a glass wall (k = 1 W/m·K) of 0.01 m², 10 °C hotter outside than inside.",
+  "example.step_1": "k=1, A=0.01 m², ΔT=10, d=0.002 m",
+  "example.step_2": "P = 1 × 0.01 × 10 ÷ 0.002",
+  "example.step_3": "Calculate: P = 50 W",
+  "example.result": "P = 50 W",
+  "table.h1": "Wall thickness d",
+  "table.h2": "Temp. gap ΔT",
+  "table.h3": "Heat flow P",
+  "table.r1c1": "1 mm",
+  "table.r1c2": "10 °C",
+  "table.r1c3": "100 W",
+  "table.r2c1": "2 mm",
+  "table.r2c2": "10 °C",
+  "table.r2c3": "50 W",
+  "table.r3c1": "4 mm",
+  "table.r3c2": "10 °C",
+  "table.r3c3": "25 W",
+  "table.note": "Double the thickness and the heat flow halves.",
+  "graph.title": "Heat flow and wall thickness",
+  "graph.1.label": "1 mm",
+  "graph.2.label": "2 mm",
+  "graph.3.label": "4 mm",
+  "graph.1.value": "100 W",
+  "graph.2.value": "50 W",
+  "graph.3.value": "25 W",
+  "graph.note": "Thicker walls slow the heat down: 100 W through 1 mm, only 25 W through 4 mm.",
+  "physics.tip": "Thin walls and a big temperature gap let heat in fast. That is why pans are thin metal and flasks have thin glass.",
+  "mission.title": "Plastic upcycling mission",
+  "quiz.answer_key": "Answer key: 1C · 2B · 3A",
+  "quiz.1.question": "Which way does heat flow through a container wall?",
+  "quiz.1.a": "From cold to hot",
+  "quiz.1.b": "It does not flow",
+  "quiz.1.c": "From hot to cold",
+  "quiz.1.d": "Only upwards",
+  "quiz.2.question": "If the wall thickness d doubles, the heat flow P...",
+  "quiz.2.a": "doubles",
+  "quiz.2.b": "halves",
+  "quiz.2.c": "stays the same",
+  "quiz.2.d": "becomes zero",
+  "quiz.3.question": "Why is PVC hard to recycle in the usual way?",
+  "quiz.3.a": "Chlorine and additives",
+  "quiz.3.b": "It is made of wood",
+  "quiz.3.c": "It melts at room temp",
+  "quiz.3.d": "It is too light",
+  "lab.title": "Thin cup or thick cup test",
+  "lab.step_1": "Take a thin cup and a thick mug. Fill both with the same amount of cold water.",
+  "lab.step_2": "Stand both in a tray of warm tap water and wait 10 minutes.",
+  "lab.step_3": "Touch the water inside each with a clean finger. Which warmed up more?",
+  "lab.question": "How did the wall thickness change how fast heat flowed in?",
+  "badge.name": "Heat Flow Hero",
+  "badge.text": "You mastered heat conduction and plastic upcycling.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Upcycling",
+  "glossary.2.term": "Conduction",
+  "glossary.3.term": "Polyalphaolefin",
+  "glossary.1.def": "Turning waste into a new product worth more than the waste.",
+  "glossary.2.def": "Heat passing through a material from particle to particle.",
+  "glossary.3.def": "A synthetic base oil used in high-performance lubricants.",
+  "label.sources": "Sources",
+  "source.1": "[1] ScienceDaily, Scientists turn one of the world’s hardest-to-recycle plastics into oil, 27 Nov 2026",
+  "source.2": "[2] Nature, Upcycling of polyvinyl chloride into polyalphaolefin lubricants, 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Archive photos from Wikimedia Commons; credits are shown with each photo."
+}

@@ -358,6 +358,82 @@
       "pages": 4
     },
     {
+      "revision": "02b5f2af3ddabe03d51cc332ddf79be1d7b4704123fc9ad3921d82661eeb5386",
+      "date": "2026-12-02",
+      "issue": "22",
+      "slug": "pvc-plastic-upcycling-heat-conduction",
+      "xp": 60,
+      "title": {
+        "en": "Turning PVC waste into oil",
+        "id": "Mengubah limbah PVC jadi oli"
+      },
+      "topic": {
+        "en": "Waste and recycling",
+        "id": "Limbah dan daur ulang"
+      },
+      "cover": {
+        "en": "issues/2026-12-02/elios-guide-22-pvc-plastic-upcycling-heat-conduction-cover-en.png",
+        "id": "issues/2026-12-02/elios-guide-22-pvc-plastic-upcycling-heat-conduction-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-12-02/elios-guide-22-pvc-plastic-upcycling-heat-conduction-en.pdf",
+        "id": "issues/2026-12-02/elios-guide-22-pvc-plastic-upcycling-heat-conduction-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-12-02/en.json",
+        "id": "issues/2026-12-02/id.json"
+      },
+      "schema": 2,
+      "theme": "waste",
+      "photo": {
+        "src": "issues/2026-12-02/photo.jpg",
+        "thumb": "issues/2026-12-02/photo-800.jpg",
+        "w": 2000,
+        "h": 972,
+        "caption": {
+          "en": "Archive photo · plastic waste",
+          "id": "Foto arsip · sampah plastik"
+        },
+        "credit": "Muntaka Chasant / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Plastic_Pollution_in_Ghana.jpg"
+      },
+      "content_sha": {
+        "en": "9b1c5b8d017ba5bf09bafaec52a171f03f2ee6807d0851e49c337d9641f5f8a3",
+        "id": "a3c16329bad959c366f97fca32ff1d6088582cc9e4ffa51678dcb391ddb6bc2e"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "heat-conduction",
+      "sources": [
+        "nature.com/articles/s41586-026-10867-z",
+        "sciencedaily.com/releases/2026/11/261126033501.htm"
+      ],
+      "terms": [
+        "blacksburg",
+        "conduction",
+        "giving",
+        "heat",
+        "into",
+        "life",
+        "lubricant",
+        "oil",
+        "plastic",
+        "pvc",
+        "recycling",
+        "second",
+        "stubborn",
+        "turning",
+        "upcycling",
+        "waste"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "0144664028f9ebb47ca5d54c134eb8fba3ffb868b6a3d8e7e035ab6a861e104a",
       "date": "2026-12-01",
       "issue": "21",
@@ -1390,5 +1466,5 @@
       }
     }
   ],
-  "updated": "2026-12-17T10:04:28+07:00"
+  "updated": "2026-12-17T10:06:02+07:00"
 }
