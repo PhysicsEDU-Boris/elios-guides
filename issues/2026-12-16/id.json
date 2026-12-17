@@ -1,0 +1,304 @@
+{
+  "_example": false,
+  "_issue": "20",
+  "_slug": "borobudur-night-lighting-electric-power",
+  "_theme": "energy",
+  "_formula": "electric-power",
+  "_keywords": [
+    "borobudur",
+    "temple",
+    "night",
+    "lighting",
+    "electric",
+    "power",
+    "current",
+    "voltage"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesia's Borobudur Temple extends night hours for year-end holidays",
+      "short": "Borobudur Temple extends night hours for year-end holidays",
+      "date": "2026-12-16",
+      "url": "https://en.antaranews.com/news/450356/indonesias-borobudur-temple-extends-night-hours-for-year-end-holidays",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "20.4 Electric Power and Energy",
+      "short": "20.4 Electric Power and Energy",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 110,
+  "_graph.2.raw": 440,
+  "_graph.3.raw": 1100,
+  "_answers": {
+    "1": "c",
+    "2": "d",
+    "3": "a"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Daya listrik adalah tegangan dikali arus, P = V × I.",
+      "wrong": {
+        "a": "Membagi memberi satuan yang salah.",
+        "b": "Tegangan dan arus tidak bisa dijumlah.",
+        "d": "I ÷ V terbalik dan tetap membagi."
+      }
+    },
+    "2": {
+      "why": "220 × 2 = 440 W.",
+      "wrong": {
+        "a": "110 berasal dari membagi 2.",
+        "b": "222 adalah hasil menjumlah.",
+        "c": "4,4 W seratus kali terlalu kecil."
+      }
+    },
+    "3": {
+      "why": "Jam kunjungan diperpanjang hingga pukul 21.00 waktu setempat.",
+      "wrong": {
+        "b": "18.00 terlalu awal.",
+        "c": "Tengah malam bukan jam barunya.",
+        "d": "17.00 terlalu awal."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa satuan daya listrik?",
+      "options": [
+        "watt",
+        "volt",
+        "ampere",
+        "ohm"
+      ],
+      "answer": 0,
+      "explanation": "Daya diukur dalam watt."
+    },
+    {
+      "question": "Kipas pada 220 V menarik 0,25 A. Berapa P?",
+      "options": [
+        "55 W",
+        "880 W",
+        "220,25 W",
+        "5,5 W"
+      ],
+      "answer": 0,
+      "explanation": "220 × 0,25 = 55 W."
+    },
+    {
+      "question": "Berapa watt dalam 1,1 kW?",
+      "options": [
+        "1100 W",
+        "110 W",
+        "11 W",
+        "11000 W"
+      ],
+      "answer": 0,
+      "explanation": "1 kW = 1000 W, jadi 1,1 kW = 1100 W."
+    },
+    {
+      "question": "Berapa kunjungan wisatawan yang ditargetkan pengelola Borobudur saat libur?",
+      "options": [
+        "87.600",
+        "8.760",
+        "876",
+        "876.000"
+      ],
+      "answer": 0,
+      "explanation": "Pengelola menargetkan 87.600 kunjungan wisatawan."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "tegangan dan arus yang dibaca dari label",
+      "P = V × I dihitung dalam watt",
+      "perbandingan dengan angka watt di label, jika ada"
+    ],
+    "safety": [
+      "cabut alat sebelum membaca labelnya",
+      "jangan membuka pengisi daya atau menyentuh kabel terbuka"
+    ],
+    "pass_if": "Siswa menunjukkan V, I dan P lengkap dengan satuan untuk minimal satu alat."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#20 · 16 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 20 · Lampu candi",
+  "cover.title": "Borobudur di malam hari",
+  "cover.subtitle": "Candi Borobudur buka hingga malam selama libur akhir tahun [1]. Pelajari berapa daya listrik yang dipakai lampunya [2].",
+  "cover.image_caption": "Ilustrasi ELIOS · Lampu candi",
+  "cover.news_date": "Berita: 16 Des 2026",
+  "cover.place": "Borobudur, Jawa Tengah",
+  "cover.topic": "Lampu candi",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca tentang jam malam Borobudur",
+  "quest.2.desc": "Gunakan P = V × I",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Lampu pada listrik 220 V yang menarik 5 A memakai 1100 W, sepuluh kali lampu yang menarik 0,5 A.",
+  "story.title": "Kunjungan malam ke Borobudur",
+  "story.lead": "Candi Borobudur memperpanjang jam kunjungan hingga pukul 21.00 waktu setempat (UTC+7) selama libur akhir tahun [1].",
+  "story.image_caption": "Ilustrasi ELIOS · Lampu candi",
+  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "stat.1.value": "87.600",
+  "stat.2.value": "21.00",
+  "stat.3.value": "25 Des",
+  "stat.1.label": "kunjungan wisatawan yang ditargetkan saat libur",
+  "stat.2.label": "jam tutup baru, waktu setempat",
+  "stat.3.label": "malam pertama program",
+  "story.body_1": "Program ini berlangsung 25 Desember 2026 hingga 3 Januari 2027, dan pengelola menargetkan 87.600 kunjungan wisatawan ke candi selama masa libur [1].",
+  "story.body_2": "Setelah senja, pengunjung bisa melihat relief candi lewat perpaduan instalasi cahaya dan pertunjukan seni [1]. Setiap lampu itu mengubah energi listrik menjadi cahaya, dan masing-masing memakai daya tertentu.",
+  "timeline.1.date": "16 Des",
+  "timeline.2.date": "25 Des",
+  "timeline.3.date": "3 Jan",
+  "timeline.1.text": "Jam malam diumumkan untuk masa libur [1].",
+  "timeline.2.text": "Kunjungan malam hingga pukul 21.00 dimulai [1].",
+  "timeline.3.text": "Malam terakhir program libur [1].",
+  "physics.title": "Berapa daya yang dipakai lampu?",
+  "physics.body_1": "Daya listrik adalah seberapa cepat energi listrik dipakai. Besarnya tegangan dikali arus, P = V × I, diukur dalam watt [2].",
+  "physics.body_2": "Rumah dan gedung di Indonesia memakai listrik 220 V. Lampu yang menarik arus lebih besar memakai daya lebih besar. Lampu LED memberi cahaya sama dengan arus lebih kecil, jadi hemat energi.",
+  "physics.equation": "P = V × I",
+  "physics.equation_name": "Daya listrik",
+  "legend.1.symbol": "P",
+  "legend.1.meaning": "daya listrik",
+  "legend.1.unit": "watt (W)",
+  "legend.2.symbol": "V",
+  "legend.2.meaning": "tegangan",
+  "legend.2.unit": "volt (V)",
+  "legend.3.symbol": "I",
+  "legend.3.meaning": "arus",
+  "legend.3.unit": "ampere (A)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Contoh lampu pada listrik 220 V yang menarik 0,5, 2 dan 5 A. Bukan lampu asli Borobudur.",
+  "example.step_1": "V = 220 V, I = 2 A",
+  "example.step_2": "P = 220 × 2",
+  "example.step_3": "P = 440 W",
+  "example.result": "P = 440 W",
+  "table.h1": "Tegangan V (V)",
+  "table.h2": "Arus I (A)",
+  "table.h3": "Daya P (W)",
+  "table.r1c1": "220",
+  "table.r1c2": "0,5",
+  "table.r1c3": "110",
+  "table.r2c1": "220",
+  "table.r2c2": "2",
+  "table.r2c3": "440",
+  "table.r3c1": "220",
+  "table.r3c2": "5",
+  "table.r3c3": "1100",
+  "table.note": "Tegangan sama, arus sepuluh kali, daya sepuluh kali.",
+  "graph.title": "Daya tiga lampu pada 220 V",
+  "graph.1.label": "0,5 A",
+  "graph.2.label": "2 A",
+  "graph.3.label": "5 A",
+  "graph.1.value": "110 W",
+  "graph.2.value": "440 W",
+  "graph.3.value": "1100 W",
+  "graph.note": "Pada listrik yang sama, daya naik sebanding arus.",
+  "physics.tip": "1 kW = 1000 W. Satu watt adalah satu joule energi setiap detik.",
+  "mission.title": "Misi lampu malam",
+  "quiz.answer_key": "Kunci: 1C · 2D · 3A",
+  "quiz.1.question": "Rumus manakah yang memberi daya listrik?",
+  "quiz.1.a": "P = V ÷ I",
+  "quiz.1.b": "P = V + I",
+  "quiz.1.c": "P = V × I",
+  "quiz.1.d": "P = I ÷ V",
+  "quiz.2.question": "Lampu pada listrik 220 V menarik 2 A. Berapa dayanya?",
+  "quiz.2.a": "110 W",
+  "quiz.2.b": "222 W",
+  "quiz.2.c": "4,4 W",
+  "quiz.2.d": "440 W",
+  "quiz.3.question": "Sampai pukul berapa Borobudur buka selama libur?",
+  "quiz.3.a": "21.00",
+  "quiz.3.b": "18.00",
+  "quiz.3.c": "Tengah malam",
+  "quiz.3.d": "17.00",
+  "lab.title": "Lab label daya",
+  "lab.step_1": "Bersama orang dewasa, cari label pengisi daya HP, kipas atau lampu di rumah.",
+  "lab.step_2": "Catat tegangan (V) dan arus (A) dari label itu.",
+  "lab.step_3": "Hitung P = V × I dan bandingkan dengan angka watt di label, jika ada.",
+  "lab.question": "Alat apa di rumah yang memakai daya paling besar, dan bagaimana kamu tahu?",
+  "badge.name": "Penjaga Lampu",
+  "badge.text": "Kamu menghitung daya yang dipakai lampu.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Daya",
+  "glossary.1.def": "Seberapa cepat energi dipakai, dalam watt (joule per sekon).",
+  "glossary.2.term": "Arus",
+  "glossary.2.def": "Aliran muatan listrik melalui kabel, dalam ampere.",
+  "glossary.3.term": "Relief",
+  "glossary.3.def": "Gambar yang dipahat pada batu sehingga menonjol dari dinding.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Borobudur Temple extends night hours for year-end holidays, 16 Des 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 20.4 Electric Power and Energy (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-16"
+}

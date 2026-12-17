@@ -1,0 +1,37 @@
+[
+  {
+    "item": "story, stats, timeline",
+    "claim": "Night hours until 9 p.m. from 25 Dec 2026 to 3 Jan 2027; lighting installations and performances; 87,600 visits targeted",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page, published 16 Dec 2026."
+  },
+  {
+    "item": "physics",
+    "claim": "P = V × I, in watts",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the OpenStax page."
+  },
+  {
+    "item": "physics.body_2",
+    "claim": "Indonesian supply is 220 V; more current means more power; LEDs give the same light with less current",
+    "source": "general physics",
+    "pass": true,
+    "note": "No figures beyond the 220 V example input."
+  },
+  {
+    "item": "example, table, graph, fun fact",
+    "claim": "V = 220 V; I = 0.5, 2, 5 A give 110, 440, 1100 W",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Example values stated in physics.assumptions as not Borobudur's real lights."
+  },
+  {
+    "item": "images",
+    "claim": "No photos",
+    "source": "none",
+    "pass": true,
+    "note": "Both image slots are empty, so the PDF shows the ELIOS formula cover and illustration."
+  }
+]

@@ -1,0 +1,264 @@
+{
+  "_example": false,
+  "_issue": "20",
+  "_slug": "borobudur-night-lighting-electric-power",
+  "_theme": "energy",
+  "_formula": "electric-power",
+  "_keywords": [
+    "borobudur",
+    "temple",
+    "night",
+    "lighting",
+    "electric",
+    "power",
+    "current",
+    "voltage"
+  ],
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesia's Borobudur Temple extends night hours for year-end holidays",
+      "short": "Borobudur Temple extends night hours for year-end holidays",
+      "date": "2026-12-16",
+      "url": "https://en.antaranews.com/news/450356/indonesias-borobudur-temple-extends-night-hours-for-year-end-holidays",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "20.4 Electric Power and Energy",
+      "short": "20.4 Electric Power and Energy",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 110,
+  "_graph.2.raw": 440,
+  "_graph.3.raw": 1100,
+  "_answers": {
+    "1": "c",
+    "2": "d",
+    "3": "a"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Electric power is voltage times current, P = V × I.",
+      "wrong": {
+        "a": "Dividing gives the wrong unit.",
+        "b": "You cannot add a voltage and a current.",
+        "d": "I ÷ V is upside down and still divides."
+      }
+    },
+    "2": {
+      "why": "220 × 2 = 440 W.",
+      "wrong": {
+        "a": "110 comes from dividing by 2.",
+        "b": "222 adds the numbers.",
+        "c": "4.4 W is a hundred times too small."
+      }
+    },
+    "3": {
+      "why": "Visiting hours are extended until 9 p.m. local time.",
+      "wrong": {
+        "b": "6 p.m. is too early.",
+        "c": "Midnight is not the new time.",
+        "d": "5 p.m. is too early."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What is the unit of electric power?",
+      "options": [
+        "watt",
+        "volt",
+        "ampere",
+        "ohm"
+      ],
+      "answer": 0,
+      "explanation": "Power is measured in watts."
+    },
+    {
+      "question": "A fan on 220 V draws 0.25 A. What is P?",
+      "options": [
+        "55 W",
+        "880 W",
+        "220.25 W",
+        "5.5 W"
+      ],
+      "answer": 0,
+      "explanation": "220 × 0.25 = 55 W."
+    },
+    {
+      "question": "How many watts are in 1.1 kW?",
+      "options": [
+        "1100 W",
+        "110 W",
+        "11 W",
+        "11000 W"
+      ],
+      "answer": 0,
+      "explanation": "1 kW is 1000 W, so 1.1 kW is 1100 W."
+    },
+    {
+      "question": "How many tourist visits does Borobudur's operator target over the holidays?",
+      "options": [
+        "87,600",
+        "8,760",
+        "876",
+        "876,000"
+      ],
+      "answer": 0,
+      "explanation": "The operator is targeting 87,600 tourist visits."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "the voltage and current read from a label",
+      "P = V × I worked out in watts",
+      "a comparison with the label's own watt figure, if it has one"
+    ],
+    "safety": [
+      "unplug the device before reading its label",
+      "never open a charger or touch bare wires"
+    ],
+    "pass_if": "The student shows V, I and P with units for at least one device."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#20 · 16 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 20 · Temple lighting",
+  "cover.title": "Borobudur by night",
+  "cover.subtitle": "Borobudur Temple will stay open into the evening over the year-end holidays [1]. Learn how much electric power its lights use [2].",
+  "cover.image_caption": "ELIOS illustration · Temple lighting",
+  "cover.news_date": "News: 16 Dec 2026",
+  "cover.place": "Borobudur, Java",
+  "cover.topic": "Temple lighting",
+  "cover.subject": "Physics · Energy",
+  "quest.1.desc": "Read about Borobudur's night hours",
+  "quest.2.desc": "Use P = V × I",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "A lamp on a 220 V supply that draws 5 A uses 1100 W, ten times a lamp drawing 0.5 A.",
+  "story.title": "Evening visits to Borobudur",
+  "story.lead": "Borobudur Temple will extend its visiting hours until 9 p.m. local time (UTC+7) during the year-end holiday season [1].",
+  "story.image_caption": "ELIOS illustration · Temple lighting",
+  "story.image_credit": "ELIOS Guides illustration",
+  "stat.1.value": "87,600",
+  "stat.2.value": "9 p.m.",
+  "stat.3.value": "25 Dec",
+  "stat.1.label": "tourist visits targeted over the holidays",
+  "stat.2.label": "new closing time, local time",
+  "stat.3.label": "first evening of the program",
+  "story.body_1": "The program runs from December 25, 2026, to January 3, 2027, and the operator is targeting 87,600 tourist visits to the temple over the holiday period [1].",
+  "story.body_2": "After dusk, visitors will see the temple's reliefs through a combination of lighting installations and artistic performances [1]. Every one of those lights turns electric energy into light, and each uses a certain amount of power.",
+  "timeline.1.date": "16 Dec",
+  "timeline.2.date": "25 Dec",
+  "timeline.3.date": "3 Jan",
+  "timeline.1.text": "Night hours announced for the holidays [1].",
+  "timeline.2.text": "Evening visits until 9 p.m. begin [1].",
+  "timeline.3.text": "Last evening of the holiday program [1].",
+  "physics.title": "How much power do the lights use?",
+  "physics.body_1": "Electric power is how fast electrical energy is used. It equals the voltage times the current, P = V × I, measured in watts [2].",
+  "physics.body_2": "Indonesian homes and buildings use a 220 V supply. A lamp that draws more current uses more power. LED lamps give the same light with less current, so they save energy.",
+  "physics.equation": "P = V × I",
+  "physics.equation_name": "Electric power",
+  "legend.1.symbol": "P",
+  "legend.1.meaning": "electric power",
+  "legend.1.unit": "watt (W)",
+  "legend.2.symbol": "V",
+  "legend.2.meaning": "voltage",
+  "legend.2.unit": "volt (V)",
+  "legend.3.symbol": "I",
+  "legend.3.meaning": "current",
+  "legend.3.unit": "ampere (A)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Example lamps on a 220 V supply drawing 0.5, 2 and 5 A. Not Borobudur's real lights.",
+  "example.step_1": "V = 220 V, I = 2 A",
+  "example.step_2": "P = 220 × 2",
+  "example.step_3": "P = 440 W",
+  "example.result": "P = 440 W",
+  "table.h1": "Voltage V (V)",
+  "table.h2": "Current I (A)",
+  "table.h3": "Power P (W)",
+  "table.r1c1": "220",
+  "table.r1c2": "0.5",
+  "table.r1c3": "110",
+  "table.r2c1": "220",
+  "table.r2c2": "2",
+  "table.r2c3": "440",
+  "table.r3c1": "220",
+  "table.r3c2": "5",
+  "table.r3c3": "1100",
+  "table.note": "Same voltage, ten times the current, ten times the power.",
+  "graph.title": "Power of three lamps on 220 V",
+  "graph.1.label": "0.5 A",
+  "graph.2.label": "2 A",
+  "graph.3.label": "5 A",
+  "graph.1.value": "110 W",
+  "graph.2.value": "440 W",
+  "graph.3.value": "1100 W",
+  "graph.note": "On the same supply, power grows in step with current.",
+  "physics.tip": "1 kW is 1000 W. A watt is one joule of energy every second.",
+  "mission.title": "Night lights mission",
+  "quiz.answer_key": "Answer key: 1C · 2D · 3A",
+  "quiz.1.question": "Which formula gives electric power?",
+  "quiz.1.a": "P = V ÷ I",
+  "quiz.1.b": "P = V + I",
+  "quiz.1.c": "P = V × I",
+  "quiz.1.d": "P = I ÷ V",
+  "quiz.2.question": "A lamp on a 220 V supply draws 2 A. What power does it use?",
+  "quiz.2.a": "110 W",
+  "quiz.2.b": "222 W",
+  "quiz.2.c": "4.4 W",
+  "quiz.2.d": "440 W",
+  "quiz.3.question": "Until what time will Borobudur stay open over the holidays?",
+  "quiz.3.a": "9 p.m.",
+  "quiz.3.b": "6 p.m.",
+  "quiz.3.c": "Midnight",
+  "quiz.3.d": "5 p.m.",
+  "lab.title": "Power label lab",
+  "lab.step_1": "With an adult, find the label on a phone charger, fan or lamp at home.",
+  "lab.step_2": "Write down its voltage (V) and current (A) from the label.",
+  "lab.step_3": "Work out P = V × I and compare it with any watt figure on the label.",
+  "lab.question": "Which device at home uses the most power, and how do you know?",
+  "badge.name": "Light Keeper",
+  "badge.text": "You worked out the power a lamp uses.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Power",
+  "glossary.1.def": "How fast energy is used, in watts (joules per second).",
+  "glossary.2.term": "Current",
+  "glossary.2.def": "The flow of electric charge through a wire, in amperes.",
+  "glossary.3.term": "Relief",
+  "glossary.3.def": "A picture carved into stone so it stands out from the wall.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, Borobudur Temple extends night hours for year-end holidays, 16 Dec 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 20.4 Electric Power and Energy (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: ELIOS illustrations, no news photos.",
+  "_date": "2026-12-16"
+}
