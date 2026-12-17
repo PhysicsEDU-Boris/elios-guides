@@ -1,0 +1,262 @@
+{
+  "_example": false,
+  "_issue": "25",
+  "_slug": "indonesia-fuel-subsidy-fuel-energy",
+  "_theme": "energy",
+  "_formula": "fuel-energy",
+  "_keywords": [
+    "subsidy",
+    "subsidies",
+    "fuel",
+    "gasoline",
+    "energy",
+    "combustion"
+  ],
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesian government rules out higher energy subsidies for 2026",
+      "short": "Govt rules out higher energy subsidies for 2026",
+      "date": "2026-12-04",
+      "url": "https://en.antaranews.com/news/447427/indonesian-government-rules-out-higher-energy-subsidies-for-2026",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "Wikipedia",
+      "title": "Gasoline",
+      "short": "Gasoline",
+      "date": "2026",
+      "url": "https://en.wikipedia.org/wiki/Gasoline",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 46.7,
+  "_graph.2.raw": 233.5,
+  "_graph.3.raw": 934,
+  "_answers": {
+    "1": "b",
+    "2": "c",
+    "3": "a"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "The energy is the mass burned times the energy per kilogram, Q = m × q.",
+      "wrong": {
+        "a": "Dividing gives the wrong unit.",
+        "c": "q ÷ m gets smaller as you burn more fuel.",
+        "d": "You cannot add a mass and an energy per kilogram."
+      }
+    },
+    "2": {
+      "why": "5 × 46.7 = 233.5 MJ.",
+      "wrong": {
+        "a": "9.3 comes from dividing 46.7 by 5.",
+        "b": "51.7 adds the numbers.",
+        "d": "0.1 is 5 ÷ 46.7, upside down."
+      }
+    },
+    "3": {
+      "why": "Yuliot Tanjung said the 2026 bill could reach Rp800 trillion.",
+      "wrong": {
+        "b": "Rp80 trillion is ten times too small.",
+        "c": "Rp8 trillion is far too small.",
+        "d": "Rp8,000 trillion is ten times too big."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What is the unit of q?",
+      "options": [
+        "MJ/kg",
+        "kg",
+        "MJ",
+        "kg/MJ"
+      ],
+      "answer": 0,
+      "explanation": "q is energy per kilogram, so MJ/kg."
+    },
+    {
+      "question": "How much energy is in 2 kg of gasoline (q = 46.7 MJ/kg)?",
+      "options": [
+        "93.4 MJ",
+        "23.4 MJ",
+        "48.7 MJ",
+        "46.7 MJ"
+      ],
+      "answer": 0,
+      "explanation": "2 × 46.7 = 93.4 MJ."
+    },
+    {
+      "question": "How many joules are in 1 MJ?",
+      "options": [
+        "1,000,000 J",
+        "1,000 J",
+        "100 J",
+        "10 J"
+      ],
+      "answer": 0,
+      "explanation": "Mega means one million."
+    },
+    {
+      "question": "What was the first 2026 energy subsidy allocation?",
+      "options": [
+        "Rp338 trillion",
+        "Rp33 trillion",
+        "Rp3 trillion",
+        "Rp3,380 trillion"
+      ],
+      "answer": 0,
+      "explanation": "The State Budget first set Rp338 trillion, later raised to Rp500 trillion."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "the candle's mass before and after burning",
+      "the mass of wax burned in kilograms",
+      "Q = m × q worked out with q = 42 MJ/kg"
+    ],
+    "safety": [
+      "an adult stays with the flame",
+      "burn the candle on a plate away from paper and curtains"
+    ],
+    "pass_if": "The student shows both masses, the burned mass and the energy, with units."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#25 · 05 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 25 · Fuel energy",
+  "cover.title": "Indonesia's fuel subsidy bill",
+  "cover.subtitle": "Indonesia will not raise energy subsidies this year [1]. Learn how much energy each kilogram of fuel holds [2].",
+  "cover.image_caption": "ELIOS illustration · Fuel energy",
+  "cover.news_date": "News: 4 Dec 2026",
+  "cover.place": "Indonesia",
+  "cover.topic": "Fuel energy",
+  "cover.subject": "Physics · Energy",
+  "quest.1.desc": "Read about Indonesia's energy subsidies",
+  "quest.2.desc": "Use Q = m × q",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "One kilogram of gasoline holds about 46.7 MJ, so 20 kg holds about 934 MJ.",
+  "story.title": "No bigger energy subsidy this year",
+  "story.lead": "The Indonesian government will not raise energy subsidies for the rest of 2026, Airlangga Hartarto told reporters in Jakarta on Friday [1].",
+  "story.image_caption": "ELIOS illustration · Fuel energy",
+  "story.image_credit": "ELIOS Guides illustration",
+  "stat.1.value": "Rp800T",
+  "stat.2.value": "23–24%",
+  "stat.3.value": "Rp338T",
+  "stat.1.label": "possible 2026 energy subsidy bill",
+  "stat.2.label": "share of the 2026 State Budget that bill would take",
+  "stat.3.label": "first 2026 energy subsidy allocation",
+  "story.body_1": "On Wednesday, Deputy Energy Minister Yuliot Tanjung warned that the 2026 bill could reach Rp800 trillion, or about 23 to 24 percent of the State Budget [1]. The first allocation was Rp338 trillion, later raised to Rp500 trillion [1].",
+  "story.body_2": "Asked about 2027, Airlangga said there would be no increase, as the needs were already in the 2027 State Budget [1]. He spoke after the 14th ministerial meeting of the Council of Palm Oil Producing Countries [1].",
+  "timeline.1.date": "2 Dec",
+  "timeline.2.date": "4 Dec",
+  "timeline.3.date": "2027",
+  "timeline.1.text": "Deputy minister warns of a Rp800 trillion subsidy bill [1].",
+  "timeline.2.text": "No subsidy increase for the rest of 2026 [1].",
+  "timeline.3.text": "Subsidy needs are already in the 2027 budget [1].",
+  "physics.title": "Energy packed in fuel",
+  "physics.body_1": "Fuel stores chemical energy. When it burns, each kilogram releases a fixed amount called q. For gasoline, q is about 46.7 MJ per kilogram [2].",
+  "physics.body_2": "Subsidies keep fuel cheaper, so people may burn more of it. Q = m × q shows how much energy every kilogram gives, and why using less fuel saves energy and money.",
+  "physics.equation": "Q = m × q",
+  "physics.equation_name": "Energy from burning fuel",
+  "legend.1.symbol": "Q",
+  "legend.1.meaning": "energy released",
+  "legend.1.unit": "megajoule (MJ)",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "mass of fuel burned",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "q",
+  "legend.3.meaning": "energy per kilogram of fuel",
+  "legend.3.unit": "MJ/kg",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Uses q = 46.7 MJ/kg for gasoline [2]. Engines turn only part of this energy into motion.",
+  "example.step_1": "m = 5 kg, q = 46.7 MJ/kg",
+  "example.step_2": "Q = 5 × 46.7",
+  "example.step_3": "Q = 233.5 MJ",
+  "example.result": "Q = 233.5 MJ",
+  "table.h1": "Fuel m (kg)",
+  "table.h2": "q (MJ/kg)",
+  "table.h3": "Energy Q (MJ)",
+  "table.r1c1": "1",
+  "table.r1c2": "46.7",
+  "table.r1c3": "46.7",
+  "table.r2c1": "5",
+  "table.r2c2": "46.7",
+  "table.r2c3": "233.5",
+  "table.r3c1": "20",
+  "table.r3c2": "46.7",
+  "table.r3c3": "934",
+  "table.note": "Twenty times the fuel gives twenty times the energy.",
+  "graph.title": "Energy from three amounts of gasoline",
+  "graph.1.label": "1 kg",
+  "graph.2.label": "5 kg",
+  "graph.3.label": "20 kg",
+  "graph.1.value": "46.7 MJ",
+  "graph.2.value": "233.5 MJ",
+  "graph.3.value": "934 MJ",
+  "graph.note": "Energy grows in step with mass: 20 kg holds 20 times the energy of 1 kg.",
+  "physics.tip": "1 MJ is 1,000,000 J. Make sure m is in kilograms when q is in MJ per kilogram.",
+  "mission.title": "Fuel energy mission",
+  "quiz.answer_key": "Answer key: 1B · 2C · 3A",
+  "quiz.1.question": "Which formula gives the energy from burning fuel?",
+  "quiz.1.a": "Q = m ÷ q",
+  "quiz.1.b": "Q = m × q",
+  "quiz.1.c": "Q = q ÷ m",
+  "quiz.1.d": "Q = m + q",
+  "quiz.2.question": "How much energy do 5 kg of gasoline release if q = 46.7 MJ/kg?",
+  "quiz.2.a": "9.3 MJ",
+  "quiz.2.b": "51.7 MJ",
+  "quiz.2.c": "233.5 MJ",
+  "quiz.2.d": "0.1 MJ",
+  "quiz.3.question": "How big could the 2026 energy subsidy bill get, says the deputy minister?",
+  "quiz.3.a": "Rp800 trillion",
+  "quiz.3.b": "Rp80 trillion",
+  "quiz.3.c": "Rp8 trillion",
+  "quiz.3.d": "Rp8,000 trillion",
+  "lab.title": "Candle mass lab",
+  "lab.step_1": "Weigh a tea-light candle on a kitchen scale and write down its mass.",
+  "lab.step_2": "With an adult, burn it for 30 minutes, blow it out, cool it and weigh it again.",
+  "lab.step_3": "Use Q = m × q with q = 42 MJ/kg for wax to find the energy released.",
+  "lab.question": "How many joules did the candle give out each second?",
+  "badge.name": "Fuel Counter",
+  "badge.text": "You worked out the energy stored in fuel.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Subsidy",
+  "glossary.1.def": "Money the government pays so that a price stays lower.",
+  "glossary.2.term": "Heat of combustion",
+  "glossary.2.def": "Energy released when 1 kg of a fuel burns, in MJ/kg.",
+  "glossary.3.term": "State Budget",
+  "glossary.3.def": "The government's yearly plan for money coming in and going out.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, Govt rules out higher energy subsidies for 2026, 4 Dec 2026",
+  "source.2": "[2] Wikipedia, Gasoline, 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: ELIOS illustrations, no news photos.",
+  "_date": "2026-12-05"
+}

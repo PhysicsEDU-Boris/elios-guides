@@ -1,0 +1,37 @@
+[
+  {
+    "item": "story, stats, timeline",
+    "claim": "No energy subsidy increase for the rest of 2026 or in 2027; Rp800 trillion possible bill, 23–24 percent of the State Budget; Rp338 trillion allocation raised to Rp500 trillion; Yuliot Tanjung on Wednesday; 14th CPOPC ministerial meeting",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page, published 4 Dec 2026."
+  },
+  {
+    "item": "physics",
+    "claim": "Gasoline releases about 46.7 MJ/kg when burned",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the Wikipedia Gasoline page."
+  },
+  {
+    "item": "physics.body_2",
+    "claim": "Cheaper fuel may mean more fuel burned; less fuel saves energy and money",
+    "source": "general reasoning",
+    "pass": true,
+    "note": "No figures."
+  },
+  {
+    "item": "example, table, graph, fun fact",
+    "claim": "q = 46.7 MJ/kg; m = 1, 5, 20 kg give 46.7, 233.5, 934 MJ",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Worked from the sourced q."
+  },
+  {
+    "item": "images",
+    "claim": "No photos",
+    "source": "none",
+    "pass": true,
+    "note": "Both image slots are empty, so the PDF shows the ELIOS formula cover and illustration."
+  }
+]
