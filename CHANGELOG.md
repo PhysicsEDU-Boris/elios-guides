@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — 17 December 2026 (take repeated guides off the site)
+
+- `unpublished.txt` lists guides taken off the site; `publish.yml` runs when it changes, removes those dates from the `published` manifest and archive with `scripts/unpublish.py`, redeploys Pages, and refuses to republish them.
+- Nine guides that repeat an earlier guide's subject are listed there (Nov 12, Nov 21, Nov 24, Nov 25, Nov 29, Dec 9, Dec 10, Dec 13, Dec 16). The first guide on each subject stays.
+
 ## Unreleased — 17 December 2026 (new formulas, no repeated topics)
 
 - `schema/formulas.json`: 10 new core formulas (momentum, impulse, weight, moment, mechanical power, flow rate, river discharge, rainfall volume, concentration, fuel energy), 56 in all, so the 30-guide no-repeat window has room.

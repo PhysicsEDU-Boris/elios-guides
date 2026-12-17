@@ -3,6 +3,7 @@ name: publish
 # A guide goes live only when its pull request is merged into main. This runs on that merge (or by hand
 # for one date), renders both PDFs and covers from main's files, validates again, adds the public files
 # to the `published` archive and deploys GitHub Pages. Pushing to a guide/<date> branch publishes nothing.
+# A date listed in unpublished.txt is taken off the site the same way: merge the change to that file.
 on:
   push:
     branches: [main]
@@ -11,6 +12,7 @@ on:
       - "issues/*/id.json"
       - "issues/*/calc.py"
       - "issues/*/check.json"
+      - "unpublished.txt"
   workflow_dispatch:
     inputs:
       date:
@@ -55,23 +57,30 @@ jobs:
             fi
             DATES=$(git diff --name-only "$BEFORE" HEAD -- issues | sed -nE 's#^issues/([0-9]{4}-[0-9]{2}-[0-9]{2})/.*#\1#p' | sort -u)
           fi
+          # unpublished.txt lists guides taken off the site; they are removed and never republished.
+          GONE=$(sed -nE 's/^([0-9]{4}-[0-9]{2}-[0-9]{2})([[:space:]].*)?$/\1/p' unpublished.txt 2>/dev/null | sort -u | tr '\n' ' ')
           KEEP=""
           for d in $DATES; do
             [[ "$d" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "::error::bad date '$d'"; exit 1; }
-            if [ -f "issues/$d/en.json" ]; then KEEP="$KEEP $d"; else echo "issues/$d has no en.json on main; skipped"; fi
+            if [[ " $GONE " == *" $d "* ]]; then echo "issues/$d is in unpublished.txt; not published"
+            elif [ -f "issues/$d/en.json" ]; then KEEP="$KEEP $d"
+            else echo "issues/$d has no en.json on main; skipped"; fi
           done
           KEEP="${KEEP# }"
+          GONE="${GONE% }"
           if [ -z "$KEEP" ]; then echo "No issue to publish."; fi
           echo "dates=$KEEP" >> "$GITHUB_OUTPUT"
+          echo "gone=$GONE" >> "$GITHUB_OUTPUT"
+          if [ -n "$KEEP$GONE" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
 
       - uses: actions/checkout@v4
-        if: steps.dates.outputs.dates != ''
+        if: steps.dates.outputs.changed == 'true'
         with:
           ref: published
           path: site
 
       - uses: actions/setup-python@v5
-        if: steps.dates.outputs.dates != ''
+        if: steps.dates.outputs.changed == 'true'
         with:
           python-version: "3.12"
           cache: pip
@@ -79,6 +88,13 @@ jobs:
         run: |
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
+
+      - name: Take deleted issues off the site
+        if: steps.dates.outputs.gone != ''
+        env:
+          GONE: ${{ steps.dates.outputs.gone }}
+        run: |
+          python scripts/unpublish.py site $GONE >> "$GITHUB_STEP_SUMMARY"
 
       - name: Compute, fetch photos, render and validate each issue
         if: steps.dates.outputs.dates != ''
@@ -96,27 +112,31 @@ jobs:
           done
 
       - name: Save published archive
-        if: steps.dates.outputs.dates != ''
+        if: steps.dates.outputs.changed == 'true'
         env:
           DATES: ${{ steps.dates.outputs.dates }}
+          GONE: ${{ steps.dates.outputs.gone }}
         working-directory: site
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add manifest.json .nojekyll
           for d in $DATES; do git add "issues/$d"; done
-          git diff --cached --quiet || git commit -m "publish: issue $DATES"
+          for d in $GONE; do git add -A -- "issues/$d"; done
+          MSG="publish: issue $DATES"
+          [ -z "$GONE" ] || MSG="${DATES:+$MSG; }unpublish: issue $GONE"
+          git diff --cached --quiet || git commit -m "$MSG"
           git push origin HEAD:published
 
       - uses: actions/configure-pages@v5
-        if: steps.dates.outputs.dates != ''
+        if: steps.dates.outputs.changed == 'true'
       - uses: actions/upload-pages-artifact@v3
-        if: steps.dates.outputs.dates != ''
+        if: steps.dates.outputs.changed == 'true'
         with:
           path: site
       - name: Deploy
         id: deployment
-        if: steps.dates.outputs.dates != ''
+        if: steps.dates.outputs.changed == 'true'
         # Pages sometimes cannot find the artifact that was uploaded seconds earlier
         # ("Fetching artifact metadata failed"); the error itself says to re-run later, so try once more.
         continue-on-error: true

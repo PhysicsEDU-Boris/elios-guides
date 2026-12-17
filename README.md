@@ -15,6 +15,9 @@ real environmental news event, for students aged 12–15. The ELIOS app reads
 A guide goes live only when its pull request is merged into `main`; pushing a `guide/<date>` branch publishes nothing. The `published` branch keeps public issue
 files and the newest 365 catalogue entries. Old files remain available for saved links.
 Research reads this published catalogue so issue numbers and recent-topic checks remain current.
+
+To take a guide off the site, add its date to [`unpublished.txt`](unpublished.txt) and merge that change: `publish.yml`
+removes the date from the `published` manifest and archive, redeploys Pages, and never republishes that date.
 Failed content checks, source checks or exports leave the previous live issue available.
 A corrected export changes its asset revision, so the app downloads the new PDF while retaining
 reading progress for that date. Schedule times are targets, not guaranteed delivery times.
