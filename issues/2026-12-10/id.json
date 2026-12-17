@@ -1,0 +1,304 @@
+{
+  "_example": false,
+  "_issue": "27",
+  "_slug": "three-axle-truck-weight-limits",
+  "_theme": "energy",
+  "_formula": "weight",
+  "_keywords": [
+    "axle",
+    "axles",
+    "truck",
+    "trucks",
+    "weight",
+    "vehicles",
+    "mass",
+    "gravity"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Gov't restricts three-axle vehicles during Christmas, New Year period",
+      "short": "Gov't restricts three-axle vehicles during Christmas, New Year",
+      "date": "2026-12-08",
+      "url": "https://en.antaranews.com/news/448539/govt-restricts-three-axle-vehicles-during-christmas-new-year-period",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "4.3 Newton's Second Law of Motion: Concept of a System",
+      "short": "4.3 Newton's Second Law of Motion",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/4-3-newtons-second-law-of-motion-concept-of-a-system",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 78.4,
+  "_graph.2.raw": 156.8,
+  "_graph.3.raw": 235.2,
+  "_answers": {
+    "1": "a",
+    "2": "d",
+    "3": "b"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Berat adalah massa dikali tarikan gravitasi, W = m × g.",
+      "wrong": {
+        "b": "Membagi dengan g memberi satuan yang salah.",
+        "c": "g ÷ m makin kecil untuk truk yang lebih berat.",
+        "d": "Massa dan g tidak bisa dijumlah."
+      }
+    },
+    "2": {
+      "why": "16.000 × 9,8 = 156.800 N.",
+      "wrong": {
+        "a": "1.633 berasal dari membagi dengan 9,8.",
+        "b": "16.010 adalah hasil menjumlah.",
+        "c": "9.800 adalah berat 1.000 kg, bukan 16.000 kg."
+      }
+    },
+    "3": {
+      "why": "Pembatasan hanya berlaku untuk kendaraan bersumbu tiga atau lebih.",
+      "wrong": {
+        "a": "Sepeda motor tidak termasuk.",
+        "c": "Mobil pribadi tidak termasuk.",
+        "d": "Bus kota tidak disebut."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa satuan berat?",
+      "options": [
+        "newton",
+        "kilogram",
+        "meter",
+        "sekon"
+      ],
+      "answer": 0,
+      "explanation": "Berat adalah gaya, jadi diukur dalam newton."
+    },
+    {
+      "question": "Berapa berat 10 kg jika g = 9,8 m/s²?",
+      "options": [
+        "98 N",
+        "0,98 N",
+        "19,8 N",
+        "10 N"
+      ],
+      "answer": 0,
+      "explanation": "10 × 9,8 = 98 N."
+    },
+    {
+      "question": "Berapa kilogram dalam 8 ton?",
+      "options": [
+        "8000 kg",
+        "800 kg",
+        "80 kg",
+        "80000 kg"
+      ],
+      "answer": 0,
+      "explanation": "1 ton = 1000 kg."
+    },
+    {
+      "question": "Berapa persen kendaraan sasaran yang sudah diuji petik per 6 Desember?",
+      "options": [
+        "28 persen",
+        "8 persen",
+        "48 persen",
+        "82 persen"
+      ],
+      "answer": 0,
+      "explanation": "Uji petik sudah mencakup 28 persen kendaraan sasaran."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "massa tas yang terbaca di timbangan",
+      "W = m × 9,8 dihitung dalam newton",
+      "berat kedua setelah ditambah dua buku"
+    ],
+    "safety": [
+      "angkat tas dengan lutut ditekuk",
+      "jauhkan kait timbangan dari wajah"
+    ],
+    "pass_if": "Siswa menunjukkan dua massa dan dua berat dalam newton serta selisihnya."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#27 · 10 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 27 · Berat truk",
+  "cover.title": "Truk besar dibatasi saat libur",
+  "cover.subtitle": "Indonesia membatasi truk bersumbu tiga atau lebih saat libur akhir tahun [1]. Pelajari cara massa truk menentukan beratnya [2].",
+  "cover.image_caption": "Ilustrasi ELIOS · Berat truk",
+  "cover.news_date": "Berita: 8 Des 2026",
+  "cover.place": "Indonesia",
+  "cover.topic": "Berat truk",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca tentang pembatasan truk saat libur",
+  "quest.2.desc": "Gunakan W = m × g",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Truk bermassa 16.000 kg menekan jalan dengan berat sekitar 156.800 N.",
+  "story.title": "Pembatasan kendaraan berat saat libur",
+  "story.lead": "Pemerintah akan membatasi kendaraan bersumbu tiga atau lebih selama libur Natal 2026 dan Tahun Baru 2027 [1].",
+  "story.image_caption": "Ilustrasi ELIOS · Berat truk",
+  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "stat.1.value": "28%",
+  "stat.2.value": "15,83%",
+  "stat.3.value": "6 Dec",
+  "stat.1.label": "kendaraan sasaran yang sudah diuji petik",
+  "stat.2.label": "kendaraan diperiksa yang memenuhi izin",
+  "stat.3.label": "tanggal hitungan pemeriksaan terbaru",
+  "story.body_1": "Pembatasan hanya berlaku untuk kendaraan bersumbu tiga atau lebih [1]. Hal ini dibahas menjelang Natal 2026 dan Tahun Baru 2027 sebagai bagian dari menjaga keselamatan angkutan 2026/2027 [1].",
+  "story.body_2": "Per pemeriksaan terbaru pada 6 Desember 2026, uji petik (ramp check) sudah mencakup 28 persen kendaraan sasaran [1]. Dari kendaraan yang diperiksa, 15,83 persen memenuhi persyaratan izin operasi [1].",
+  "timeline.1.date": "6 Des",
+  "timeline.2.date": "Natal",
+  "timeline.3.date": "Tahun Baru",
+  "timeline.1.text": "Uji petik mencapai 28 persen kendaraan sasaran [1].",
+  "timeline.2.text": "Pembatasan sumbu tiga berlaku untuk perjalanan Natal 2026 [1].",
+  "timeline.3.text": "Pembatasan berlanjut hingga masa Tahun Baru 2027 [1].",
+  "physics.title": "Seberapa berat truk yang berat?",
+  "physics.body_1": "Berat adalah tarikan gravitasi pada suatu massa. Di dekat Bumi, W = m × g dengan g sekitar 9,8 m/s², dan berat diukur dalam newton [2].",
+  "physics.body_2": "Berat truk bermuatan menekan jalan melalui sumbu-sumbunya. Makin banyak sumbu, beban terbagi ke lebih banyak roda, tetapi berat totalnya tetap sama.",
+  "physics.equation": "W = m × g",
+  "physics.equation_name": "Berat",
+  "legend.1.symbol": "W",
+  "legend.1.meaning": "berat",
+  "legend.1.unit": "newton (N)",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "massa",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "g",
+  "legend.3.meaning": "tarikan gravitasi per kg",
+  "legend.3.unit": "m/s²",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Contoh massa truk 8, 16 dan 24 ton dengan g = 9,8 m/s². Bukan batas resmi.",
+  "example.step_1": "m = 16000 kg, g = 9,8 m/s²",
+  "example.step_2": "W = 16000 × 9,8",
+  "example.step_3": "W = 156800 N",
+  "example.result": "W = 156,8 kN",
+  "table.h1": "Massa m (kg)",
+  "table.h2": "g (m/s²)",
+  "table.h3": "Berat W (kN)",
+  "table.r1c1": "8000",
+  "table.r1c2": "9,8",
+  "table.r1c3": "78,4",
+  "table.r2c1": "16000",
+  "table.r2c2": "9,8",
+  "table.r2c3": "156,8",
+  "table.r3c1": "24000",
+  "table.r3c2": "9,8",
+  "table.r3c3": "235,2",
+  "table.note": "Massa tiga kali lipat, beratnya juga tiga kali.",
+  "graph.title": "Berat tiga massa truk",
+  "graph.1.label": "8 t",
+  "graph.2.label": "16 t",
+  "graph.3.label": "24 t",
+  "graph.1.value": "78,4 kN",
+  "graph.2.value": "156,8 kN",
+  "graph.3.value": "235,2 kN",
+  "graph.note": "Berat naik sebanding massa. 1 kN = 1.000 N.",
+  "physics.tip": "Massa dalam kilogram dan tidak berubah di mana pun. Berat adalah gaya dalam newton dan bergantung pada g.",
+  "mission.title": "Misi berat truk",
+  "quiz.answer_key": "Kunci: 1A · 2D · 3B",
+  "quiz.1.question": "Rumus manakah yang memberi berat?",
+  "quiz.1.a": "W = m × g",
+  "quiz.1.b": "W = m ÷ g",
+  "quiz.1.c": "W = g ÷ m",
+  "quiz.1.d": "W = m + g",
+  "quiz.2.question": "Berapa berat truk 16.000 kg jika g = 9,8 m/s²?",
+  "quiz.2.a": "1.633 N",
+  "quiz.2.b": "16.010 N",
+  "quiz.2.c": "9.800 N",
+  "quiz.2.d": "156.800 N",
+  "quiz.3.question": "Kendaraan apa yang terkena pembatasan saat libur?",
+  "quiz.3.a": "Semua sepeda motor",
+  "quiz.3.b": "Sumbu tiga atau lebih",
+  "quiz.3.c": "Semua mobil pribadi",
+  "quiz.3.d": "Hanya bus kota",
+  "lab.title": "Lab berat tas",
+  "lab.step_1": "Gantung tas sekolah pada timbangan koper dan baca massanya dalam kilogram.",
+  "lab.step_2": "Hitung beratnya dengan W = m × 9,8 dan tulis dalam newton.",
+  "lab.step_3": "Tambah dua buku, ukur lagi dan bandingkan kedua berat.",
+  "lab.question": "Berapa berat yang ditambahkan dua buku itu?",
+  "badge.name": "Pemeriksa Muatan",
+  "badge.text": "Kamu mengubah massa menjadi berat dalam newton.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Sumbu",
+  "glossary.1.def": "Batang yang menghubungkan sepasang roda pada kendaraan.",
+  "glossary.2.term": "Berat",
+  "glossary.2.def": "Tarikan gravitasi pada suatu massa, diukur dalam newton.",
+  "glossary.3.term": "Uji petik",
+  "glossary.3.def": "Pemeriksaan keselamatan kendaraan dan dokumennya di jalan.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Gov't restricts three-axle vehicles during Christmas, New Year, 8 Des 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 4.3 Newton's Second Law of Motion (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-10"
+}

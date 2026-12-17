@@ -1,0 +1,37 @@
+[
+  {
+    "item": "story, stats, timeline",
+    "claim": "Three-or-more-axle restriction over Christmas 2026 and New Year 2027; 28 percent of target vehicles ramp-checked and 15.83 percent of inspected vehicles met permit rules as of 6 Dec 2026",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page, published 8 Dec 2026."
+  },
+  {
+    "item": "physics",
+    "claim": "W = m × g, g about 9.8 m/s², unit newton",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the OpenStax page."
+  },
+  {
+    "item": "physics.body_2",
+    "claim": "More axles share the load among more wheels; the total weight stays the same",
+    "source": "general physics",
+    "pass": true,
+    "note": "Plain reasoning, no figures."
+  },
+  {
+    "item": "example, table, graph, fun fact",
+    "claim": "m = 8000, 16000, 24000 kg give 78.4, 156.8, 235.2 kN",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Example masses stated in physics.assumptions as not official limits."
+  },
+  {
+    "item": "images",
+    "claim": "No photos",
+    "source": "none",
+    "pass": true,
+    "note": "Both image slots are empty, so the PDF shows the ELIOS formula cover and illustration."
+  }
+]
