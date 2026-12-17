@@ -247,6 +247,50 @@ def check_assets(folder, en):
 FORMULAS = {f["id"]: f for f in json.loads((ROOT / "schema" / "formulas.json").read_text(encoding="utf-8"))}
 
 
+# A guide's subject must be new: Boris asked for no repeated topics across the whole archive, not only
+# the last 14 issues. Words are taken from the slug and cover.topic; places, filler and broad physics
+# words don't count. Sharing one subject word (flood, solar, wave...) or three words of any kind with a
+# published guide is a repeat. A remedial guide repeats a concept on purpose and is not checked here.
+TOPIC_FILLER = set("""and the with from into how why what when where fast city cities record strongest global first new
+    big more most best its their your about after over under""".split())
+TOPIC_BROAD = set("""water energy power flow heat potential speed limit risk spread strong extreme heavy land growth
+    generation efficiency electricity quality temperature ocean rain river storm hazard border engine village law
+    force pressure motion level change rate effect system impact science physics""".split())
+TOPIC_PLACES = set("""indonesia indonesian jakarta java jawa bali sumatra sumatera aceh riau jambi lampung bengkulu banten
+    kalimantan borneo sulawesi papua maluku halmahera nusa tenggara bandung surabaya semarang medan makassar
+    yogyakarta north south east west central island islands utah japan china india colombo lanka thailand thai
+    malaysia philippines vietnam singapore australia hawaii hong kong usa america europe africa asia pacific
+    atlantic arctic antarctic guinea brazil coastal""".split())
+
+
+def _stem(word):
+    for suffix in ("ing", "es", "s"):
+        if word.endswith(suffix) and len(word) - len(suffix) >= 4:
+            return word[:-len(suffix)]
+    return word
+
+
+def topic_words(slug, topic, place=""):
+    skip = TOPIC_FILLER | TOPIC_PLACES | {w.lower() for w in re.findall(r"[A-Za-z]+", place or "")}
+    words = re.findall(r"[A-Za-z]+", f"{slug or ''} {topic or ''}".replace("-", " "))
+    return {_stem(w.lower()) for w in words if len(w) >= 4 and w.lower() not in skip}
+
+
+def check_topic_repeat(en, guides):
+    if en.get("_remedial"):
+        return []
+    mine = topic_words(en.get("_slug"), en.get("cover.topic"), en.get("cover.place"))
+    errs = []
+    for g in guides:
+        theirs = topic_words(g.get("slug"), (g.get("topic") or {}).get("en"))
+        shared = mine & theirs
+        subject = shared - {_stem(w) for w in TOPIC_BROAD}
+        if subject or len(shared) >= 3:
+            errs.append(f"topic repeats the guide published on {g.get('date')} ({g.get('slug')}): "
+                        f"shares {', '.join(sorted(subject or shared))}; pick an event with a new subject")
+    return errs
+
+
 def check_formula(docs, guides):
     """The equation comes from schema/formulas.json: same id, text and symbols in both files; no repeats."""
     en = docs["en"]
@@ -351,6 +395,7 @@ def check(folder, manifest_path=ROOT / "manifest.json"):
     others = [g for g in guides if g.get("date") != folder.name]
     errs += check_remedial(docs)
     errs += check_formula(docs, others)
+    errs += check_topic_repeat(en, others)
     errs += repeats.check(en, others)
     return errs
 
