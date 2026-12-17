@@ -1,0 +1,44 @@
+[
+  {
+    "item": "story.body_1, stat.1, stat.2, timeline.1",
+    "claim": "Six rivers incl. Kok, Sai, Mekong; 0.25 mg/L arsenic in Sai River on 6 Nov vs 0.01 mg/L limit (25x); groundwater reached; at least 20,000 households buy water",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the Mongabay page."
+  },
+  {
+    "item": "story.body_2, timeline.2, timeline.3",
+    "claim": "About 200 residents marched in Mae Sai on 22 Nov; 1 Dec ban on exports of four chemicals from 15 districts; six-month moratorium request to China",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the Mongabay page."
+  },
+  {
+    "item": "stat.3, cover.fun_fact",
+    "claim": "About 143 kg of pollution per day from Myanmar, a Thai researchers' estimate",
+    "source": "[1]",
+    "pass": true,
+    "note": "Given as an estimate, as in the source."
+  },
+  {
+    "item": "physics",
+    "claim": "Darcy's law Q = K A dh/L; sand transmits water far better than clay",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the Penn State page. Formula changed from buoyancy, which was used in the last 30 guides; the old draft also invented a 'polluted river' density of 1,025 kg/m3."
+  },
+  {
+    "item": "example, table, graph",
+    "claim": "K = 0.0001 m/s, A = 1 m2, dh = 2 m, L = 10/20/40 m gives 1,728 / 864 / 432 L per day",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Stated as example values in physics.assumptions."
+  },
+  {
+    "item": "images",
+    "claim": "Mine water pollution photos from the UK",
+    "source": "Wikimedia Commons / geograph",
+    "pass": true,
+    "note": "CC BY-SA 2.0, credited. Captions now say they are UK archive photos, not the Thai rivers."
+  }
+]
