@@ -1,0 +1,264 @@
+{
+  "_example": false,
+  "_issue": "31",
+  "_slug": "disaster-alert-roof-turning-force",
+  "_theme": "storm",
+  "_formula": "moment",
+  "_keywords": [
+    "disaster",
+    "alert",
+    "roof",
+    "torque",
+    "turning",
+    "force",
+    "pivot",
+    "provinces"
+  ],
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Four provinces declare disaster alert ahead of year-end holidays",
+      "short": "Four provinces declare disaster alert ahead of year-end holidays",
+      "date": "2026-12-14",
+      "url": "https://en.antaranews.com/news/449995/four-provinces-declare-disaster-alert-ahead-of-year-end-holidays",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "9.2 The Second Condition for Equilibrium",
+      "short": "9.2 The Second Condition for Equilibrium",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 150,
+  "_graph.2.raw": 300,
+  "_graph.3.raw": 600,
+  "_answers": {
+    "1": "a",
+    "2": "c",
+    "3": "b"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "A moment is force times distance from the pivot, M = F × d.",
+      "wrong": {
+        "b": "Dividing gives a smaller turn for a longer distance, which is wrong.",
+        "c": "d ÷ F is upside down.",
+        "d": "You cannot add a force and a distance."
+      }
+    },
+    "2": {
+      "why": "300 × 2 = 600 N·m.",
+      "wrong": {
+        "a": "150 comes from dividing by 2.",
+        "b": "302 adds the numbers.",
+        "d": "6000 is ten times too big."
+      }
+    },
+    "3": {
+      "why": "Strong winds struck 70 sub-districts.",
+      "wrong": {
+        "a": "7 is ten times too few.",
+        "c": "17 is not in the story.",
+        "d": "700 is ten times too many."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What is the unit of a moment?",
+      "options": [
+        "N·m",
+        "N",
+        "m",
+        "kg"
+      ],
+      "answer": 0,
+      "explanation": "Force in newtons times distance in metres gives N·m."
+    },
+    {
+      "question": "A 50 N push acts 0.8 m from a hinge. What is M?",
+      "options": [
+        "40 N·m",
+        "62.5 N·m",
+        "50.8 N·m",
+        "4 N·m"
+      ],
+      "answer": 0,
+      "explanation": "50 × 0.8 = 40 N·m."
+    },
+    {
+      "question": "Where should you push a door to open it most easily?",
+      "options": [
+        "Far from the hinges",
+        "Right at the hinges",
+        "Anywhere, it's the same",
+        "On the top edge only"
+      ],
+      "answer": 0,
+      "explanation": "A larger distance from the pivot gives a larger moment."
+    },
+    {
+      "question": "Which disaster made up most of the 12 incidents?",
+      "options": [
+        "Floods",
+        "Earthquakes",
+        "Volcanoes",
+        "Droughts"
+      ],
+      "answer": 0,
+      "explanation": "The incidents were mostly floods."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a push at the handle",
+      "a push near the hinges",
+      "both distances from the hinge measured"
+    ],
+    "safety": [
+      "keep fingers away from the hinge gap",
+      "push slowly so the door does not slam"
+    ],
+    "pass_if": "The student links the easier push to the larger distance from the hinge, so a larger moment."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#31 · 15 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 31 · Turning force",
+  "cover.title": "Alert for the holiday weather",
+  "cover.subtitle": "Four Indonesian provinces are on disaster alert before the holidays [1]. Learn why a roof sheet is easiest to lever up at its edge [2].",
+  "cover.image_caption": "ELIOS illustration · Turning force",
+  "cover.news_date": "News: 14 Dec 2026",
+  "cover.place": "Indonesia",
+  "cover.topic": "Turning force",
+  "cover.subject": "Physics · Storms",
+  "quest.1.desc": "Read about the provinces on alert",
+  "quest.2.desc": "Use M = F × d",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "A 300 N push 2 m from a roof's nails turns it with 600 N·m, four times more than at 0.5 m.",
+  "story.title": "Four provinces on disaster alert",
+  "story.lead": "Four provinces, including Aceh, Riau, West Java and East Java, have declared disaster alert status ahead of the 2026 Christmas and 2027 New Year holidays [1].",
+  "story.image_caption": "ELIOS illustration · Turning force",
+  "story.image_credit": "ELIOS Guides illustration",
+  "stat.1.value": "70",
+  "stat.2.value": "12",
+  "stat.3.value": "2027",
+  "stat.1.label": "sub-districts hit by strong winds",
+  "stat.2.label": "disaster incidents recorded, mostly floods",
+  "stat.3.label": "New Year holiday that the alert runs into",
+  "story.body_1": "Strong winds struck 70 sub-districts in several districts and cities [1]. Officials recorded 12 disaster incidents, mostly floods, on Sunday (Dec 13) and Monday [1].",
+  "story.body_2": "When strong winds get under a roof sheet, they can lever it up and tear it loose. How easily that happens depends on a turning effect called a moment, which grows with distance from the nails that hold the sheet.",
+  "timeline.1.date": "13 Dec",
+  "timeline.2.date": "14 Dec",
+  "timeline.3.date": "Holidays",
+  "timeline.1.text": "Disaster incidents counted from Sunday [1].",
+  "timeline.2.text": "Four provinces on disaster alert [1].",
+  "timeline.3.text": "The alert covers Christmas 2026 and New Year 2027 [1].",
+  "physics.title": "Why roofs lift at the edge",
+  "physics.body_1": "A force can turn an object around a pivot. Its turning effect, the moment or torque, is the force times its distance from the pivot, M = F × d [2].",
+  "physics.body_2": "A roof sheet is pinned by its nails. Wind pushing up on the far edge has a big distance d, so it turns the sheet with a large moment. Extra nails near the edge cut d and help hold it down.",
+  "physics.equation": "M = F × d",
+  "physics.equation_name": "Moment of a force",
+  "legend.1.symbol": "M",
+  "legend.1.meaning": "moment (turning effect)",
+  "legend.1.unit": "N·m",
+  "legend.2.symbol": "F",
+  "legend.2.meaning": "force",
+  "legend.2.unit": "newton (N)",
+  "legend.3.symbol": "d",
+  "legend.3.meaning": "distance from the pivot",
+  "legend.3.unit": "metre (m)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Example: a 300 N upward push at 0.5, 1 and 2 m from the nails. Not measured values.",
+  "example.step_1": "F = 300 N, d = 2 m",
+  "example.step_2": "M = 300 × 2",
+  "example.step_3": "M = 600 N·m",
+  "example.result": "M = 600 N·m",
+  "table.h1": "Force F (N)",
+  "table.h2": "Distance d (m)",
+  "table.h3": "Moment M (N·m)",
+  "table.r1c1": "300",
+  "table.r1c2": "0.5",
+  "table.r1c3": "150",
+  "table.r2c1": "300",
+  "table.r2c2": "1",
+  "table.r2c3": "300",
+  "table.r3c1": "300",
+  "table.r3c2": "2",
+  "table.r3c3": "600",
+  "table.note": "Same push, four times the distance, four times the turn.",
+  "graph.title": "Moment of a 300 N push",
+  "graph.1.label": "0.5 m",
+  "graph.2.label": "1 m",
+  "graph.3.label": "2 m",
+  "graph.1.value": "150 N·m",
+  "graph.2.value": "300 N·m",
+  "graph.3.value": "600 N·m",
+  "graph.note": "Pushing further from the pivot turns the sheet more strongly.",
+  "physics.tip": "Measure d from the pivot (the nail or hinge) straight across to where the force acts.",
+  "mission.title": "Roof turning mission",
+  "quiz.answer_key": "Answer key: 1A · 2C · 3B",
+  "quiz.1.question": "Which formula gives the moment of a force?",
+  "quiz.1.a": "M = F × d",
+  "quiz.1.b": "M = F ÷ d",
+  "quiz.1.c": "M = d ÷ F",
+  "quiz.1.d": "M = F + d",
+  "quiz.2.question": "Wind pushes 300 N on a roof sheet 2 m from its nails. What is the moment?",
+  "quiz.2.a": "150 N·m",
+  "quiz.2.b": "302 N·m",
+  "quiz.2.c": "600 N·m",
+  "quiz.2.d": "6000 N·m",
+  "quiz.3.question": "How many sub-districts were hit by strong winds?",
+  "quiz.3.a": "7",
+  "quiz.3.b": "70",
+  "quiz.3.c": "17",
+  "quiz.3.d": "700",
+  "lab.title": "Door push lab",
+  "lab.step_1": "Push a door open with one finger at the handle, far from the hinges.",
+  "lab.step_2": "Now push with one finger close to the hinges and feel the difference.",
+  "lab.step_3": "Measure both distances from the hinge with a ruler and write them down.",
+  "lab.question": "Why is the door easier to open when you push far from the hinges?",
+  "badge.name": "Lever Master",
+  "badge.text": "You used distance to explain a turning force.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Moment",
+  "glossary.1.def": "The turning effect of a force: force times distance from the pivot.",
+  "glossary.2.term": "Pivot",
+  "glossary.2.def": "The point an object turns around, like a hinge or a nail.",
+  "glossary.3.term": "Disaster alert",
+  "glossary.3.def": "A status that lets an area get ready for and respond to disasters.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, Four provinces declare disaster alert ahead of year-end holidays, 14 Dec 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 9.2 The Second Condition for Equilibrium (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: ELIOS illustrations, no news photos.",
+  "_date": "2026-12-15"
+}

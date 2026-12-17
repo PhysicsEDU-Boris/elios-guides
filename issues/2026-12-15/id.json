@@ -1,0 +1,304 @@
+{
+  "_example": false,
+  "_issue": "31",
+  "_slug": "disaster-alert-roof-turning-force",
+  "_theme": "storm",
+  "_formula": "moment",
+  "_keywords": [
+    "disaster",
+    "alert",
+    "roof",
+    "torque",
+    "turning",
+    "force",
+    "pivot",
+    "provinces"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Four provinces declare disaster alert ahead of year-end holidays",
+      "short": "Four provinces declare disaster alert ahead of year-end holidays",
+      "date": "2026-12-14",
+      "url": "https://en.antaranews.com/news/449995/four-provinces-declare-disaster-alert-ahead-of-year-end-holidays",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "9.2 The Second Condition for Equilibrium",
+      "short": "9.2 The Second Condition for Equilibrium",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 150,
+  "_graph.2.raw": 300,
+  "_graph.3.raw": 600,
+  "_answers": {
+    "1": "a",
+    "2": "c",
+    "3": "b"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Momen adalah gaya dikali jarak dari poros, M = F × d.",
+      "wrong": {
+        "b": "Membagi membuat putaran makin kecil saat jarak makin jauh, ini salah.",
+        "c": "d ÷ F terbalik.",
+        "d": "Gaya dan jarak tidak bisa dijumlah."
+      }
+    },
+    "2": {
+      "why": "300 × 2 = 600 N·m.",
+      "wrong": {
+        "a": "150 berasal dari membagi 2.",
+        "b": "302 adalah hasil menjumlah.",
+        "d": "6000 sepuluh kali terlalu besar."
+      }
+    },
+    "3": {
+      "why": "Angin kencang melanda 70 kecamatan.",
+      "wrong": {
+        "a": "7 sepuluh kali terlalu sedikit.",
+        "c": "17 tidak ada di berita.",
+        "d": "700 sepuluh kali terlalu banyak."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa satuan momen?",
+      "options": [
+        "N·m",
+        "N",
+        "m",
+        "kg"
+      ],
+      "answer": 0,
+      "explanation": "Gaya dalam newton dikali jarak dalam meter memberi N·m."
+    },
+    {
+      "question": "Dorongan 50 N bekerja 0,8 m dari engsel. Berapa M?",
+      "options": [
+        "40 N·m",
+        "62,5 N·m",
+        "50,8 N·m",
+        "4 N·m"
+      ],
+      "answer": 0,
+      "explanation": "50 × 0,8 = 40 N·m."
+    },
+    {
+      "question": "Di mana sebaiknya mendorong pintu agar paling mudah dibuka?",
+      "options": [
+        "Jauh dari engsel",
+        "Tepat di engsel",
+        "Di mana saja sama",
+        "Hanya di tepi atas"
+      ],
+      "answer": 0,
+      "explanation": "Jarak lebih jauh dari poros memberi momen lebih besar."
+    },
+    {
+      "question": "Bencana apa yang paling banyak dari 12 kejadian itu?",
+      "options": [
+        "Banjir",
+        "Gempa bumi",
+        "Gunung meletus",
+        "Kekeringan"
+      ],
+      "answer": 0,
+      "explanation": "Kejadiannya sebagian besar banjir."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "dorongan di gagang pintu",
+      "dorongan di dekat engsel",
+      "kedua jarak dari engsel diukur"
+    ],
+    "safety": [
+      "jauhkan jari dari celah engsel",
+      "dorong perlahan agar pintu tidak terbanting"
+    ],
+    "pass_if": "Siswa mengaitkan dorongan yang lebih ringan dengan jarak lebih jauh dari engsel, jadi momen lebih besar."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#31 · 15 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 31 · Gaya putar",
+  "cover.title": "Siaga cuaca jelang libur",
+  "cover.subtitle": "Empat provinsi menetapkan status siaga bencana menjelang libur [1]. Pelajari mengapa atap seng paling mudah terangkat di tepinya [2].",
+  "cover.image_caption": "Ilustrasi ELIOS · Gaya putar",
+  "cover.news_date": "Berita: 14 Des 2026",
+  "cover.place": "Indonesia",
+  "cover.topic": "Gaya putar",
+  "cover.subject": "Fisika · Badai",
+  "quest.1.desc": "Baca tentang provinsi berstatus siaga",
+  "quest.2.desc": "Gunakan M = F × d",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Dorongan 300 N pada jarak 2 m dari paku atap memutar dengan 600 N·m, empat kali lipat dibanding pada 0,5 m.",
+  "story.title": "Empat provinsi siaga bencana",
+  "story.lead": "Empat provinsi, termasuk Aceh, Riau, Jawa Barat dan Jawa Timur, menetapkan status siaga bencana menjelang libur Natal 2026 dan Tahun Baru 2027 [1].",
+  "story.image_caption": "Ilustrasi ELIOS · Gaya putar",
+  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "stat.1.value": "70",
+  "stat.2.value": "12",
+  "stat.3.value": "2027",
+  "stat.1.label": "kecamatan dilanda angin kencang",
+  "stat.2.label": "kejadian bencana tercatat, sebagian besar banjir",
+  "stat.3.label": "libur Tahun Baru yang tercakup status siaga",
+  "story.body_1": "Angin kencang melanda 70 kecamatan di sejumlah kabupaten dan kota [1]. Petugas mencatat 12 kejadian bencana, sebagian besar banjir, pada Minggu (13/12) dan Senin [1].",
+  "story.body_2": "Saat angin kencang masuk ke bawah lembar atap, ia bisa mengungkit dan merobeknya. Mudah tidaknya hal itu terjadi bergantung pada efek putar yang disebut momen, yang makin besar jika makin jauh dari paku penahan atap.",
+  "timeline.1.date": "13 Des",
+  "timeline.2.date": "14 Des",
+  "timeline.3.date": "Libur",
+  "timeline.1.text": "Kejadian bencana dihitung sejak hari Minggu [1].",
+  "timeline.2.text": "Empat provinsi berstatus siaga bencana [1].",
+  "timeline.3.text": "Status siaga mencakup Natal 2026 dan Tahun Baru 2027 [1].",
+  "physics.title": "Mengapa atap terangkat di tepi",
+  "physics.body_1": "Gaya bisa memutar benda di sekitar poros. Efek putarnya, momen atau torsi, adalah gaya dikali jaraknya dari poros, M = F × d [2].",
+  "physics.body_2": "Lembar atap ditahan paku. Angin yang mendorong tepi jauhnya punya jarak d besar, jadi memutar atap dengan momen besar. Paku tambahan di dekat tepi memperkecil d dan membantu menahannya.",
+  "physics.equation": "M = F × d",
+  "physics.equation_name": "Momen gaya",
+  "legend.1.symbol": "M",
+  "legend.1.meaning": "momen (efek putar)",
+  "legend.1.unit": "N·m",
+  "legend.2.symbol": "F",
+  "legend.2.meaning": "gaya",
+  "legend.2.unit": "newton (N)",
+  "legend.3.symbol": "d",
+  "legend.3.meaning": "jarak dari poros",
+  "legend.3.unit": "meter (m)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Contoh: dorongan 300 N ke atas pada 0,5, 1 dan 2 m dari paku. Bukan hasil ukur.",
+  "example.step_1": "F = 300 N, d = 2 m",
+  "example.step_2": "M = 300 × 2",
+  "example.step_3": "M = 600 N·m",
+  "example.result": "M = 600 N·m",
+  "table.h1": "Gaya F (N)",
+  "table.h2": "Jarak d (m)",
+  "table.h3": "Momen M (N·m)",
+  "table.r1c1": "300",
+  "table.r1c2": "0,5",
+  "table.r1c3": "150",
+  "table.r2c1": "300",
+  "table.r2c2": "1",
+  "table.r2c3": "300",
+  "table.r3c1": "300",
+  "table.r3c2": "2",
+  "table.r3c3": "600",
+  "table.note": "Dorongan sama, jarak empat kali, putaran empat kali.",
+  "graph.title": "Momen dorongan 300 N",
+  "graph.1.label": "0,5 m",
+  "graph.2.label": "1 m",
+  "graph.3.label": "2 m",
+  "graph.1.value": "150 N·m",
+  "graph.2.value": "300 N·m",
+  "graph.3.value": "600 N·m",
+  "graph.note": "Mendorong lebih jauh dari poros memutar atap lebih kuat.",
+  "physics.tip": "Ukur d dari poros (paku atau engsel) lurus ke titik tempat gaya bekerja.",
+  "mission.title": "Misi putaran atap",
+  "quiz.answer_key": "Kunci: 1A · 2C · 3B",
+  "quiz.1.question": "Rumus manakah yang memberi momen gaya?",
+  "quiz.1.a": "M = F × d",
+  "quiz.1.b": "M = F ÷ d",
+  "quiz.1.c": "M = d ÷ F",
+  "quiz.1.d": "M = F + d",
+  "quiz.2.question": "Angin mendorong 300 N pada atap 2 m dari pakunya. Berapa momennya?",
+  "quiz.2.a": "150 N·m",
+  "quiz.2.b": "302 N·m",
+  "quiz.2.c": "600 N·m",
+  "quiz.2.d": "6000 N·m",
+  "quiz.3.question": "Berapa kecamatan yang dilanda angin kencang?",
+  "quiz.3.a": "7",
+  "quiz.3.b": "70",
+  "quiz.3.c": "17",
+  "quiz.3.d": "700",
+  "lab.title": "Lab mendorong pintu",
+  "lab.step_1": "Dorong pintu dengan satu jari di gagangnya, jauh dari engsel.",
+  "lab.step_2": "Sekarang dorong dengan satu jari dekat engsel dan rasakan bedanya.",
+  "lab.step_3": "Ukur kedua jarak dari engsel dengan penggaris dan catat.",
+  "lab.question": "Mengapa pintu lebih mudah dibuka jika didorong jauh dari engsel?",
+  "badge.name": "Ahli Tuas",
+  "badge.text": "Kamu memakai jarak untuk menjelaskan gaya putar.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Momen",
+  "glossary.1.def": "Efek putar gaya: gaya dikali jarak dari poros.",
+  "glossary.2.term": "Poros",
+  "glossary.2.def": "Titik tempat benda berputar, seperti engsel atau paku.",
+  "glossary.3.term": "Siaga bencana",
+  "glossary.3.def": "Status agar daerah bersiap dan siap menanggapi bencana.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Four provinces declare disaster alert ahead of year-end holidays, 14 Des 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 9.2 The Second Condition for Equilibrium (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-15"
+}
