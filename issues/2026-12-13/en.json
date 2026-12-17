@@ -1,0 +1,264 @@
+{
+  "_example": false,
+  "_issue": "19",
+  "_slug": "year-end-holiday-travel-car-momentum",
+  "_theme": "energy",
+  "_formula": "momentum",
+  "_keywords": [
+    "travellers",
+    "travelers",
+    "holiday",
+    "cars",
+    "momentum",
+    "velocity",
+    "mass",
+    "vehicles"
+  ],
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Govt anticipates 127.78 mln travellers for year-end holidays",
+      "short": "Govt anticipates 127.78 mln travellers for year-end holidays",
+      "date": "2026-12-12",
+      "url": "https://en.antaranews.com/news/449675/govt-anticipates-12778-mln-travellers-for-year-end-holidays",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "8.1 Linear Momentum and Force",
+      "short": "8.1 Linear Momentum and Force",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/8-1-linear-momentum-and-force",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 15000,
+  "_graph.2.raw": 30000,
+  "_graph.3.raw": 45000,
+  "_answers": {
+    "1": "d",
+    "2": "b",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Momentum is mass times velocity, p = m × v.",
+      "wrong": {
+        "a": "Dividing gives the wrong unit.",
+        "b": "v ÷ m is upside down.",
+        "c": "You cannot add a mass and a speed."
+      }
+    },
+    "2": {
+      "why": "1500 × 20 = 30000 kg·m/s.",
+      "wrong": {
+        "a": "75 comes from dividing.",
+        "c": "1520 adds the numbers.",
+        "d": "3000 is ten times too small."
+      }
+    },
+    "3": {
+      "why": "Private cars are expected to make up 66.15 percent of trips.",
+      "wrong": {
+        "a": "6.6 percent is ten times too small.",
+        "b": "16 percent is not in the story.",
+        "d": "96 percent is too high."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What is the unit of momentum?",
+      "options": [
+        "kg·m/s",
+        "m/s",
+        "kg",
+        "N"
+      ],
+      "answer": 0,
+      "explanation": "Mass in kg times velocity in m/s gives kg·m/s."
+    },
+    {
+      "question": "A 1000 kg car moves at 15 m/s. What is p?",
+      "options": [
+        "15000 kg·m/s",
+        "1015 kg·m/s",
+        "66.7 kg·m/s",
+        "150 kg·m/s"
+      ],
+      "answer": 0,
+      "explanation": "1000 × 15 = 15000 kg·m/s."
+    },
+    {
+      "question": "If a car's speed doubles, its momentum…",
+      "options": [
+        "doubles",
+        "halves",
+        "stays the same",
+        "becomes four times"
+      ],
+      "answer": 0,
+      "explanation": "p = m × v, so p grows in step with v."
+    },
+    {
+      "question": "On which day is outbound holiday traffic expected to peak?",
+      "options": [
+        "24 December",
+        "18 December",
+        "1 January",
+        "6 January"
+      ],
+      "answer": 0,
+      "explanation": "Outbound traffic is expected to peak on 24 December 2026."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "the cup's slide for the empty can",
+      "the slide for the sand-filled can",
+      "the slide for the full can from higher up"
+    ],
+    "safety": [
+      "keep the ramp on the floor",
+      "sweep up any spilled sand"
+    ],
+    "pass_if": "The student links the longer slides to more mass or more speed, so more momentum."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#19 · 13 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 19 · Car momentum",
+  "cover.title": "127.78 million holiday trips",
+  "cover.subtitle": "Indonesia expects millions of people on the move this Christmas and New Year [1]. Learn why a faster car is harder to stop [2].",
+  "cover.image_caption": "ELIOS illustration · Car momentum",
+  "cover.news_date": "News: 12 Dec 2026",
+  "cover.place": "Indonesia",
+  "cover.topic": "Car momentum",
+  "cover.subject": "Physics · Energy",
+  "quest.1.desc": "Read about year-end holiday travel",
+  "quest.2.desc": "Use p = m × v",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "A 1500 kg car at 30 m/s has 45000 kg·m/s of momentum, three times as much as at 10 m/s.",
+  "story.title": "Millions on the move for the holidays",
+  "story.lead": "The Indonesian government projects 127.78 million people will travel during the Christmas and New Year holidays, with outbound traffic peaking on December 24, 2026, at 20.95 million travellers [1].",
+  "story.image_caption": "ELIOS illustration · Car momentum",
+  "story.image_credit": "ELIOS Guides illustration",
+  "stat.1.value": "127.78M",
+  "stat.2.value": "66.15%",
+  "stat.3.value": "20.95M",
+  "stat.1.label": "people expected to travel",
+  "stat.2.label": "of trips expected by private car",
+  "stat.3.label": "outbound travellers on the peak day, 24 December",
+  "story.body_1": "Return travel is forecast to peak on January 3, 2027, with about 18.97 million people [1]. Private cars are expected to stay the main way to travel, making up 66.15 percent of trips [1].",
+  "story.body_2": "The government has prepared 32,398 buses, 3,878 railway units, 907 sea vessels, 471 ferries and 365 aircraft [1]. A 20-day Integrated Command Post will run from December 18, 2026, to January 6, 2027 [1].",
+  "timeline.1.date": "18 Dec",
+  "timeline.2.date": "24 Dec",
+  "timeline.3.date": "3 Jan",
+  "timeline.1.text": "Integrated Command Post opens for 20 days [1].",
+  "timeline.2.text": "Outbound peak: about 20.95 million travellers [1].",
+  "timeline.3.text": "Return peak: about 18.97 million travellers [1].",
+  "physics.title": "Why speed makes stopping harder",
+  "physics.body_1": "Momentum is mass times velocity, p = m × v [2]. A heavy, fast car has a lot of momentum, and a force must act for some time to bring it to a stop.",
+  "physics.body_2": "Double a car's speed and you double its momentum, so the brakes need twice as long, or twice the force, to stop it. That is why keeping your distance matters on busy holiday roads.",
+  "physics.equation": "p = m × v",
+  "physics.equation_name": "Momentum",
+  "legend.1.symbol": "p",
+  "legend.1.meaning": "momentum",
+  "legend.1.unit": "kg·m/s",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "mass",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "v",
+  "legend.3.meaning": "velocity",
+  "legend.3.unit": "m/s",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Example: a 1500 kg family car at 10, 20 and 30 m/s. Not figures from the news.",
+  "example.step_1": "m = 1500 kg, v = 20 m/s",
+  "example.step_2": "p = 1500 × 20",
+  "example.step_3": "p = 30000 kg·m/s",
+  "example.result": "p = 30000 kg·m/s",
+  "table.h1": "Mass m (kg)",
+  "table.h2": "Speed v (m/s)",
+  "table.h3": "p (kg·m/s)",
+  "table.r1c1": "1500",
+  "table.r1c2": "10",
+  "table.r1c3": "15000",
+  "table.r2c1": "1500",
+  "table.r2c2": "20",
+  "table.r2c3": "30000",
+  "table.r3c1": "1500",
+  "table.r3c2": "30",
+  "table.r3c3": "45000",
+  "table.note": "Same car, three times the speed, three times the momentum.",
+  "graph.title": "Momentum of a 1500 kg car (kg·m/s)",
+  "graph.1.label": "10 m/s",
+  "graph.2.label": "20 m/s",
+  "graph.3.label": "30 m/s",
+  "graph.1.value": "15000",
+  "graph.2.value": "30000",
+  "graph.3.value": "45000",
+  "graph.note": "Momentum grows in step with speed. 30 m/s is 108 km/h.",
+  "physics.tip": "Change km/h to m/s by dividing by 3.6 before you multiply: 72 km/h is 20 m/s.",
+  "mission.title": "Holiday road mission",
+  "quiz.answer_key": "Answer key: 1D · 2B · 3C",
+  "quiz.1.question": "Which formula gives momentum?",
+  "quiz.1.a": "p = m ÷ v",
+  "quiz.1.b": "p = v ÷ m",
+  "quiz.1.c": "p = m + v",
+  "quiz.1.d": "p = m × v",
+  "quiz.2.question": "A 1500 kg car moves at 20 m/s. What is its momentum?",
+  "quiz.2.a": "75 kg·m/s",
+  "quiz.2.b": "30000 kg·m/s",
+  "quiz.2.c": "1520 kg·m/s",
+  "quiz.2.d": "3000 kg·m/s",
+  "quiz.3.question": "What share of holiday trips is expected to be made by private car?",
+  "quiz.3.a": "6.6 percent",
+  "quiz.3.b": "16 percent",
+  "quiz.3.c": "66.15 percent",
+  "quiz.3.d": "96 percent",
+  "lab.title": "Rolling can lab",
+  "lab.step_1": "Roll an empty can down a ramp so it hits a paper cup at the bottom.",
+  "lab.step_2": "Mark how far the cup slides, then fill the can with sand and repeat.",
+  "lab.step_3": "Roll the full can from higher up the ramp and mark the slide again.",
+  "lab.question": "Which roll pushed the cup furthest, and why?",
+  "badge.name": "Safe Driver",
+  "badge.text": "You saw how mass and speed add up to momentum.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Momentum",
+  "glossary.1.def": "Mass times velocity; how hard a moving thing is to stop.",
+  "glossary.2.term": "Velocity",
+  "glossary.2.def": "Speed in a given direction, in metres per second.",
+  "glossary.3.term": "Mudik",
+  "glossary.3.def": "Travelling home to family for the holidays.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, Govt anticipates 127.78 mln travellers for year-end holidays, 12 Dec 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 8.1 Linear Momentum and Force (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: ELIOS illustrations, no news photos.",
+  "_date": "2026-12-13"
+}

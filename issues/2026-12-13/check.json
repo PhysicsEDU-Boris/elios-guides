@@ -1,0 +1,37 @@
+[
+  {
+    "item": "story, stats, timeline, cover title",
+    "claim": "127.78 million travellers; peaks of 20.95 million (24 Dec) and 18.97 million (3 Jan 2027); 66.15 percent by private car; fleet numbers; 20-day command post 18 Dec–6 Jan",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page, published 12 Dec 2026."
+  },
+  {
+    "item": "physics",
+    "claim": "Momentum p = m × v; a net force acting over time changes momentum",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the OpenStax page."
+  },
+  {
+    "item": "physics.body_2",
+    "claim": "Double the speed, double the momentum, so more force or time is needed to stop",
+    "source": "general physics",
+    "pass": true,
+    "note": "Follows from p = m × v and F = Δp ÷ Δt."
+  },
+  {
+    "item": "example, table, graph, fun fact",
+    "claim": "m = 1500 kg; v = 10, 20, 30 m/s give 15000, 30000, 45000 kg·m/s; 30 m/s = 108 km/h",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Example car stated in physics.assumptions as not from the news."
+  },
+  {
+    "item": "images",
+    "claim": "No photos",
+    "source": "none",
+    "pass": true,
+    "note": "Both image slots are empty, so the PDF shows the ELIOS formula cover and illustration."
+  }
+]
