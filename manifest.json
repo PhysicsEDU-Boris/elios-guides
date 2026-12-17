@@ -358,6 +358,79 @@
       "pages": 4
     },
     {
+      "revision": "8309a352efbd9db79f3ff707dcb4ad390cdeeeb58dd458de65516a4675406299",
+      "date": "2026-12-04",
+      "issue": "24",
+      "slug": "aceh-sumatra-landslide-risks-potential-energy",
+      "xp": 60,
+      "title": {
+        "en": "Landslide risks & stored energy",
+        "id": "Risiko longsor & energi tersimpan"
+      },
+      "topic": {
+        "en": "Water and landslides",
+        "id": "Air dan tanah longsor"
+      },
+      "cover": {
+        "en": "issues/2026-12-04/elios-guide-24-aceh-sumatra-landslide-risks-potential-energy-cover-en.png",
+        "id": "issues/2026-12-04/elios-guide-24-aceh-sumatra-landslide-risks-potential-energy-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-12-04/elios-guide-24-aceh-sumatra-landslide-risks-potential-energy-en.pdf",
+        "id": "issues/2026-12-04/elios-guide-24-aceh-sumatra-landslide-risks-potential-energy-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-12-04/en.json",
+        "id": "issues/2026-12-04/id.json"
+      },
+      "schema": 2,
+      "theme": "water",
+      "photo": {
+        "src": "issues/2026-12-04/photo.jpg",
+        "thumb": "issues/2026-12-04/photo-800.jpg",
+        "w": 2000,
+        "h": 1500,
+        "caption": {
+          "en": "Archive photo · a roadside landslide",
+          "id": "Foto arsip · longsor di tepi jalan"
+        },
+        "credit": "CaseGrillot / Wikimedia Commons",
+        "license": "CC0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Landslide_on_Kentucky_Route_8.jpg"
+      },
+      "content_sha": {
+        "en": "fe16728cc6b87f32db8baede9524813af903ca0bc810fcaee29b3eec33cd9eeb",
+        "id": "ebdd160c3c1a2ae1741f4d10b93b391e974b79e5d84b6437a63f069b832a3ea9"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "potential-energy",
+      "sources": [
+        "en.antaranews.com/news/447283/bnpb-warns-aceh-n-sumatra-of-peak-december-landslide-risks",
+        "usgs.gov/faqs/what-a-landslide-and-what-causes-one"
+      ],
+      "terms": [
+        "aceh",
+        "bnpb",
+        "december",
+        "energy",
+        "landslide",
+        "longsor",
+        "peak",
+        "potential",
+        "pressure",
+        "risk",
+        "stored",
+        "sumatra",
+        "water"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "02b5f2af3ddabe03d51cc332ddf79be1d7b4704123fc9ad3921d82661eeb5386",
       "date": "2026-12-02",
       "issue": "22",
@@ -1466,5 +1539,5 @@
       }
     }
   ],
-  "updated": "2026-12-17T10:06:02+07:00"
+  "updated": "2026-12-17T10:07:31+07:00"
 }

@@ -1,0 +1,317 @@
+{
+  "_example": false,
+  "_issue": "24",
+  "_slug": "aceh-sumatra-landslide-risks-potential-energy",
+  "_theme": "water",
+  "_formula": "potential-energy",
+  "_keywords": [
+    "landslide",
+    "longsor",
+    "bnpb",
+    "sumatra",
+    "aceh",
+    "water",
+    "pressure"
+  ],
+  "_date": "2026-12-04",
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA News",
+      "title": "BNPB warns Aceh, N Sumatra of peak December landslide risks",
+      "date": "2026-12-03",
+      "url": "https://en.antaranews.com/news/447283/bnpb-warns-aceh-n-sumatra-of-peak-december-landslide-risks",
+      "primary": true
+    },
+    {
+      "n": 2,
+      "publisher": "USGS",
+      "title": "What is a landslide and what causes one?",
+      "date": "2026-12-16",
+      "url": "https://www.usgs.gov/faqs/what-a-landslide-and-what-causes-one",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Landslide_on_Kentucky_Route_8.jpg",
+      "license": "CC0",
+      "credit": "CaseGrillot / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Nefyn_marine_landslide_-_coastal_erosion_as_a_result_of_Climate_Change_-_Wales_19_April_2021_16.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "ClwydianRanger / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 98000,
+  "_graph.2.raw": 196000,
+  "_graph.3.raw": 294000,
+  "_answers": {
+    "1": "b",
+    "2": "d",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Water fills the gaps in soil, so the slope holds more mass and is closer to giving way.",
+      "wrong": {
+        "a": "Temperature is not what makes rain-soaked slopes fail.",
+        "c": "Water does not make soil magnetic.",
+        "d": "Nothing stops gravity; it keeps pulling soil downhill."
+      }
+    },
+    "2": {
+      "why": "Ep is proportional to h, so doubling the height doubles the stored energy.",
+      "wrong": {
+        "a": "Higher soil stores more energy, not less.",
+        "b": "h is in the formula, so Ep changes with it.",
+        "c": "Four times would need Ep to depend on h squared."
+      }
+    },
+    "3": {
+      "why": "BNPB advises avoiding cuts into steep slopes and watching for cracks so people can leave in time.",
+      "wrong": {
+        "a": "Cutting steep slopes makes them less stable.",
+        "b": "Cracks are an early warning sign of ground movement.",
+        "d": "Homes on cliffs are in the path of a slide."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does h stand for in Ep = m × g × h?",
+      "options": [
+        "Height",
+        "Heat",
+        "Hardness",
+        "Humidity"
+      ],
+      "answer": 0,
+      "explanation": "h is the height in metres."
+    },
+    {
+      "question": "What is the unit of potential energy Ep?",
+      "options": [
+        "Newton",
+        "Joule",
+        "Pascal",
+        "Watt"
+      ],
+      "answer": 1,
+      "explanation": "Energy is measured in joules (J)."
+    },
+    {
+      "question": "If the soil mass m doubles, the stored energy...",
+      "options": [
+        "halves",
+        "stays the same",
+        "doubles",
+        "quadruples"
+      ],
+      "answer": 2,
+      "explanation": "Ep is proportional to m."
+    },
+    {
+      "question": "What is g on Earth, roughly?",
+      "options": [
+        "1.5 m/s²",
+        "9.8 m/s²",
+        "50 m/s²",
+        "300 m/s²"
+      ],
+      "answer": 1,
+      "explanation": "Gravity gives g of about 9.8 m/s²."
+    },
+    {
+      "question": "Which agency issued the December landslide warning for Aceh and North Sumatra?",
+      "options": [
+        "BMKG",
+        "BNPB",
+        "NASA",
+        "WMO"
+      ],
+      "answer": 1,
+      "explanation": "BNPB, Indonesia's disaster agency, issued it."
+    },
+    {
+      "question": "An early warning sign of a landslide is...",
+      "options": [
+        "ground cracks and tilting trees",
+        "clear blue skies",
+        "strong cold winds",
+        "a dry riverbed"
+      ],
+      "answer": 0,
+      "explanation": "Cracks and tilting trees or poles show the ground is moving."
+    },
+    {
+      "question": "When a slope slides, its stored energy turns mostly into...",
+      "options": [
+        "motion",
+        "light",
+        "sound only",
+        "electricity"
+      ],
+      "answer": 0,
+      "explanation": "Potential energy becomes kinetic energy, the energy of motion."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a tray with dry soil or sand",
+      "adding water to observe soil sliding",
+      "hands showing the model safely"
+    ],
+    "safety": [
+      "no flame, no chemicals, no mains electricity",
+      "only hands in the photo"
+    ],
+    "pass_if": "The photos show how adding water to soil increases sliding force."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#24 · 4 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 24 · 2026",
+  "cover.title": "Landslide risks & stored energy",
+  "cover.subtitle": "Heavy December rains test hill slopes in Aceh and North Sumatra. Discover how soil high on a slope stores energy that a slide releases.",
+  "cover.image_caption": "Archive photo · a roadside landslide",
+  "cover.news_date": "News: 3 Dec 2026",
+  "cover.place": "Aceh & N Sumatra, ID",
+  "cover.topic": "Water and landslides",
+  "cover.subject": "Physics · Energy",
+  "quest.1.desc": "Read BNPB landslide warnings",
+  "quest.2.desc": "Use Ep = m × g × h",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "1,000 kg of soil 20 m up a slope stores 196,000 J of energy, released as motion if it slides.",
+  "story.title": "Peak December landslide risks",
+  "story.lead": "Indonesia's National Disaster Mitigation Agency (BNPB) urged residents in Aceh and North Sumatra to stay alert as peak December rainfall raises landslide risks [1].",
+  "story.image_caption": "Archive photo · a coastal landslide in Wales, 2021",
+  "story.image_credit": "ClwydianRanger / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "322",
+  "stat.2.value": "224",
+  "stat.3.value": "61",
+  "stat.1.label": "subdistricts vulnerable in North Sumatra",
+  "stat.2.label": "subdistricts vulnerable in Aceh",
+  "stat.3.label": "fatalities in North Sumatra between 2021 and 2025",
+  "story.body_1": "BNPB says hundreds of subdistricts across North Sumatra and Aceh face moderate-to-high risks of ground movement and flash floods [1]. A slope slides when the downhill pull of gravity is greater than the strength of its soil and rock, and heavy rain can push a weak slope past that limit [2].",
+  "story.body_2": "Authorities advise communities to avoid cutting steep slopes and to watch for early warning signs such as ground cracks, tilting trees, and sudden muddy spring water [1].",
+  "timeline.1.date": "Rainfall",
+  "timeline.2.date": "Saturation",
+  "timeline.3.date": "Slide",
+  "timeline.1.text": "Heavy December monsoon rains pour onto steep hill slopes.",
+  "timeline.2.text": "Water fills gaps in the soil, adding mass high on the slope.",
+  "timeline.3.text": "The slope gives way and stored energy turns into fast motion.",
+  "physics.title": "Height, mass and stored energy",
+  "physics.body_1": "Soil high on a hill stores gravitational potential energy: energy it has because of its height. Rainwater soaking into the soil adds mass, so a wet slope stores even more.",
+  "physics.body_2": "Ep = m × g × h. More mass or more height means more stored energy. When a slope fails, that energy turns into the motion that makes landslides so destructive.",
+  "physics.equation": "Ep = m × g × h",
+  "physics.equation_name": "Gravitational potential energy",
+  "legend.1.symbol": "Ep",
+  "legend.1.meaning": "potential energy",
+  "legend.1.unit": "joule (J)",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "mass of soil",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "g",
+  "legend.3.meaning": "gravity",
+  "legend.3.unit": "9.8 m/s²",
+  "legend.4.symbol": "h",
+  "legend.4.meaning": "height above the valley",
+  "legend.4.unit": "metre (m)",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Example inputs: 1,000 kg of soil and g = 9.8 m/s². Real slopes hold far more soil.",
+  "example.step_1": "m = 1,000 kg, g = 9.8, h = 20 m",
+  "example.step_2": "Ep = 1,000 × 9.8 × 20",
+  "example.step_3": "Multiply: Ep = 196,000 J",
+  "example.result": "Ep = 196,000 J",
+  "table.h1": "Height h",
+  "table.h2": "Mass m",
+  "table.h3": "Energy Ep",
+  "table.r1c1": "10 m",
+  "table.r1c2": "1,000 kg",
+  "table.r1c3": "98,000 J",
+  "table.r2c1": "20 m",
+  "table.r2c2": "1,000 kg",
+  "table.r2c3": "196,000 J",
+  "table.r3c1": "30 m",
+  "table.r3c2": "1,000 kg",
+  "table.r3c3": "294,000 J",
+  "table.note": "Stored energy grows in step with height.",
+  "graph.title": "Stored energy and slope height",
+  "graph.1.label": "10 m",
+  "graph.2.label": "20 m",
+  "graph.3.label": "30 m",
+  "graph.1.value": "98,000 J",
+  "graph.2.value": "196,000 J",
+  "graph.3.value": "294,000 J",
+  "graph.note": "Soil twice as high stores twice the energy: 98,000 J at 10 m, 196,000 J at 20 m.",
+  "physics.tip": "High, soaked slopes store the most energy. Stay away from them in long rain and report cracks quickly.",
+  "mission.title": "Landslide safety mission",
+  "quiz.answer_key": "Answer key: 1B · 2D · 3C",
+  "quiz.1.question": "Why does heavy rain make a slope more dangerous?",
+  "quiz.1.a": "Rain cools the rocks",
+  "quiz.1.b": "Water adds mass to the soil",
+  "quiz.1.c": "Rain makes soil magnetic",
+  "quiz.1.d": "Water stops gravity",
+  "quiz.2.question": "In Ep = m × g × h, what happens to Ep if the height h doubles?",
+  "quiz.2.a": "It halves",
+  "quiz.2.b": "It stays the same",
+  "quiz.2.c": "It becomes four times",
+  "quiz.2.d": "It doubles",
+  "quiz.3.question": "Which action helps prevent landslide disasters?",
+  "quiz.3.a": "Cutting steep slopes",
+  "quiz.3.b": "Ignoring soil cracks",
+  "quiz.3.c": "Monitor cracks & avoid cuts",
+  "quiz.3.d": "Build homes on cliffs",
+  "lab.title": "Slope model with water and soil",
+  "lab.step_1": "Build a small soil slope in a tray or container.",
+  "lab.step_2": "Pour water slowly to soak the soil slope.",
+  "lab.step_3": "Observe how wet soil slumps or slides down.",
+  "lab.question": "Why did adding water cause the soil to slide down?",
+  "badge.name": "Slope Watcher",
+  "badge.text": "You mastered landslide energy and safety.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Landslide",
+  "glossary.2.term": "Potential energy",
+  "glossary.3.term": "Mass",
+  "glossary.1.def": "Downward movement of soil and rock on a slope.",
+  "glossary.2.def": "Energy an object stores because of its height (Ep = m × g × h).",
+  "glossary.3.def": "The amount of matter in an object, measured in kg.",
+  "label.sources": "Sources",
+  "source.1": "[1] ANTARA News, BNPB warns Aceh, N Sumatra of peak December landslide risks, 3 Dec 2026",
+  "source.2": "[2] USGS, What is a landslide and what causes one?, read 16 Dec 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Cover and pictures: Illustration by ELIOS."
+}
