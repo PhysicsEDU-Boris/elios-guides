@@ -1,0 +1,44 @@
+[
+  {
+    "item": "story.lead, timeline.3",
+    "claim": "Peak overnight 13–14 Dec; crescent Moon sets early, dark skies",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the NASA What's Up page, published 1 Dec 2026."
+  },
+  {
+    "item": "story.body_1",
+    "claim": "Look east around 11:30 p.m. on 13 Dec 2026, away from city lights, eyes adjust about half an hour; about 150 per hour under perfect skies",
+    "source": "[1], [2]",
+    "pass": true,
+    "note": "Read on both NASA pages."
+  },
+  {
+    "item": "story.body_2, stats, timeline.1–2",
+    "claim": "Asteroid 3200 Phaethon; 5.10 km across; 1.4-year orbit; 35 km/s; mid-1800s at 10–20 per hour; discovered 1983",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the NASA Geminids page."
+  },
+  {
+    "item": "physics.body_2",
+    "claim": "A fast meteoroid heats the air ahead of it until it glows",
+    "source": "general physics",
+    "pass": true,
+    "note": "Plain description, no figures."
+  },
+  {
+    "item": "example, table, graph, fun fact",
+    "claim": "s = 70 km; t = 1, 2, 4 s give 70, 35, 17.5 km/s",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Example trail stated in physics.assumptions; 35 km/s matches [2]."
+  },
+  {
+    "item": "images",
+    "claim": "No photos",
+    "source": "none",
+    "pass": true,
+    "note": "Both image slots are empty, so the PDF shows the ELIOS formula cover and illustration."
+  }
+]

@@ -1,0 +1,304 @@
+{
+  "_example": false,
+  "_issue": "30",
+  "_slug": "geminid-meteor-shower-speed",
+  "_theme": "air",
+  "_formula": "speed",
+  "_keywords": [
+    "geminids",
+    "geminid",
+    "meteor",
+    "meteors",
+    "phaethon",
+    "shower",
+    "asteroid",
+    "speed"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "NASA Science",
+      "title": "What's Up: December 2026 Skywatching Tips from NASA",
+      "short": "What's Up: December 2026 Skywatching Tips",
+      "date": "2026-12-01",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "NASA Science",
+      "title": "Geminids",
+      "short": "Geminids",
+      "date": "2026",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 70,
+  "_graph.2.raw": 35,
+  "_graph.3.raw": 17.5,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Kelajuan adalah jarak dibagi waktu, v = s ÷ t.",
+      "wrong": {
+        "a": "Mengalikan memberi satuan yang salah.",
+        "c": "t ÷ s terbalik.",
+        "d": "Jarak dan waktu tidak bisa dijumlah."
+      }
+    },
+    "2": {
+      "why": "70 ÷ 2 = 35 km/s.",
+      "wrong": {
+        "b": "140 berasal dari mengalikan.",
+        "c": "72 adalah hasil menjumlah.",
+        "d": "0,03 adalah 2 ÷ 70, terbalik."
+      }
+    },
+    "3": {
+      "why": "NASA menyebut Geminid berasal dari asteroid 3200 Phaethon.",
+      "wrong": {
+        "a": "Kebanyakan hujan meteor dari komet, tetapi Geminid tidak.",
+        "b": "Bulan bukan sumbernya.",
+        "d": "Matahari bukan sumbernya."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Berapa m/s 35 km/s?",
+      "options": [
+        "35.000 m/s",
+        "3.500 m/s",
+        "350 m/s",
+        "35 m/s"
+      ],
+      "answer": 0,
+      "explanation": "1 km = 1000 m, jadi 35 × 1000 = 35.000 m/s."
+    },
+    {
+      "question": "Kelereng menggelinding 2 m dalam 4 s. Berapa kelajuannya?",
+      "options": [
+        "0,5 m/s",
+        "8 m/s",
+        "2 m/s",
+        "6 m/s"
+      ],
+      "answer": 0,
+      "explanation": "2 ÷ 4 = 0,5 m/s."
+    },
+    {
+      "question": "Berapa Geminid terlihat per jam di langit sempurna?",
+      "options": [
+        "Sekitar 150",
+        "Sekitar 15",
+        "Sekitar 1.500",
+        "Sekitar 5"
+      ],
+      "answer": 0,
+      "explanation": "NASA menyebut sekitar 150 per jam dalam kondisi sempurna."
+    },
+    {
+      "question": "Mengapa tahun ini bagus untuk mengamati Geminid?",
+      "options": [
+        "Bulan terbenam lebih awal",
+        "Ada bulan purnama",
+        "Matahari belum terbenam",
+        "Langit berawan"
+      ],
+      "answer": 0,
+      "explanation": "Bulan sabit terbenam lebih awal, jadi langit gelap."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "lintasan 2 m yang ditandai di lantai",
+      "waktu gelinding dari stopwatch",
+      "v = 2 m ÷ waktu untuk dua dorongan"
+    ],
+    "safety": [
+      "gelindingkan kelereng di tempat yang tidak diinjak orang",
+      "ambil kelereng setelah selesai"
+    ],
+    "pass_if": "Siswa menunjukkan dua waktu dan dua kelajuan dalam m/s, dan membandingkan salah satunya dengan 35.000 m/s."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#30 · 14 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 30 · Kelajuan meteor",
+  "cover.title": "Geminid menghiasi langit Desember",
+  "cover.subtitle": "Hujan meteor terbaik tahun ini mencapai puncak di langit gelap [1]. Pelajari seberapa cepat bintang jatuh bergerak [2].",
+  "cover.image_caption": "Ilustrasi ELIOS · Kelajuan meteor",
+  "cover.news_date": "Berita: 1 Des 2026",
+  "cover.place": "Langit Indonesia",
+  "cover.topic": "Kelajuan meteor",
+  "cover.subject": "Fisika · Udara",
+  "quest.1.desc": "Baca tentang hujan meteor Geminid",
+  "quest.2.desc": "Gunakan v = s ÷ t",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Pada 35 km/s, sebuah Geminid bisa melintasi 70 km langit hanya dalam 2 detik.",
+  "story.title": "Hujan bintang jatuh",
+  "story.lead": "Hujan meteor Geminid mencapai puncak pada malam 13 hingga 14 Desember, dan NASA menyebut bulan sabit terbenam lebih awal tahun ini sehingga langit gelap untuk mengamati [1].",
+  "story.image_caption": "Ilustrasi ELIOS · Kelajuan meteor",
+  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "stat.1.value": "150/h",
+  "stat.2.value": "35 km/s",
+  "stat.3.value": "1,4 thn",
+  "stat.1.label": "Geminid terlihat per jam di langit sempurna",
+  "stat.2.label": "kelajuan meteor Geminid",
+  "stat.3.label": "waktu asteroid Phaethon mengelilingi Matahari",
+  "story.body_1": "NASA menyarankan melihat ke timur sekitar pukul 23.30 pada 13 Desember 2026, jauh dari lampu kota, setelah mata beradaptasi sekitar setengah jam [1]. Di langit sempurna, sekitar 150 Geminid bisa terlihat per jam [2].",
+  "story.body_2": "Kebanyakan hujan meteor berasal dari debu komet, tetapi Geminid berasal dari asteroid 3200 Phaethon [2]. Lebarnya hanya sekitar 5,10 km dan butuh 1,4 tahun untuk mengelilingi Matahari [2]. Serpihannya menabrak udara kita sekitar 35 km per detik [2].",
+  "timeline.1.date": "Abad ke-19",
+  "timeline.2.date": "1983",
+  "timeline.3.date": "13–14 Des",
+  "timeline.1.text": "Geminid pertama muncul, hanya 10 sampai 20 per jam [2].",
+  "timeline.2.text": "Asteroid 3200 Phaethon ditemukan [2].",
+  "timeline.3.text": "Malam puncak tahun ini, dengan langit gelap [1].",
+  "physics.title": "Seberapa cepat bintang jatuh?",
+  "physics.body_1": "Kelajuan adalah jarak tempuh dibagi waktu, v = s ÷ t. Meteor Geminid melesat ke udara kita sekitar 35 km setiap detik [2].",
+  "physics.body_2": "Pada laju secepat itu, butiran kecil menekan dan memanaskan udara di depannya hingga berpijar. Garis berpijar itulah bintang jatuh yang kita lihat, dan hanya sekejap.",
+  "physics.equation": "v = s ÷ t",
+  "physics.equation_name": "Kelajuan",
+  "legend.1.symbol": "v",
+  "legend.1.meaning": "kelajuan",
+  "legend.1.unit": "km/s",
+  "legend.2.symbol": "s",
+  "legend.2.meaning": "jarak tempuh",
+  "legend.2.unit": "kilometer (km)",
+  "legend.3.symbol": "t",
+  "legend.3.meaning": "waktu",
+  "legend.3.unit": "sekon (s)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Contoh: jejak meteor sepanjang 70 km yang berlangsung 1, 2 atau 4 detik.",
+  "example.step_1": "s = 70 km, t = 2 s",
+  "example.step_2": "v = 70 ÷ 2",
+  "example.step_3": "v = 35 km/s",
+  "example.result": "v = 35 km/s",
+  "table.h1": "Jejak s (km)",
+  "table.h2": "Waktu t (s)",
+  "table.h3": "Kelajuan v (km/s)",
+  "table.r1c1": "70",
+  "table.r1c2": "1",
+  "table.r1c3": "70",
+  "table.r2c1": "70",
+  "table.r2c2": "2",
+  "table.r2c3": "35",
+  "table.r3c1": "70",
+  "table.r3c2": "4",
+  "table.r3c3": "17,5",
+  "table.note": "Jejak sama, waktu lebih lama, berarti meteor lebih lambat.",
+  "graph.title": "Kelajuan untuk jejak 70 km",
+  "graph.1.label": "1 s",
+  "graph.2.label": "2 s",
+  "graph.3.label": "4 s",
+  "graph.1.value": "70 km/s",
+  "graph.2.value": "35 km/s",
+  "graph.3.value": "17,5 km/s",
+  "graph.note": "Hanya jejak 2 s yang cocok dengan kelajuan Geminid asli, 35 km/s.",
+  "physics.tip": "Periksa satuan. 35 km/s = 35.000 m/s, atau 126.000 km/jam.",
+  "mission.title": "Misi pengamat meteor",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Rumus manakah yang memberi kelajuan?",
+  "quiz.1.a": "v = s × t",
+  "quiz.1.b": "v = s ÷ t",
+  "quiz.1.c": "v = t ÷ s",
+  "quiz.1.d": "v = s + t",
+  "quiz.2.question": "Meteor melintasi 70 km langit dalam 2 s. Berapa kelajuannya?",
+  "quiz.2.a": "35 km/s",
+  "quiz.2.b": "140 km/s",
+  "quiz.2.c": "72 km/s",
+  "quiz.2.d": "0,03 km/s",
+  "quiz.3.question": "Dari mana asal Geminid?",
+  "quiz.3.a": "Ekor komet",
+  "quiz.3.b": "Bulan",
+  "quiz.3.c": "Asteroid Phaethon",
+  "quiz.3.d": "Matahari",
+  "lab.title": "Lab kelajuan kelereng",
+  "lab.step_1": "Tandai lintasan 2 m di lantai dengan selotip di awal dan akhir.",
+  "lab.step_2": "Gelindingkan kelereng di lintasan dan catat waktunya dengan stopwatch HP.",
+  "lab.step_3": "Hitung v = 2 m ÷ waktu. Ulangi dengan dorongan lebih kuat.",
+  "lab.question": "Berapa kali lebih cepat Geminid dibanding kelerengmu?",
+  "badge.name": "Pengukur Bintang",
+  "badge.text": "Kamu menghitung kelajuan bintang jatuh.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Meteor",
+  "glossary.1.def": "Garis berpijar dari debu antariksa yang terbakar di udara kita.",
+  "glossary.2.term": "Hujan meteor",
+  "glossary.2.def": "Banyak meteor yang tampak datang dari satu titik di langit.",
+  "glossary.3.term": "Asteroid",
+  "glossary.3.def": "Benda batuan yang mengelilingi Matahari, lebih kecil dari planet.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] NASA Science, What's Up: December 2026 Skywatching Tips, 1 Des 2026",
+  "source.2": "[2] NASA Science, Geminids, 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-14"
+}

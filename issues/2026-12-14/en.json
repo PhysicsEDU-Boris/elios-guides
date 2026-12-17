@@ -1,0 +1,264 @@
+{
+  "_example": false,
+  "_issue": "30",
+  "_slug": "geminid-meteor-shower-speed",
+  "_theme": "air",
+  "_formula": "speed",
+  "_keywords": [
+    "geminids",
+    "geminid",
+    "meteor",
+    "meteors",
+    "phaethon",
+    "shower",
+    "asteroid",
+    "speed"
+  ],
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "NASA Science",
+      "title": "What's Up: December 2026 Skywatching Tips from NASA",
+      "short": "What's Up: December 2026 Skywatching Tips",
+      "date": "2026-12-01",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "NASA Science",
+      "title": "Geminids",
+      "short": "Geminids",
+      "date": "2026",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 70,
+  "_graph.2.raw": 35,
+  "_graph.3.raw": 17.5,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Speed is distance divided by time, v = s ÷ t.",
+      "wrong": {
+        "a": "Multiplying gives the wrong unit.",
+        "c": "t ÷ s is upside down.",
+        "d": "You cannot add a distance and a time."
+      }
+    },
+    "2": {
+      "why": "70 ÷ 2 = 35 km/s.",
+      "wrong": {
+        "b": "140 comes from multiplying.",
+        "c": "72 adds the numbers.",
+        "d": "0.03 is 2 ÷ 70, upside down."
+      }
+    },
+    "3": {
+      "why": "NASA says the Geminids come from asteroid 3200 Phaethon.",
+      "wrong": {
+        "a": "Most showers come from comets, but not the Geminids.",
+        "b": "The Moon is not the source.",
+        "d": "The Sun is not the source."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What is 35 km/s in m/s?",
+      "options": [
+        "35,000 m/s",
+        "3,500 m/s",
+        "350 m/s",
+        "35 m/s"
+      ],
+      "answer": 0,
+      "explanation": "1 km is 1000 m, so 35 × 1000 = 35,000 m/s."
+    },
+    {
+      "question": "A marble rolls 2 m in 4 s. What is its speed?",
+      "options": [
+        "0.5 m/s",
+        "8 m/s",
+        "2 m/s",
+        "6 m/s"
+      ],
+      "answer": 0,
+      "explanation": "2 ÷ 4 = 0.5 m/s."
+    },
+    {
+      "question": "How many Geminids can be seen per hour under perfect skies?",
+      "options": [
+        "About 150",
+        "About 15",
+        "About 1,500",
+        "About 5"
+      ],
+      "answer": 0,
+      "explanation": "NASA says about 150 per hour under perfect conditions."
+    },
+    {
+      "question": "Why was this year good for watching the Geminids?",
+      "options": [
+        "The Moon set early",
+        "There was a full Moon",
+        "The Sun stayed up",
+        "It was cloudy"
+      ],
+      "answer": 0,
+      "explanation": "The crescent Moon set early, leaving dark skies."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a 2 m track marked on the floor",
+      "the roll time from a stopwatch",
+      "v = 2 m ÷ time for two pushes"
+    ],
+    "safety": [
+      "roll the marble where nobody can step on it",
+      "pick up the marble when you finish"
+    ],
+    "pass_if": "The student shows two times and two speeds in m/s, and compares one with 35,000 m/s."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#30 · 14 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 30 · Meteor speed",
+  "cover.title": "The Geminids light up December",
+  "cover.subtitle": "The year's best meteor shower peaks under dark skies [1]. Learn how fast a shooting star really moves [2].",
+  "cover.image_caption": "ELIOS illustration · Meteor speed",
+  "cover.news_date": "News: 1 Dec 2026",
+  "cover.place": "Sky over Indonesia",
+  "cover.topic": "Meteor speed",
+  "cover.subject": "Physics · Air",
+  "quest.1.desc": "Read about the Geminid meteor shower",
+  "quest.2.desc": "Use v = s ÷ t",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "At 35 km/s, a Geminid could cross 70 km of sky in just 2 seconds.",
+  "story.title": "A shower of shooting stars",
+  "story.lead": "The Geminid meteor shower peaks overnight between December 13 and 14, and NASA says the crescent Moon sets early this year, leaving dark skies for watching [1].",
+  "story.image_caption": "ELIOS illustration · Meteor speed",
+  "story.image_credit": "ELIOS Guides illustration",
+  "stat.1.value": "150/h",
+  "stat.2.value": "35 km/s",
+  "stat.3.value": "1.4 yr",
+  "stat.1.label": "Geminids seen per hour under perfect skies",
+  "stat.2.label": "speed of a Geminid meteor",
+  "stat.3.label": "time asteroid Phaethon takes to orbit the Sun",
+  "story.body_1": "NASA suggests looking east around 11:30 p.m. on Dec. 13, 2026, away from city lights, after giving your eyes about half an hour to adjust [1]. Under perfect skies, about 150 Geminids can be seen per hour [2].",
+  "story.body_2": "Most meteor showers come from comet dust, but the Geminids come from asteroid 3200 Phaethon [2]. It is only about 5.10 km across and takes 1.4 years to orbit the Sun [2]. Its bits hit our air at about 35 km per second [2].",
+  "timeline.1.date": "Mid-1800s",
+  "timeline.2.date": "1983",
+  "timeline.3.date": "13–14 Dec",
+  "timeline.1.text": "The first Geminids appear, only 10 to 20 per hour [2].",
+  "timeline.2.text": "Asteroid 3200 Phaethon is discovered [2].",
+  "timeline.3.text": "This year's peak night, with dark skies [1].",
+  "physics.title": "How fast is a shooting star?",
+  "physics.body_1": "Speed is the distance travelled divided by the time taken, v = s ÷ t. A Geminid meteor rushes into our air at about 35 km every second [2].",
+  "physics.body_2": "Moving that fast, the tiny grain squeezes and heats the air in front of it until it glows. That glowing streak is the shooting star we see, and it lasts only a moment.",
+  "physics.equation": "v = s ÷ t",
+  "physics.equation_name": "Speed",
+  "legend.1.symbol": "v",
+  "legend.1.meaning": "speed",
+  "legend.1.unit": "km/s",
+  "legend.2.symbol": "s",
+  "legend.2.meaning": "distance travelled",
+  "legend.2.unit": "kilometre (km)",
+  "legend.3.symbol": "t",
+  "legend.3.meaning": "time",
+  "legend.3.unit": "second (s)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Example: a meteor trail 70 km long lasting 1, 2 or 4 seconds.",
+  "example.step_1": "s = 70 km, t = 2 s",
+  "example.step_2": "v = 70 ÷ 2",
+  "example.step_3": "v = 35 km/s",
+  "example.result": "v = 35 km/s",
+  "table.h1": "Trail s (km)",
+  "table.h2": "Time t (s)",
+  "table.h3": "Speed v (km/s)",
+  "table.r1c1": "70",
+  "table.r1c2": "1",
+  "table.r1c3": "70",
+  "table.r2c1": "70",
+  "table.r2c2": "2",
+  "table.r2c3": "35",
+  "table.r3c1": "70",
+  "table.r3c2": "4",
+  "table.r3c3": "17.5",
+  "table.note": "The same trail in more time means a slower meteor.",
+  "graph.title": "Speed for a 70 km trail",
+  "graph.1.label": "1 s",
+  "graph.2.label": "2 s",
+  "graph.3.label": "4 s",
+  "graph.1.value": "70 km/s",
+  "graph.2.value": "35 km/s",
+  "graph.3.value": "17.5 km/s",
+  "graph.note": "Only the 2 s trail matches a real Geminid's 35 km/s.",
+  "physics.tip": "Check your units. 35 km/s is 35,000 m/s, or 126,000 km/h.",
+  "mission.title": "Meteor watch mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "Which formula gives speed?",
+  "quiz.1.a": "v = s × t",
+  "quiz.1.b": "v = s ÷ t",
+  "quiz.1.c": "v = t ÷ s",
+  "quiz.1.d": "v = s + t",
+  "quiz.2.question": "A meteor crosses 70 km of sky in 2 s. What is its speed?",
+  "quiz.2.a": "35 km/s",
+  "quiz.2.b": "140 km/s",
+  "quiz.2.c": "72 km/s",
+  "quiz.2.d": "0.03 km/s",
+  "quiz.3.question": "Where do the Geminids come from?",
+  "quiz.3.a": "A comet's tail",
+  "quiz.3.b": "The Moon",
+  "quiz.3.c": "Asteroid Phaethon",
+  "quiz.3.d": "The Sun",
+  "lab.title": "Rolling marble speed lab",
+  "lab.step_1": "Mark a 2 m track on the floor with tape at the start and the end.",
+  "lab.step_2": "Roll a marble along it and time it with a phone stopwatch.",
+  "lab.step_3": "Work out v = 2 m ÷ time. Repeat with a harder push.",
+  "lab.question": "How many times faster is a Geminid than your marble?",
+  "badge.name": "Star Clocker",
+  "badge.text": "You worked out the speed of a shooting star.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Meteor",
+  "glossary.1.def": "The glowing streak a grain of space dust makes as it burns in our air.",
+  "glossary.2.term": "Meteor shower",
+  "glossary.2.def": "Many meteors that seem to come from one point in the sky.",
+  "glossary.3.term": "Asteroid",
+  "glossary.3.def": "A rocky object that orbits the Sun, smaller than a planet.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] NASA Science, What's Up: December 2026 Skywatching Tips, 1 Dec 2026",
+  "source.2": "[2] NASA Science, Geminids, 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: ELIOS illustrations, no news photos.",
+  "_date": "2026-12-14"
+}
