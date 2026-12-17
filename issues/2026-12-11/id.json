@@ -1,0 +1,304 @@
+{
+  "_example": false,
+  "_issue": "28",
+  "_slug": "basarnas-rescue-boats-buoyancy",
+  "_theme": "water",
+  "_formula": "buoyancy",
+  "_keywords": [
+    "basarnas",
+    "rescue",
+    "vessels",
+    "buoyant",
+    "buoyancy",
+    "float",
+    "boats",
+    "water"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesia's Basarnas deploys 21,000 personnel for year-end holidays",
+      "short": "Basarnas deploys 21,000 personnel for year-end holidays",
+      "date": "2026-12-10",
+      "url": "https://en.antaranews.com/news/448979/indonesias-basarnas-deploys-21000-personnel-for-year-end-holidays",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "11.7 Archimedes' Principle",
+      "short": "11.7 Archimedes' Principle",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": null,
+    "story.image": null,
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 100.5,
+  "_graph.2.raw": 200.9,
+  "_graph.3.raw": 301.4,
+  "_answers": {
+    "1": "c",
+    "2": "a",
+    "3": "d"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Gaya apung adalah berat air yang dipindahkan, Fb = ρ × g × V.",
+      "wrong": {
+        "a": "Ini tidak memakai g dan malah membagi.",
+        "b": "Massa jenis, g dan volume tidak bisa dijumlah.",
+        "d": "Ini terbalik."
+      }
+    },
+    "2": {
+      "why": "1025 × 9,8 × 0,02 = 200,9 N.",
+      "wrong": {
+        "b": "20,1 N kurang satu faktor 10.",
+        "c": "2009 N sepuluh kali terlalu besar.",
+        "d": "1034,8 adalah hasil menjumlah."
+      }
+    },
+    "3": {
+      "why": "Basarnas mengerahkan 81 kapal.",
+      "wrong": {
+        "a": "18 menukar angkanya.",
+        "b": "8 terlalu sedikit.",
+        "c": "810 sepuluh kali terlalu banyak."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa satuan gaya apung?",
+      "options": [
+        "newton",
+        "kg/m³",
+        "m³",
+        "liter"
+      ],
+      "answer": 0,
+      "explanation": "Gaya apung adalah gaya, jadi dalam newton."
+    },
+    {
+      "question": "Berapa meter kubik 30 liter?",
+      "options": [
+        "0,03 m³",
+        "0,3 m³",
+        "3 m³",
+        "30 m³"
+      ],
+      "answer": 0,
+      "explanation": "Bagi 1000: 30 ÷ 1000 = 0,03 m³."
+    },
+    {
+      "question": "Benda mengapung saat gaya apungnya…",
+      "options": [
+        "sama dengan beratnya",
+        "nol",
+        "setengah beratnya",
+        "selalu 100 N"
+      ],
+      "answer": 0,
+      "explanation": "Benda terapung tenggelam secukupnya sampai dorongan ke atas sama dengan beratnya."
+    },
+    {
+      "question": "Berapa personel yang dikerahkan Basarnas?",
+      "options": [
+        "21.000",
+        "2.100",
+        "210",
+        "210.000"
+      ],
+      "answer": 0,
+      "explanation": "Basarnas mengerahkan 21.000 personel."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "bola lilin yang tenggelam",
+      "lilin yang sama mengapung sebagai perahu",
+      "jumlah koin yang bisa dimuat perahu"
+    ],
+    "safety": [
+      "lap air yang tumpah agar tidak terpeleset",
+      "cuci tangan setelah memakai lilin dan koin"
+    ],
+    "pass_if": "Siswa mengaitkan bentuk perahu dengan air yang dipindahkan lebih banyak dan gaya apung lebih besar."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#28 · 11 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 28 · Gaya apung",
+  "cover.title": "Kapal SAR untuk libur akhir tahun",
+  "cover.subtitle": "Basarnas menyiapkan kapal dan personel untuk libur akhir tahun [1]. Pelajari mengapa kapal dan pelampung bisa mengapung [2].",
+  "cover.image_caption": "Ilustrasi ELIOS · Gaya apung",
+  "cover.news_date": "Berita: 10 Des 2026",
+  "cover.place": "Indonesia",
+  "cover.topic": "Gaya apung",
+  "cover.subject": "Fisika · Air",
+  "quest.1.desc": "Baca tentang tim SAR saat libur",
+  "quest.2.desc": "Gunakan Fb = ρ × g × V",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Pelampung yang memindahkan 0,02 m³ air laut mendapat dorongan ke atas sekitar 200,9 N.",
+  "story.title": "Tim SAR siaga untuk perjalanan akhir tahun",
+  "story.lead": "Badan Nasional Pencarian dan Pertolongan (Basarnas) mengerahkan 81 kapal, enam helikopter dan 21.000 personel untuk libur Natal 2026 dan Tahun Baru 2027 [1].",
+  "story.image_caption": "Ilustrasi ELIOS · Gaya apung",
+  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "stat.1.value": "81",
+  "stat.2.value": "21.000",
+  "stat.3.value": "2027",
+  "stat.1.label": "kapal penyelamat yang disiagakan",
+  "stat.2.label": "personel SAR yang dikerahkan",
+  "stat.3.label": "tahun hingga peringatan cuaca buruk berlaku",
+  "story.body_1": "Tim SAR bersiap menghadapi kecelakaan dan cuaca buruk selama musim perjalanan libur yang ramai [1]. BMKG mengingatkan cuaca ekstrem bisa berlanjut hingga awal 2027 [1].",
+  "story.body_2": "Kapal, helikopter dan personel akan bekerja bersama agar bantuan cepat sampai di darat maupun laut [1]. Setiap kapal SAR dan pelampung bergantung pada aturan yang sama: air mendorong ke atas benda yang berada di dalamnya.",
+  "timeline.1.date": "10 Des",
+  "timeline.2.date": "Natal",
+  "timeline.3.date": "Awal 2027",
+  "timeline.1.text": "Basarnas menyampaikan rencana pengerahan saat libur [1].",
+  "timeline.2.text": "Perjalanan libur dimulai dengan tim SAR siaga [1].",
+  "timeline.3.text": "BMKG menyebut cuaca ekstrem bisa berlangsung hingga saat itu [1].",
+  "physics.title": "Mengapa kapal dan pelampung mengapung",
+  "physics.body_1": "Hukum Archimedes menyatakan gaya apung ke atas sama dengan berat air yang dipindahkan benda [2]. Jadi Fb = ρ × g × V, dengan V volume air yang dipindahkan.",
+  "physics.body_2": "Pelampung ringan tetapi besar, jadi memindahkan banyak air dengan berat kecil. Dorongan ke atasnya lebih besar dari beratnya, dan membantu menjaga kepala orang di atas air.",
+  "physics.equation": "Fb = ρ × g × V",
+  "physics.equation_name": "Gaya apung",
+  "legend.1.symbol": "Fb",
+  "legend.1.meaning": "gaya apung",
+  "legend.1.unit": "newton (N)",
+  "legend.2.symbol": "ρ",
+  "legend.2.meaning": "massa jenis air",
+  "legend.2.unit": "kg/m³",
+  "legend.3.symbol": "g",
+  "legend.3.meaning": "tarikan gravitasi per kg",
+  "legend.3.unit": "m/s²",
+  "legend.4.symbol": "V",
+  "legend.4.meaning": "volume air yang dipindah",
+  "legend.4.unit": "m³",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Air laut ρ = 1025 kg/m³, g = 9,8 m/s². Volume 10, 20 dan 30 liter adalah contoh.",
+  "example.step_1": "ρ = 1025, g = 9,8, V = 0,02 m³",
+  "example.step_2": "Fb = 1025 × 9,8 × 0,02",
+  "example.step_3": "Fb = 200,9 N",
+  "example.result": "Fb = 200,9 N",
+  "table.h1": "Volume V (m³)",
+  "table.h2": "ρ (kg/m³)",
+  "table.h3": "Fb (N)",
+  "table.r1c1": "0,01",
+  "table.r1c2": "1025",
+  "table.r1c3": "100,5",
+  "table.r2c1": "0,02",
+  "table.r2c2": "1025",
+  "table.r2c3": "200,9",
+  "table.r3c1": "0,03",
+  "table.r3c2": "1025",
+  "table.r3c3": "301,4",
+  "table.note": "Air yang dipindah dua kali lipat, dorongannya juga dua kali.",
+  "graph.title": "Gaya apung untuk tiga volume",
+  "graph.1.label": "10 L",
+  "graph.2.label": "20 L",
+  "graph.3.label": "30 L",
+  "graph.1.value": "100,5 N",
+  "graph.2.value": "200,9 N",
+  "graph.3.value": "301,4 N",
+  "graph.note": "Makin banyak air yang dipindahkan, makin besar dorongan ke atas. 1 m³ = 1000 liter.",
+  "physics.tip": "Ubah liter ke meter kubik sebelum memakai rumus: bagi 1000, jadi 20 L = 0,02 m³.",
+  "mission.title": "Misi apung penyelamatan",
+  "quiz.answer_key": "Kunci: 1C · 2A · 3D",
+  "quiz.1.question": "Rumus manakah yang memberi gaya apung?",
+  "quiz.1.a": "Fb = ρ ÷ V",
+  "quiz.1.b": "Fb = ρ + g + V",
+  "quiz.1.c": "Fb = ρ × g × V",
+  "quiz.1.d": "Fb = V ÷ (ρ × g)",
+  "quiz.2.question": "Pelampung memindahkan 0,02 m³ air laut (ρ = 1025, g = 9,8). Berapa Fb?",
+  "quiz.2.a": "200,9 N",
+  "quiz.2.b": "20,1 N",
+  "quiz.2.c": "2009 N",
+  "quiz.2.d": "1034,8 N",
+  "quiz.3.question": "Berapa kapal yang dikerahkan Basarnas untuk libur akhir tahun?",
+  "quiz.3.a": "18",
+  "quiz.3.b": "8",
+  "quiz.3.c": "810",
+  "quiz.3.d": "81",
+  "lab.title": "Lab perahu lilin mainan",
+  "lab.step_1": "Jatuhkan bola lilin mainan ke mangkuk berisi air dan lihat ia tenggelam.",
+  "lab.step_2": "Bentuk lilin yang sama menjadi perahu lebar dan apungkan di air.",
+  "lab.step_3": "Tambah koin satu per satu sampai perahu tenggelam, lalu hitung.",
+  "lab.question": "Mengapa lilin yang sama bisa mengapung saat dibentuk seperti perahu?",
+  "badge.name": "Pencari Apung",
+  "badge.text": "Kamu menghitung dorongan yang membuat kapal mengapung.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Gaya apung",
+  "glossary.1.def": "Dorongan ke atas dari zat cair pada benda di dalamnya.",
+  "glossary.2.term": "Basarnas",
+  "glossary.2.def": "Badan Nasional Pencarian dan Pertolongan Indonesia.",
+  "glossary.3.term": "Massa jenis",
+  "glossary.3.def": "Banyaknya massa dalam tiap meter kubik, dalam kg/m³.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Basarnas deploys 21,000 personnel for year-end holidays, 10 Des 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 11.7 Archimedes' Principle (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-11"
+}
