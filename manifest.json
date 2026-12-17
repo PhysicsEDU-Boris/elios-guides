@@ -358,6 +358,82 @@
       "pages": 4
     },
     {
+      "revision": "0144664028f9ebb47ca5d54c134eb8fba3ffb868b6a3d8e7e035ab6a861e104a",
+      "date": "2026-12-01",
+      "issue": "21",
+      "slug": "papua-new-guinea-chambri-drought-evaporation",
+      "xp": 60,
+      "title": {
+        "en": "Drought dries lakes & evaporation",
+        "id": "Danau kering & penguapan"
+      },
+      "topic": {
+        "en": "Water and drought",
+        "id": "Air dan kekeringan"
+      },
+      "cover": {
+        "en": "issues/2026-12-01/elios-guide-21-papua-new-guinea-chambri-drought-evaporation-cover-en.png",
+        "id": "issues/2026-12-01/elios-guide-21-papua-new-guinea-chambri-drought-evaporation-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-12-01/elios-guide-21-papua-new-guinea-chambri-drought-evaporation-en.pdf",
+        "id": "issues/2026-12-01/elios-guide-21-papua-new-guinea-chambri-drought-evaporation-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-12-01/en.json",
+        "id": "issues/2026-12-01/id.json"
+      },
+      "schema": 2,
+      "theme": "water",
+      "photo": {
+        "src": "issues/2026-12-01/photo.jpg",
+        "thumb": "issues/2026-12-01/photo-800.jpg",
+        "w": 1333,
+        "h": 2000,
+        "caption": {
+          "en": "Archive photo · dry, cracked ground",
+          "id": "Foto arsip · tanah kering dan retak"
+        },
+        "credit": "Tomas Castelazo / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Drought.jpg"
+      },
+      "content_sha": {
+        "en": "df7f88bc676079efd7ae2d56eb18b4d5ee1ba515efd30a4753c29e8431202247",
+        "id": "aeeb960f6be8d49afd7d4e9337bf262e6b200b8939051b0642142529afcfde63"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "latent-heat",
+      "sources": [
+        "news.mongabay.com/2026/11/drought-dries-up-waterways-at-the-heart-of-life-for-papua-new-guineas-chambri-people",
+        "usgs.gov/water-science-school/science/evaporation-and-water-cycle"
+      ],
+      "terms": [
+        "chambri",
+        "drie",
+        "drought",
+        "dry",
+        "east",
+        "evaporation",
+        "guinea",
+        "lake",
+        "new",
+        "papua",
+        "people",
+        "png",
+        "run",
+        "sepik",
+        "water",
+        "waterway"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "893133501ca3901db540a9e52ff891bd255a9337b292fcbb10b913ef46526a22",
       "date": "2026-11-29",
       "issue": "15",
@@ -1314,5 +1390,5 @@
       }
     }
   ],
-  "updated": "2026-12-16T16:12:44+07:00"
+  "updated": "2026-12-17T10:04:28+07:00"
 }

@@ -1,0 +1,317 @@
+{
+  "_example": false,
+  "_issue": "21",
+  "_slug": "papua-new-guinea-chambri-drought-evaporation",
+  "_theme": "water",
+  "_formula": "latent-heat",
+  "_keywords": [
+    "drought",
+    "water",
+    "chambri",
+    "evaporation"
+  ],
+  "_date": "2026-12-01",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "Mongabay",
+      "title": "Drought dries up waterways at the heart of life for Papua New Guinea’s Chambri people",
+      "date": "2026-11-30",
+      "url": "https://news.mongabay.com/2026/11/drought-dries-up-waterways-at-the-heart-of-life-for-papua-new-guineas-chambri-people/",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "USGS Water Science School",
+      "title": "Evaporation and the Water Cycle",
+      "date": "2026-12-16",
+      "url": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Drought.jpg",
+      "license": "CC BY 3.0",
+      "credit": "Tomas Castelazo / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Rhine_river_drought_in_Koblenz_Germany%2C_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Choinowski / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 2260000,
+  "_graph.2.raw": 11300000,
+  "_graph.3.raw": 22600000,
+  "_answers": {
+    "1": "c",
+    "2": "a",
+    "3": "b"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Panas memberi molekul air cukup energi untuk lepas dan menjadi uap.",
+      "wrong": {
+        "a": "Garam tidak membuat air menguap.",
+        "b": "Magnet tidak menguapkan air.",
+        "d": "Gelap berarti lebih sedikit panas, jadi penguapan berkurang."
+      }
+    },
+    "2": {
+      "why": "m adalah massa air yang berubah menjadi uap, dalam kilogram.",
+      "wrong": {
+        "b": "Kedalaman tidak ada dalam rumus.",
+        "c": "Waktu tidak ada dalam Q = m × L.",
+        "d": "Kelembapan bukan simbol dalam rumus ini."
+      }
+    },
+    "3": {
+      "why": "Karena jalur kering, rute yang tersisa bisa berarti memutar, hingga lima kali lipat waktu dan bahan bakar.",
+      "wrong": {
+        "a": "Berat kano tidak berubah.",
+        "c": "Bahan bakar makin sulit dibeli, bukan gratis.",
+        "d": "Sungai tidak mengalir ke atas."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa satuan energi panas Q?",
+      "options": [
+        "Joule",
+        "Watt",
+        "Newton",
+        "Kelvin"
+      ],
+      "answer": 0,
+      "explanation": "Energi diukur dalam joule (J)."
+    },
+    {
+      "question": "Jika air yang menguap dua kali lipat, panas yang diserap...",
+      "options": [
+        "jadi setengah",
+        "tetap sama",
+        "jadi dua kali lipat",
+        "nol"
+      ],
+      "answer": 2,
+      "explanation": "Q sebanding dengan m."
+    },
+    {
+      "question": "Penguapan membuat air yang tersisa menjadi...",
+      "options": [
+        "lebih hangat",
+        "lebih dingin",
+        "hanya lebih asin",
+        "lebih berat"
+      ],
+      "answer": 1,
+      "explanation": "Penguapan membawa panas pergi, jadi mendinginkan sisa air."
+    },
+    {
+      "question": "Di provinsi mana Danau Chambri berada?",
+      "options": [
+        "Sepik Timur",
+        "Bali",
+        "Aceh",
+        "Australia Barat"
+      ],
+      "answer": 0,
+      "explanation": "Danau Chambri ada di Sepik Timur, Papua Nugini."
+    },
+    {
+      "question": "Kapan pemerintah PNG menyatakan terjadinya El Niño?",
+      "options": [
+        "Januari",
+        "Juni",
+        "Oktober",
+        "Desember"
+      ],
+      "answer": 1,
+      "explanation": "Pemerintah menyatakannya pada Juni 2026."
+    },
+    {
+      "question": "Kira-kira berapa panas yang dibutuhkan 1 kg air untuk menguap?",
+      "options": [
+        "2,26 J",
+        "226 J",
+        "2.260.000 J",
+        "2.260 kg"
+      ],
+      "answer": 2,
+      "explanation": "L air sekitar 2.260.000 J/kg."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "dua gelas atau piring sama dengan air sama banyak",
+      "satu wadah di bawah matahari dan satu di tempat teduh",
+      "tanda tinggi air pada dua hari berbeda"
+    ],
+    "safety": [
+      "tanpa nyala api, tanpa air panas, tanpa listrik utama",
+      "hanya tangan dalam foto"
+    ],
+    "pass_if": "Foto menunjukkan wadah di bawah matahari kehilangan air lebih banyak daripada yang di tempat teduh."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#21 · 1 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 21 · 2026",
+  "cover.title": "Danau kering & penguapan",
+  "cover.subtitle": "Kekeringan El Niño mengeringkan jalur air di Danau Chambri, Papua Nugini. Pelajari berapa banyak energi yang dibutuhkan air untuk menguap.",
+  "cover.image_caption": "Foto arsip · tanah kering dan retak",
+  "cover.news_date": "Berita: 30 Nov 2026",
+  "cover.place": "Sepik Timur, PNG",
+  "cover.topic": "Air dan kekeringan",
+  "cover.subject": "Fisika · Kalor",
+  "quest.1.desc": "Baca tentang kekeringan Chambri",
+  "quest.2.desc": "Gunakan Q = m × L",
+  "quest.3.desc": "Kuis, lab mini dan lencana",
+  "cover.read_time": "12 min baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Menguapkan 1 kg air butuh sekitar 2.260.000 J, cukup untuk menyalakan lampu 100 W lebih dari 6 jam.",
+  "story.title": "Jalur air surut bagi warga Chambri",
+  "story.lead": "Kekeringan El Niño mengeringkan alur sungai di Danau Chambri, Sepik Timur, Papua Nugini [1]. Warga di sana bepergian, berdagang, dan ke klinik dengan kano [1].",
+  "story.image_caption": "Foto arsip · Sungai Rhine yang surut di Koblenz, Jerman, saat kekeringan 2026",
+  "story.image_credit": "Choinowski / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "5 ×",
+  "stat.2.value": "2,26 MJ",
+  "stat.3.value": "2022",
+  "stat.1.label": "kali lebih lama dan boros bahan bakar di rute memutar, paling banyak",
+  "stat.2.label": "energi untuk menguapkan 1 kg air",
+  "stat.3.label": "tahun kekeringan Sepik Timur sebelumnya, meski La Niña",
+  "story.body_1": "Jalur seperti Yuambak dan Naurenge-Kandenge kering sejak Maret [1]. Rute yang masih terbuka bisa berarti jalan memutar, hingga lima kali lipat waktu dan bahan bakar [1]. Sebagian orang sakit tidak ke klinik karena ongkosnya terlalu mahal [1].",
+  "story.body_2": "Danau dan sungai kehilangan air saat air menguap ke udara [2]. Penguapan butuh energi panas untuk memutus ikatan antarmolekul air [2]. Tanpa hujan yang mengisinya kembali, jalur air Chambri terus menyusut [1].",
+  "timeline.1.date": "Maret",
+  "timeline.2.date": "Juni",
+  "timeline.3.date": "September",
+  "timeline.1.text": "Alur sungai dan anak sungai Chambri mulai mengering.",
+  "timeline.2.text": "Pemerintah Papua Nugini menyatakan terjadinya El Niño.",
+  "timeline.3.text": "Buletin kekeringan menetapkan Sepik Timur siaga kekeringan.",
+  "physics.title": "Energi panas dan penguapan",
+  "physics.body_1": "Air berubah jadi uap saat molekulnya mendapat cukup energi untuk lepas. Energi itu berupa panas, terutama dari sinar matahari di danau. Namanya kalor laten: mengubah wujud, bukan suhu.",
+  "physics.body_2": "Q = m × L. Tiap kilogram air butuh panas besar yang sama, L, untuk menguap. Makin banyak air menguap, makin banyak panas diserap, jadi penguapan juga mendinginkan danau.",
+  "physics.equation": "Q = m × L",
+  "physics.equation_name": "Kalor laten penguapan",
+  "legend.1.symbol": "Q",
+  "legend.1.meaning": "energi panas diserap",
+  "legend.1.unit": "joule (J)",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "massa air yang menguap",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "L",
+  "legend.3.meaning": "kalor laten penguapan",
+  "legend.3.unit": "J/kg",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kita pakai L = 2.260.000 J/kg, nilai air di titik didih; pada suhu danau sedikit lebih tinggi.",
+  "example.step_1": "m = 10 kg, L = 2.260.000 J/kg",
+  "example.step_2": "Q = 10 × 2.260.000",
+  "example.step_3": "Kalikan: Q = 22.600.000 J",
+  "example.result": "Q = 22,6 MJ",
+  "table.h1": "Air m",
+  "table.h2": "Kalor laten L",
+  "table.h3": "Panas Q",
+  "table.r1c1": "1 kg",
+  "table.r1c2": "2.260.000 J/kg",
+  "table.r1c3": "2,26 MJ",
+  "table.r2c1": "5 kg",
+  "table.r2c2": "2.260.000 J/kg",
+  "table.r2c3": "11,3 MJ",
+  "table.r3c1": "10 kg",
+  "table.r3c2": "2.260.000 J/kg",
+  "table.r3c3": "22,6 MJ",
+  "table.note": "1 MJ = 1.000.000 J. Air 10 kali, panas 10 kali.",
+  "graph.title": "Panas untuk menguapkan air",
+  "graph.1.label": "1 kg",
+  "graph.2.label": "5 kg",
+  "graph.3.label": "10 kg",
+  "graph.1.value": "2,26 MJ",
+  "graph.2.value": "11,3 MJ",
+  "graph.3.value": "22,6 MJ",
+  "graph.note": "Panas naik sebanding dengan massa air yang menguap.",
+  "physics.tip": "Hari cerah dan kering memberi danau banyak panas, jadi lebih banyak air lepas jadi uap. Tanpa hujan, tak ada yang mengisinya.",
+  "mission.title": "Misi kekeringan dan penguapan",
+  "quiz.answer_key": "Kunci: 1C · 2A · 3B",
+  "quiz.1.question": "Apa yang dibutuhkan air agar bisa menguap?",
+  "quiz.1.a": "Lebih banyak garam",
+  "quiz.1.b": "Magnet kuat",
+  "quiz.1.c": "Energi panas",
+  "quiz.1.d": "Kegelapan",
+  "quiz.2.question": "Dalam Q = m × L, apakah m itu?",
+  "quiz.2.a": "Massa air yang menguap",
+  "quiz.2.b": "Meter kedalaman",
+  "quiz.2.c": "Menit sinar matahari",
+  "quiz.2.d": "Kelembapan udara",
+  "quiz.3.question": "Mengapa keluarga Chambri kini lebih boros untuk bepergian?",
+  "quiz.3.a": "Kano jadi lebih berat",
+  "quiz.3.b": "Jalur kering memaksa memutar",
+  "quiz.3.c": "Bahan bakar jadi gratis",
+  "quiz.3.d": "Sungai mengalir ke atas",
+  "lab.title": "Uji penguapan di sinar dan teduh",
+  "lab.step_1": "Tuang air dengan jumlah sama ke dua gelas atau piring yang sama.",
+  "lab.step_2": "Taruh satu di bawah matahari, satu di tempat teduh. Tandai tinggi airnya.",
+  "lab.step_3": "Periksa dan tandai lagi tinggi airnya setelah satu dan dua hari.",
+  "lab.question": "Wadah mana yang kehilangan lebih banyak air, dan dari mana energinya?",
+  "badge.name": "Detektif Kemarau",
+  "badge.text": "Kamu menguasai fisika penguapan dan kekeringan.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Penguapan",
+  "glossary.2.term": "Kalor laten",
+  "glossary.3.term": "El Niño",
+  "glossary.1.def": "Air cair yang berubah menjadi uap air, yaitu gas.",
+  "glossary.2.def": "Panas yang mengubah wujud zat tanpa mengubah suhunya.",
+  "glossary.3.def": "Pola Samudra Pasifik yang hangat dan bisa membawa kekeringan ke PNG.",
+  "label.sources": "Sumber",
+  "source.1": "[1] Mongabay, Drought dries up waterways at the heart of life for PNG’s Chambri people, 30 Nov 2026",
+  "source.2": "[2] USGS Water Science School, Evaporation and the Water Cycle, read 16 Dec 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto."
+}
