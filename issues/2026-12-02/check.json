@@ -1,0 +1,79 @@
+[
+  {
+    "item": "Main event",
+    "claim": "Virginia Tech scientists turned PVC into a lubricating oil.",
+    "source": "1",
+    "pass": true,
+    "note": "ScienceDaily, 27 Nov 2026: Guoliang Liu's team at Virginia Tech converted PVC into polyalphaolefin oil."
+  },
+  {
+    "item": "story.lead",
+    "claim": "The method was published in Nature.",
+    "source": "1",
+    "pass": true,
+    "note": "ScienceDaily's journal reference: Nature, 2026, 656 (8127): 376, DOI 10.1038/s41586-026-10867-z. The Nature page itself refused automated reading."
+  },
+  {
+    "item": "story.body_1",
+    "claim": "PVC is used in plumbing pipes, window frames and credit cards; chlorine and additives make recycling hard; much ends up in landfills.",
+    "source": "1",
+    "pass": true,
+    "note": "All three uses and both reasons are in source 1, as is the landfill sentence."
+  },
+  {
+    "item": "story.body_2 and stats",
+    "claim": "PVC in a solvent with aluminium trichloride and alpha-olefins is heated to 158°F for three hours; the product is polyalphaolefin.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 gives the reagents, 158 degrees Fahrenheit, three hours and the PAO product."
+  },
+  {
+    "item": "stat.2",
+    "claim": "158°F is 70 °C.",
+    "source": "calc",
+    "pass": true,
+    "note": "(158 − 32) × 5 ÷ 9 = 70."
+  },
+  {
+    "item": "Worked example",
+    "claim": "P = 1 × 0.01 × 10 ÷ 0.002 = 50 W.",
+    "source": "calc",
+    "pass": true,
+    "note": "calc.py gives 50."
+  },
+  {
+    "item": "Table and graph",
+    "claim": "At 1, 2 and 4 mm the heat flow is 100, 50 and 25 W.",
+    "source": "calc",
+    "pass": true,
+    "note": "calc.py matches; inputs are labelled examples; k = 1 W/m·K is typical for glass."
+  },
+  {
+    "item": "Formula",
+    "claim": "P = k × A × ΔT ÷ d with symbols P, k, A, ΔT, d matches schema/formulas.json heat-conduction.",
+    "source": "calc",
+    "pass": true,
+    "note": "Copied from the bank; physics.body_2 explains each symbol in plain words, as a stretch formula needs."
+  },
+  {
+    "item": "cover.fun_fact",
+    "claim": "Halving the wall thickness doubles the heat flow.",
+    "source": "calc",
+    "pass": true,
+    "note": "P is inversely proportional to d."
+  },
+  {
+    "item": "Quiz",
+    "claim": "Answers 1C (hot to cold), 2B (halves), 3A (chlorine and additives) are correct; the other options are wrong.",
+    "source": "1",
+    "pass": true,
+    "note": "Quiz 3 follows source 1; quizzes 1 and 2 follow the formula."
+  },
+  {
+    "item": "Bilingual",
+    "claim": "en.json and id.json carry the same numbers, answers and sources; Indonesian uses decimal comma.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Checked key by key."
+  }
+]

@@ -1,0 +1,329 @@
+{
+  "_issue": "22",
+  "_slug": "pvc-plastic-upcycling-heat-conduction",
+  "_theme": "waste",
+  "_formula": "heat-conduction",
+  "_keywords": [
+    "plastic",
+    "pvc",
+    "lubricant",
+    "recycling"
+  ],
+  "_date": "2026-12-02",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ScienceDaily",
+      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+      "date": "2026-11-27",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "Nature",
+      "title": "Upcycling of polyvinyl chloride into polyalphaolefin lubricants",
+      "date": "2026",
+      "url": "https://www.nature.com/articles/s41586-026-10867-z",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Plastic_Pollution_in_Ghana.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Muntaka Chasant / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Plastic_pollution.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mandeiya flower / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 100,
+  "_graph.2.raw": 50,
+  "_graph.3.raw": 25,
+  "_answers": {
+    "1": "c",
+    "2": "b",
+    "3": "a"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Panas selalu mengalir dari tempat lebih panas ke tempat lebih dingin.",
+      "wrong": {
+        "a": "Panas tidak mengalir sendiri dari dingin ke panas.",
+        "b": "Panas mengalir selama ada selisih suhu.",
+        "d": "Konduksi berjalan dari panas ke dingin ke segala arah."
+      }
+    },
+    "2": {
+      "why": "d ada di bagian bawah pecahan, jadi d dua kali lipat membuat P setengahnya.",
+      "wrong": {
+        "a": "Dinding tebal memperlambat panas, bukan mempercepat.",
+        "c": "d ada dalam rumus, jadi P berubah.",
+        "d": "Panas tetap mengalir walau dindingnya tebal."
+      }
+    },
+    "3": {
+      "why": "Artikel menyebut klorin dan banyaknya zat aditif pada PVC menyulitkan daur ulang biasa.",
+      "wrong": {
+        "b": "PVC adalah plastik, bukan kayu.",
+        "c": "PVC padat pada suhu ruang.",
+        "d": "Berat bukan masalahnya."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti k dalam P = k × A × ΔT ÷ d?",
+      "options": [
+        "Daya hantar panas bahan",
+        "Energi kinetik",
+        "Kilogram",
+        "Waktu"
+      ],
+      "answer": 0,
+      "explanation": "k adalah konduktivitas termal."
+    },
+    {
+      "question": "Aliran panas P diukur dalam satuan apa?",
+      "options": [
+        "Joule",
+        "Watt",
+        "Newton",
+        "Meter"
+      ],
+      "answer": 1,
+      "explanation": "P adalah energi per detik, dalam watt."
+    },
+    {
+      "question": "Jika selisih suhu ΔT dua kali lipat, P...",
+      "options": [
+        "jadi setengah",
+        "tetap sama",
+        "jadi dua kali lipat",
+        "jadi empat kali"
+      ],
+      "answer": 2,
+      "explanation": "P sebanding dengan ΔT."
+    },
+    {
+      "question": "158°F kira-kira sama dengan...",
+      "options": [
+        "70 °C",
+        "158 °C",
+        "15 °C",
+        "300 °C"
+      ],
+      "answer": 0,
+      "explanation": "(158 − 32) × 5 ÷ 9 = 70 °C."
+    },
+    {
+      "question": "Universitas mana yang mengembangkan proses PVC menjadi oli?",
+      "options": [
+        "Virginia Tech",
+        "Oxford",
+        "ITB",
+        "MIT"
+      ],
+      "answer": 0,
+      "explanation": "Timnya dari Virginia Tech."
+    },
+    {
+      "question": "Manakah kegunaan umum PVC?",
+      "options": [
+        "Pipa ledeng",
+        "Botol kaca",
+        "Kaus katun",
+        "Balok baja"
+      ],
+      "answer": 0,
+      "explanation": "PVC dipakai untuk pipa ledeng, kusen jendela, dan kartu kredit."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "gelas tipis dan mug tebal berisi air dingin",
+      "keduanya di nampan berisi air keran hangat",
+      "tangan memeriksa air di tiap wadah"
+    ],
+    "safety": [
+      "tanpa nyala api, tanpa air mendidih, tanpa listrik utama",
+      "hanya tangan dalam foto"
+    ],
+    "pass_if": "Foto menunjukkan kedua wadah dihangatkan di nampan yang sama sehingga hasilnya bisa dibandingkan."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#22 · 2 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 22 · 2026",
+  "cover.title": "Mengubah limbah PVC jadi oli",
+  "cover.subtitle": "PVC termasuk plastik tersulit didaur ulang. Ilmuwan mengubahnya jadi oli mesin dengan pemanasan ringan. Pelajari cara panas mengalir masuk.",
+  "cover.image_caption": "Foto arsip · sampah plastik",
+  "cover.news_date": "Berita: 27 Nov 2026",
+  "cover.place": "Blacksburg, AS",
+  "cover.topic": "Limbah dan daur ulang",
+  "cover.subject": "Fisika · Kalor",
+  "quest.1.desc": "Baca tentang daur ulang plastik",
+  "quest.2.desc": "Gunakan P = k × A × ΔT ÷ d",
+  "quest.3.desc": "Kuis, lab mini, dan lencana",
+  "cover.read_time": "12 mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Jika tebal dinding kaca dibuat setengahnya, panas yang mengalir tiap detik jadi dua kali lipat.",
+  "story.title": "Hidup kedua bagi plastik bandel",
+  "story.lead": "Ilmuwan Virginia Tech mengubah PVC, plastik yang sangat sulit didaur ulang, menjadi oli pelumas berkualitas tinggi [1]. Metodenya terbit di jurnal Nature [2].",
+  "story.image_caption": "Foto arsip · pencemaran plastik",
+  "story.image_credit": "Mandeiya flower / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "158",
+  "stat.2.value": "70",
+  "stat.3.value": "3",
+  "stat.1.label": "derajat Fahrenheit: suhu reaksinya",
+  "stat.2.label": "derajat Celsius: suhu yang sama",
+  "stat.3.label": "jam pemanasan",
+  "story.body_1": "PVC dipakai untuk pipa ledeng, kusen jendela, dan kartu kredit. Klorin dan banyaknya zat aditif membuat daur ulang biasa sulit, jadi sebagian besar berakhir di tempat pembuangan [1].",
+  "story.body_2": "Tim melarutkan PVC dalam pelarut, menambahkan aluminium triklorida dan alfa-olefin, lalu memanaskannya pada 158°F selama tiga jam [1]. Hasilnya polialfaolefin, oli dasar sintetis untuk pelumas berkinerja tinggi [1].",
+  "timeline.1.date": "Kumpul",
+  "timeline.2.date": "Panaskan",
+  "timeline.3.date": "Ambil",
+  "timeline.1.text": "PVC bekas, seperti pipa dan kusen jendela, dikumpulkan.",
+  "timeline.2.text": "PVC dalam pelarut dipanaskan pada 158°F selama tiga jam.",
+  "timeline.3.text": "Peneliti mengambil olinya, yaitu polialfaolefin.",
+  "physics.title": "Cara panas masuk ke reaktor",
+  "physics.body_1": "Panas selalu mengalir dari yang panas ke yang dingin. Untuk memanaskan campuran, panas harus melewati dinding wadahnya. Ini konduksi: energi berpindah dari partikel ke partikel.",
+  "physics.body_2": "P adalah aliran panas tiap detik. k menunjukkan seberapa baik dinding menghantar, A luasnya, ΔT selisih suhu, dan d tebalnya. k, A, atau ΔT lebih besar berarti aliran lebih besar; dinding lebih tebal berarti lebih kecil.",
+  "physics.equation": "P = k × A × ΔT ÷ d",
+  "physics.equation_name": "Konduksi panas (hukum Fourier)",
+  "legend.1.symbol": "P",
+  "legend.1.meaning": "aliran panas per detik",
+  "legend.1.unit": "watt (W)",
+  "legend.2.symbol": "k",
+  "legend.2.meaning": "daya hantar dinding",
+  "legend.2.unit": "W/m·K",
+  "legend.3.symbol": "A",
+  "legend.3.meaning": "luas dinding",
+  "legend.3.unit": "m²",
+  "legend.4.symbol": "ΔT",
+  "legend.4.meaning": "selisih suhu",
+  "legend.4.unit": "°C",
+  "legend.5.symbol": "d",
+  "legend.5.meaning": "tebal dinding",
+  "legend.5.unit": "meter (m)",
+  "physics.assumptions": "Contoh: dinding kaca (k = 1 W/m·K) seluas 0,01 m², bagian luar 10 °C lebih panas dari dalam.",
+  "example.step_1": "k=1, A=0,01 m², ΔT=10, d=0,002 m",
+  "example.step_2": "P = 1 × 0,01 × 10 ÷ 0,002",
+  "example.step_3": "Hitung: P = 50 W",
+  "example.result": "P = 50 W",
+  "table.h1": "Tebal dinding d",
+  "table.h2": "Selisih suhu ΔT",
+  "table.h3": "Aliran panas P",
+  "table.r1c1": "1 mm",
+  "table.r1c2": "10 °C",
+  "table.r1c3": "100 W",
+  "table.r2c1": "2 mm",
+  "table.r2c2": "10 °C",
+  "table.r2c3": "50 W",
+  "table.r3c1": "4 mm",
+  "table.r3c2": "10 °C",
+  "table.r3c3": "25 W",
+  "table.note": "Tebal dua kali lipat, aliran panas jadi setengah.",
+  "graph.title": "Aliran panas dan tebal dinding",
+  "graph.1.label": "1 mm",
+  "graph.2.label": "2 mm",
+  "graph.3.label": "4 mm",
+  "graph.1.value": "100 W",
+  "graph.2.value": "50 W",
+  "graph.3.value": "25 W",
+  "graph.note": "Dinding tebal memperlambat panas: 100 W lewat 1 mm, hanya 25 W lewat 4 mm.",
+  "physics.tip": "Dinding tipis dan selisih suhu besar membuat panas cepat masuk. Itu sebabnya panci dari logam tipis dan labu dari kaca tipis.",
+  "mission.title": "Misi daur ulang plastik",
+  "quiz.answer_key": "Kunci: 1C · 2B · 3A",
+  "quiz.1.question": "Ke arah mana panas mengalir melewati dinding wadah?",
+  "quiz.1.a": "Dari dingin ke panas",
+  "quiz.1.b": "Panas tidak mengalir",
+  "quiz.1.c": "Dari panas ke dingin",
+  "quiz.1.d": "Hanya ke atas",
+  "quiz.2.question": "Jika tebal dinding d dua kali lipat, aliran panas P...",
+  "quiz.2.a": "jadi dua kali lipat",
+  "quiz.2.b": "jadi setengah",
+  "quiz.2.c": "tetap sama",
+  "quiz.2.d": "jadi nol",
+  "quiz.3.question": "Mengapa PVC sulit didaur ulang dengan cara biasa?",
+  "quiz.3.a": "Klorin dan zat aditif",
+  "quiz.3.b": "Terbuat dari kayu",
+  "quiz.3.c": "Meleleh di suhu ruang",
+  "quiz.3.d": "Terlalu ringan",
+  "lab.title": "Uji gelas tipis dan mug tebal",
+  "lab.step_1": "Siapkan gelas tipis dan mug tebal. Isi keduanya dengan air dingin sama banyak.",
+  "lab.step_2": "Letakkan keduanya di nampan berisi air keran hangat, tunggu 10 menit.",
+  "lab.step_3": "Sentuh air di dalam tiap wadah dengan jari bersih. Mana yang lebih hangat?",
+  "lab.question": "Bagaimana tebal dinding mengubah kecepatan panas masuk?",
+  "badge.name": "Jago Aliran Panas",
+  "badge.text": "Kamu menguasai konduksi panas dan daur ulang plastik.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Upcycling",
+  "glossary.2.term": "Konduksi",
+  "glossary.3.term": "Polialfaolefin",
+  "glossary.1.def": "Mengubah sampah jadi produk baru yang nilainya lebih tinggi.",
+  "glossary.2.def": "Perpindahan panas melalui bahan dari partikel ke partikel.",
+  "glossary.3.def": "Oli dasar sintetis untuk pelumas berkinerja tinggi.",
+  "label.sources": "Sumber",
+  "source.1": "[1] ScienceDaily, Scientists turn one of the world’s hardest-to-recycle plastics into oil, 27 Nov 2026",
+  "source.2": "[2] Nature, Upcycling of polyvinyl chloride into polyalphaolefin lubricants, 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu"
+}
