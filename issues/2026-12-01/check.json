@@ -1,0 +1,107 @@
+[
+  {
+    "item": "Main event",
+    "claim": "An El Niño drought has dried river passages in the Chambri Lakes, East Sepik, Papua New Guinea.",
+    "source": "1",
+    "pass": true,
+    "note": "Mongabay, 30 Nov 2026, describes dried passages in the Chambri Lakes linked to the 2026 El Niño."
+  },
+  {
+    "item": "story.lead",
+    "claim": "People travel, trade and reach clinics by canoe.",
+    "source": "1",
+    "pass": true,
+    "note": "The article describes waterways used for travel, trade and clinic visits, now blocked by low water."
+  },
+  {
+    "item": "story.body_1",
+    "claim": "Yuambak and Naurenge-Kandenge passages have been dry since March.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 names both passages; tributaries began drying in March 2026 and were still dry at publication."
+  },
+  {
+    "item": "stat.1 and story.body_1",
+    "claim": "Detour routes can mean up to fivefold more travel time and fuel.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1: going the long way may increase travel time and fuel use up to fivefold."
+  },
+  {
+    "item": "story.body_1",
+    "claim": "Some sick people skip clinic visits because of travel costs.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 reports people delaying or skipping clinic visits over transport costs."
+  },
+  {
+    "item": "stat.3",
+    "claim": "East Sepik had a drought in 2022 despite La Niña.",
+    "source": "1",
+    "pass": true,
+    "note": "Source 1 notes a similar pattern in 2022 during a drought in East Sepik despite a La Niña event."
+  },
+  {
+    "item": "Timeline",
+    "claim": "March: passages dry; June: El Niño declared; September: drought watch for East Sepik.",
+    "source": "1",
+    "pass": true,
+    "note": "All three dates are in source 1."
+  },
+  {
+    "item": "story.body_2",
+    "claim": "Lakes and rivers lose water by evaporation, which needs heat to break bonds between water molecules.",
+    "source": "2",
+    "pass": true,
+    "note": "USGS: about 90% of atmospheric moisture evaporates from oceans, seas, lakes and rivers; heat breaks the bonds holding water molecules together."
+  },
+  {
+    "item": "Latent heat value",
+    "claim": "L = 2,260,000 J/kg for water.",
+    "source": "calc",
+    "pass": true,
+    "note": "Standard latent heat of vaporization at 100 °C; physics.assumptions says it is a little higher at lake temperature."
+  },
+  {
+    "item": "Worked example",
+    "claim": "Q = 10 × 2,260,000 = 22,600,000 J = 22.6 MJ.",
+    "source": "calc",
+    "pass": true,
+    "note": "calc.py gives 22600000."
+  },
+  {
+    "item": "Table and graph",
+    "claim": "1, 5 and 10 kg need 2.26, 11.3 and 22.6 MJ.",
+    "source": "calc",
+    "pass": true,
+    "note": "calc.py table and graph match; inputs are labelled examples."
+  },
+  {
+    "item": "cover.fun_fact",
+    "claim": "2,260,000 J runs a 100 W lamp for over 6 hours.",
+    "source": "calc",
+    "pass": true,
+    "note": "2,260,000 ÷ 100 ÷ 3600 = 6.3 hours."
+  },
+  {
+    "item": "Formula",
+    "claim": "Q = m × L with symbols Q, m, L matches schema/formulas.json latent-heat.",
+    "source": "calc",
+    "pass": true,
+    "note": "Copied from the bank."
+  },
+  {
+    "item": "Quiz",
+    "claim": "Answers 1C (heat energy), 2A (mass of water evaporated), 3B (dry passages force long routes) are correct and the other options are wrong.",
+    "source": "1",
+    "pass": true,
+    "note": "Quiz 3 follows source 1; quizzes 1 and 2 follow source 2 and the formula."
+  },
+  {
+    "item": "Bilingual",
+    "claim": "en.json and id.json carry the same numbers, answers and sources; Indonesian uses decimal comma and dot thousands.",
+    "source": "bilingual",
+    "pass": true,
+    "note": "Checked key by key."
+  }
+]
