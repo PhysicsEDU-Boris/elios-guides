@@ -1,0 +1,37 @@
+[
+  {
+    "item": "story, stats, timeline",
+    "claim": "SMR nuclear plant planned by 2032 (Satya Hangga Yudha Widya Putra); in RUPTL 2025-2034; first 500 MW, building from 2032 in the Sumatra and Kalimantan systems; first plant running 2032-2034 (Dadan Kusdiana); 44 GW by 2060, over 11% of the mix, up from 0.5%",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page, published 3 Dec 2026."
+  },
+  {
+    "item": "physics",
+    "claim": "Efficiency = Wout / Ein; typical nuclear plant 35%, coal plant 42%",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the OpenStax page (Equation 7.68 and Table 7.2)."
+  },
+  {
+    "item": "physics.body_1",
+    "claim": "A nuclear plant boils water with heat from splitting uranium; steam drives a turbine and generator",
+    "source": "[2] general physics",
+    "pass": true,
+    "note": "Standard description; the efficiency figures are cited to [2]."
+  },
+  {
+    "item": "example, table, graph, fun fact",
+    "claim": "Ein = 1000 MJ; Eout 250, 350, 420 MJ give 25%, 35%, 42%; 500 MW at 35% needs about 1,429 MW of heat",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Example values, stated in physics.assumptions; 500 MW is the plan's first target from [1]."
+  },
+  {
+    "item": "images",
+    "claim": "No photos",
+    "source": "none",
+    "pass": true,
+    "note": "Both image slots are empty, so the PDF shows the ELIOS formula cover and illustration."
+  }
+]
