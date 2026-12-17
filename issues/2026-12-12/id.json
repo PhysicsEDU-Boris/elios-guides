@@ -1,0 +1,334 @@
+{
+  "_example": false,
+  "_issue": "29",
+  "_slug": "mount-dukono-ash-plume-inverse-square",
+  "_theme": "air",
+  "_formula": "inverse-square",
+  "_keywords": [
+    "volcano",
+    "Dukono",
+    "plume",
+    "eruption",
+    "sound",
+    "intensity",
+    "distance",
+    "energy"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Mount Dukono in North Maluku emits 800-meter high crater plume to west",
+      "date": "2026-12-06",
+      "url": "https://en.antaranews.com/news/447783/mount-dukono-in-north-maluku-emits-800-meter-high-crater-plume-to-west",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, University Physics Volume 1",
+      "title": "17.3 Sound Intensity",
+      "date": "2026",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/ever-restless-mount-dukono-erupts/dukonovolcano_oli2_20260513_lrg.jpg",
+      "license": "Public domain (NASA)",
+      "credit": "NASA Earth Observatory / Lauren Dauphin, Landsat data from USGS"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/39000/39713/dukono_tmo_2009216_lrg.jpg",
+      "license": "Public domain (NASA)",
+      "credit": "NASA MODIS Rapid Response Team, Goddard Space Flight Center"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 0.0796,
+  "_graph.2.raw": 0.0199,
+  "_graph.3.raw": 0.00497,
+  "_answers": {
+    "1": "c",
+    "2": "a",
+    "3": "b"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Daya menyebar di bola seluas 4π × r², jadi I = P ÷ (4π × r²).",
+      "wrong": {
+        "a": "P × r justru membesar dengan jarak.",
+        "b": "P ÷ r tidak memakai kuadrat dan 4π.",
+        "d": "Itu rumus yang terbalik."
+      }
+    },
+    "2": {
+      "why": "Jarak dua kali memberi luas empat kali, jadi intensitas seperempat.",
+      "wrong": {
+        "b": "Turunnya lebih cepat dari setengah karena kuadrat.",
+        "c": "Bunyi melemah, bukan menguat, saat makin jauh.",
+        "d": "Daya yang sama menutupi area lebih luas, jadi berubah."
+      }
+    },
+    "3": {
+      "why": "Warga diimbau menjauh minimal 4 km dari kawah.",
+      "wrong": {
+        "a": "1 km terlalu dekat.",
+        "c": "Imbauannya 4 km, bukan 10 km.",
+        "d": "100 m berada tepat di dekat kawah."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti r dalam hukum kuadrat terbalik?",
+      "options": [
+        "Jarak dari sumber",
+        "Jari-jari Bumi",
+        "Laju aliran",
+        "Ukuran batu"
+      ],
+      "answer": 0,
+      "explanation": "r adalah jarak dari sumber."
+    },
+    {
+      "question": "Apa satuan intensitas I?",
+      "options": [
+        "W/m²",
+        "Newton",
+        "Meter",
+        "Kelvin"
+      ],
+      "answer": 0,
+      "explanation": "Intensitas adalah daya per meter persegi."
+    },
+    {
+      "question": "Pada 1 km intensitasnya 0,080 W/m². Berapa pada 2 km?",
+      "options": [
+        "0,160 W/m²",
+        "0,040 W/m²",
+        "0,020 W/m²",
+        "0,080 W/m²"
+      ],
+      "answer": 2,
+      "explanation": "Jarak dua kali memberi seperempat: 0,080 ÷ 4 = 0,020."
+    },
+    {
+      "question": "Berapa luas bola berjari-jari r?",
+      "options": [
+        "2π × r",
+        "4π × r²",
+        "π × r",
+        "r³"
+      ],
+      "answer": 1,
+      "explanation": "Luas bola adalah 4π × r²."
+    },
+    {
+      "question": "Mengapa warga dekat gunung api perlu memakai masker?",
+      "options": [
+        "Abu mengganggu pernapasan",
+        "Agar hangat",
+        "Agar mendengar lebih baik",
+        "Agar melihat lebih jauh"
+      ],
+      "answer": 0,
+      "explanation": "Abu vulkanik dapat melukai paru-paru dan saluran napas."
+    },
+    {
+      "question": "Empat kali lebih jauh dari sumber bunyi, intensitasnya...",
+      "options": [
+        "Seperenambelas",
+        "Seperempat",
+        "Empat kali lebih besar",
+        "Sama"
+      ],
+      "answer": 0,
+      "explanation": "4² = 16, jadi seperenambelas."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "senter menyinari dinding dari 50 cm dan 100 cm",
+      "dua lingkaran cahaya dijiplak di kertas",
+      "membandingkan ukuran dan terang kedua lingkaran"
+    ],
+    "safety": [
+      "jangan arahkan senter ke mata orang",
+      "rapikan lantai sebelum bekerja di ruang gelap"
+    ],
+    "pass_if": "Siswa menunjukkan kedua lingkaran dan menjelaskan bahwa cahaya yang sama pada area lebih luas tampak lebih redup."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#29 · 12 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 29 · Bunyi yang menyebar",
+  "cover.title": "Kolom abu Gunung Dukono",
+  "cover.subtitle": "Gunung Dukono di Maluku Utara melontarkan kolom abu sekitar 800 m di atas kawah [1]. Pelajari mengapa bunyi dan energi melemah saat menyebar [2].",
+  "cover.image_caption": "Citra satelit arsip · Dukono",
+  "cover.news_date": "Berita: 6 Des 2026",
+  "cover.place": "Halmahera, Malut",
+  "cover.topic": "Energi yang menyebar",
+  "cover.subject": "Fisika · Gelombang",
+  "quest.1.desc": "Baca tentang kolom abu Dukono",
+  "quest.2.desc": "Gunakan I = P ÷ (4π × r²)",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Bergeser dari 1 km ke 4 km, intensitas bunyi turun menjadi seperenambelas.",
+  "story.title": "Kolom abu tebal condong ke barat",
+  "story.lead": "Gunung Dukono di Maluku Utara melontarkan kolom abu tebal putih kelabu sekitar 800 meter di atas kawah pada pagi 6 Desember [1].",
+  "story.image_caption": "Citra satelit arsip · kolom abu tipis di atas Halmahera",
+  "story.image_credit": "NASA MODIS Rapid Response Team, domain publik",
+  "stat.1.value": "800 m",
+  "stat.2.value": "4 km",
+  "stat.3.value": "Level II",
+  "stat.1.label": "tinggi kolom abu di atas kawah",
+  "stat.2.label": "jarak yang diimbau untuk dijauhi dari kawah",
+  "stat.3.label": "status gunung, yaitu Waspada",
+  "story.body_1": "Petugas Pos Pengamatan Gunung Api Dukono melihat kolom abu pukul 06.39 WIT, condong ke barat [1]. Sehari sebelumnya, kolom abu setinggi 400 meter [1].",
+  "story.body_2": "Gunung tetap berstatus Level II atau Waspada [1]. Warga diimbau menjauh minimal 4 kilometer dari Kawah Malupang Warirang dan memakai masker, karena abu dapat mengganggu pernapasan [1].",
+  "timeline.1.date": "3 Des 2026",
+  "timeline.2.date": "5 Des 2026",
+  "timeline.3.date": "6 Des 2026",
+  "timeline.1.text": "Laporan sebelumnya mencatat kolom abu 100 m [1].",
+  "timeline.2.text": "Kolom abu naik 400 m di atas kawah [1].",
+  "timeline.3.text": "Kolom abu mencapai sekitar 800 m, condong ke barat [1].",
+  "physics.title": "Mengapa bunyi melemah dengan jarak",
+  "physics.body_1": "Bunyi ledakan menyebar ke segala arah, jadi energinya menutupi bola yang makin besar seiring jarak, dan intensitasnya turun [2].",
+  "physics.body_2": "Luas bola adalah 4π × r² [2]. Jadi jika jarak dua kali lipat, intensitas turun menjadi seperempat [2].",
+  "physics.equation": "I = P ÷ (4π × r²)",
+  "physics.equation_name": "Hukum kuadrat terbalik",
+  "legend.1.symbol": "I",
+  "legend.1.meaning": "intensitas",
+  "legend.1.unit": "W/m²",
+  "legend.2.symbol": "P",
+  "legend.2.meaning": "daya sumber",
+  "legend.2.unit": "watt (W)",
+  "legend.3.symbol": "r",
+  "legend.3.meaning": "jarak",
+  "legend.3.unit": "meter (m)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Contoh: ledakan yang memancarkan bunyi 1.000.000 W merata ke segala arah, tanpa rugi.",
+  "example.step_1": "P = 1.000.000 W, r = 1.000 m",
+  "example.step_2": "I = 1.000.000 ÷ 12.566.371",
+  "example.step_3": "I ≈ 0,080 W/m²",
+  "example.result": "I ≈ 0,080 W/m²",
+  "table.h1": "Jarak r (m)",
+  "table.h2": "4π × r² (m²)",
+  "table.h3": "Intensitas I (W/m²)",
+  "table.r1c1": "1.000",
+  "table.r1c2": "12.566.371",
+  "table.r1c3": "0,080",
+  "table.r2c1": "2.000",
+  "table.r2c2": "50.265.482",
+  "table.r2c3": "0,020",
+  "table.r3c1": "4.000",
+  "table.r3c2": "201.061.930",
+  "table.r3c3": "0,005",
+  "table.note": "Tiap kali jarak dua kali lipat, intensitas jadi seperempat.",
+  "graph.title": "Intensitas bunyi pada tiga jarak",
+  "graph.1.label": "1 km",
+  "graph.2.label": "2 km",
+  "graph.3.label": "4 km",
+  "graph.1.value": "0,080 W/m²",
+  "graph.2.value": "0,020 W/m²",
+  "graph.3.value": "0,005 W/m²",
+  "graph.note": "Empat kali lebih jauh memberi seperenambelas intensitas.",
+  "physics.tip": "Kuadratkan jaraknya dulu, lalu kalikan dengan 4π.",
+  "mission.title": "Misi bunyi gunung api",
+  "quiz.answer_key": "Kunci: 1C · 2A · 3B",
+  "quiz.1.question": "Rumus manakah yang memberi intensitas pada jarak r?",
+  "quiz.1.a": "I = P × r",
+  "quiz.1.b": "I = P ÷ r",
+  "quiz.1.c": "I = P ÷ (4π × r²)",
+  "quiz.1.d": "I = 4π × r² ÷ P",
+  "quiz.2.question": "Kamu menjauh dua kali lipat dari sumber bunyi. Apa yang terjadi pada intensitasnya?",
+  "quiz.2.a": "Turun jadi seperempat",
+  "quiz.2.b": "Jadi setengah",
+  "quiz.2.c": "Jadi dua kali",
+  "quiz.2.d": "Tetap sama",
+  "quiz.3.question": "Seberapa jauh warga diimbau menjauh dari kawah?",
+  "quiz.3.a": "1 km",
+  "quiz.3.b": "4 km",
+  "quiz.3.c": "10 km",
+  "quiz.3.d": "100 m",
+  "lab.title": "Lab senter menyebar",
+  "lab.step_1": "Di ruang gelap, sorot kertas di dinding dari 50 cm lalu jiplak lingkarannya.",
+  "lab.step_2": "Mundur hingga senter 100 cm dari dinding, lalu jiplak lagi lingkarannya.",
+  "lab.step_3": "Bandingkan kedua lingkaran dan seberapa terang masing-masing.",
+  "lab.question": "Mengapa cahaya tampak lebih redup saat menutupi area lebih luas?",
+  "badge.name": "Penyebar Gelombang",
+  "badge.text": "Kamu tahu mengapa bunyi melemah saat menyebar.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Kolom abu",
+  "glossary.1.def": "Awan abu dan gas yang naik dari kawah gunung api.",
+  "glossary.2.term": "Intensitas",
+  "glossary.2.def": "Daya yang melewati tiap meter persegi, dalam W/m².",
+  "glossary.3.term": "Status gunung api",
+  "glossary.3.def": "Tingkat peringatan yang memberi tahu seberapa aktif gunung api.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Mount Dukono in North Maluku emits 800-meter high crater plume to west, 6 Des 2026",
+  "source.2": "[2] OpenStax, University Physics Volume 1, 17.3 Sound Intensity (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: NASA Earth Observatory / Lauren Dauphin (Landsat, USGS); NASA MODIS Rapid Response Team. Citra arsip domain publik.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-12"
+}

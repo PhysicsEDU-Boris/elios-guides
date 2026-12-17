@@ -147,6 +147,84 @@
       "pages": 4
     },
     {
+      "revision": "d960f253d0514c6808090c63946157c0f1887c2806991c510e6e5d0788283a53",
+      "date": "2026-12-12",
+      "issue": "29",
+      "slug": "mount-dukono-ash-plume-inverse-square",
+      "xp": 60,
+      "title": {
+        "en": "Mount Dukono's ash plume",
+        "id": "Kolom abu Gunung Dukono"
+      },
+      "topic": {
+        "en": "Spreading energy",
+        "id": "Energi yang menyebar"
+      },
+      "cover": {
+        "en": "issues/2026-12-12/elios-guide-29-mount-dukono-ash-plume-inverse-square-cover-en.png",
+        "id": "issues/2026-12-12/elios-guide-29-mount-dukono-ash-plume-inverse-square-cover-id.png"
+      },
+      "pdf": {
+        "en": "issues/2026-12-12/elios-guide-29-mount-dukono-ash-plume-inverse-square-en.pdf",
+        "id": "issues/2026-12-12/elios-guide-29-mount-dukono-ash-plume-inverse-square-id.pdf"
+      },
+      "content": {
+        "en": "issues/2026-12-12/en.json",
+        "id": "issues/2026-12-12/id.json"
+      },
+      "schema": 2,
+      "theme": "air",
+      "photo": {
+        "src": "issues/2026-12-12/photo.jpg",
+        "thumb": "issues/2026-12-12/photo-800.jpg",
+        "w": 2000,
+        "h": 1250,
+        "caption": {
+          "en": "Archive satellite image · Dukono",
+          "id": "Citra satelit arsip · Dukono"
+        },
+        "credit": "NASA Earth Observatory / Lauren Dauphin, Landsat data from USGS",
+        "license": "Public domain (NASA)",
+        "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/ever-restless-mount-dukono-erupts/dukonovolcano_oli2_20260513_lrg.jpg"
+      },
+      "content_sha": {
+        "en": "e7840e677c49cc6b1d8a1c300c77db0c85a12349e7d656506700d2ccbf522b37",
+        "id": "467bc7006baa0d416bb8d4e01910e3ba55060f1137575a121603330e3881800f"
+      },
+      "xp_parts": {
+        "story": 10,
+        "physics": 20,
+        "quiz": 10,
+        "lab": 20
+      },
+      "formula": "inverse-square",
+      "sources": [
+        "en.antaranews.com/news/447783/mount-dukono-in-north-maluku-emits-800-meter-high-crater-plume-to-west",
+        "openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity"
+      ],
+      "terms": [
+        "ash",
+        "distance",
+        "drift",
+        "dukono",
+        "energy",
+        "eruption",
+        "halmahera",
+        "intensity",
+        "inverse",
+        "maluku",
+        "mount",
+        "plume",
+        "sound",
+        "spreading",
+        "square",
+        "thick",
+        "volcano",
+        "west"
+      ],
+      "pages": 4
+    },
+    {
       "revision": "afe7a1f2c519fd5e652d604c85876aaa1ed57afc3d9bd9340b79823d69bf8543",
       "date": "2026-12-10",
       "issue": "27",
@@ -1688,5 +1766,5 @@
       }
     }
   ],
-  "updated": "2026-12-17T10:10:14+07:00"
+  "updated": "2026-12-17T10:11:39+07:00"
 }
