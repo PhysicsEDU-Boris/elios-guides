@@ -34,8 +34,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Cooling_towers_of_a_nuclear_power_plant.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Vsatinet / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_close_view%2C_D%C3%A4niken%2C_Solothurn.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Christian David / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 25,
@@ -170,7 +180,7 @@
   "footer.credit": "ELIOS Guides · Edisi 23 · Efisiensi",
   "cover.title": "PLTN pertama Indonesia",
   "cover.subtitle": "Indonesia merencanakan PLTN pertama pada 2032, mulai dari 500 MW [1]. Pelajari mengapa hanya sebagian kalor PLTN jadi listrik [2].",
-  "cover.image_caption": "Ilustrasi ELIOS · Efisiensi",
+  "cover.image_caption": "Foto arsip · menara pendingin PLTN",
   "cover.news_date": "Berita: 3 Des 2026",
   "cover.place": "Jakarta",
   "cover.topic": "Rencana tenaga nuklir",
@@ -184,8 +194,8 @@
   "cover.fun_fact": "Untuk mengirim listrik 500 MW dengan efisiensi 35%, reaktor harus menghasilkan kalor sekitar 1.429 MW.",
   "story.title": "Rencana reaktor kecil untuk 2032",
   "story.lead": "Pejabat Kementerian ESDM Satya Hangga Yudha Widya Putra mengatakan pada 3 Desember bahwa Indonesia merencanakan PLTN reaktor modular kecil (SMR) pada 2032 [1].",
-  "story.image_caption": "Ilustrasi ELIOS · Efisiensi",
-  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "story.image_caption": "Foto arsip · menara pendingin PLTN Gösgen di Swiss",
+  "story.image_credit": "Christian David / Wikimedia Commons, CC BY-SA 4.0",
   "stat.1.value": "500 MW",
   "stat.2.value": "44 GW",
   "stat.3.value": "2032",
@@ -284,7 +294,7 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
   "label.quest_map": "PETA MISIMU",
   "label.fun_fact": "TAHUKAH KAMU?",
   "label.timeline": "LINIMASA",

@@ -34,8 +34,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Cooling_towers_of_a_nuclear_power_plant.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Vsatinet / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_close_view%2C_D%C3%A4niken%2C_Solothurn.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Christian David / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 25,
@@ -143,7 +153,7 @@
   "footer.credit": "ELIOS Guides · Issue 23 · Efficiency",
   "cover.title": "Indonesia's first nuclear plant",
   "cover.subtitle": "Indonesia plans its first nuclear power plant by 2032, starting at 500 MW [1]. Learn why only part of a plant's heat becomes electricity [2].",
-  "cover.image_caption": "ELIOS illustration · Efficiency",
+  "cover.image_caption": "Archive photo · nuclear cooling towers",
   "cover.news_date": "News: 3 Dec 2026",
   "cover.place": "Jakarta",
   "cover.topic": "Nuclear power plans",
@@ -157,8 +167,8 @@
   "cover.fun_fact": "To send out 500 MW of electricity at 35% efficiency, a reactor must make about 1,429 MW of heat.",
   "story.title": "A small reactor plan for 2032",
   "story.lead": "Energy ministry official Satya Hangga Yudha Widya Putra said on 3 December that Indonesia plans a small modular reactor (SMR) nuclear power plant by 2032 [1].",
-  "story.image_caption": "ELIOS illustration · Efficiency",
-  "story.image_credit": "ELIOS Guides illustration",
+  "story.image_caption": "Archive photo · the cooling tower of the Gösgen nuclear plant in Switzerland",
+  "story.image_credit": "Christian David / Wikimedia Commons, CC BY-SA 4.0",
   "stat.1.value": "500 MW",
   "stat.2.value": "44 GW",
   "stat.3.value": "2032",
@@ -257,6 +267,6 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Images: ELIOS illustrations, no news photos.",
+  "credit.images": "Archive photos from Wikimedia Commons; credits are shown with each photo.",
   "_date": "2026-12-03"
 }
