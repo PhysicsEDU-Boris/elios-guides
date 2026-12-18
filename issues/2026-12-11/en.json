@@ -1,0 +1,274 @@
+{
+  "_example": false,
+  "_issue": "28",
+  "_slug": "basarnas-rescue-boats-buoyancy",
+  "_theme": "water",
+  "_formula": "buoyancy",
+  "_keywords": [
+    "basarnas",
+    "rescue",
+    "vessels",
+    "buoyant",
+    "buoyancy",
+    "float",
+    "boats",
+    "water"
+  ],
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesia's Basarnas deploys 21,000 personnel for year-end holidays",
+      "short": "Basarnas deploys 21,000 personnel for year-end holidays",
+      "date": "2026-12-10",
+      "url": "https://en.antaranews.com/news/448979/indonesias-basarnas-deploys-21000-personnel-for-year-end-holidays",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "11.7 Archimedes' Principle",
+      "short": "11.7 Archimedes' Principle",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/R%C3%A4ddningsb%C3%A5ten_Elias.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Alf knutsen / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/RescueODdFellowMalaren_HansCarlsson.jpg",
+      "license": "Public domain",
+      "credit": "Sjöräddningssällskapet / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 100.5,
+  "_graph.2.raw": 200.9,
+  "_graph.3.raw": 301.4,
+  "_answers": {
+    "1": "c",
+    "2": "a",
+    "3": "d"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "The buoyant force is the weight of the water pushed aside, Fb = ρ × g × V.",
+      "wrong": {
+        "a": "This leaves out g and divides instead.",
+        "b": "You cannot add a density, g and a volume.",
+        "d": "This is upside down."
+      }
+    },
+    "2": {
+      "why": "1025 × 9.8 × 0.02 = 200.9 N.",
+      "wrong": {
+        "b": "20.1 N leaves out a factor of 10.",
+        "c": "2009 N is ten times too big.",
+        "d": "1034.8 adds the numbers."
+      }
+    },
+    "3": {
+      "why": "Basarnas is deploying 81 vessels.",
+      "wrong": {
+        "a": "18 swaps the digits.",
+        "b": "8 is far too few.",
+        "c": "810 is ten times too many."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What is the unit of buoyant force?",
+      "options": [
+        "newton",
+        "kg/m³",
+        "m³",
+        "litre"
+      ],
+      "answer": 0,
+      "explanation": "Buoyant force is a force, so it is in newtons."
+    },
+    {
+      "question": "How many cubic metres is 30 litres?",
+      "options": [
+        "0.03 m³",
+        "0.3 m³",
+        "3 m³",
+        "30 m³"
+      ],
+      "answer": 0,
+      "explanation": "Divide by 1000: 30 ÷ 1000 = 0.03 m³."
+    },
+    {
+      "question": "An object floats when the buoyant force is…",
+      "options": [
+        "equal to its weight",
+        "zero",
+        "half its weight",
+        "always 100 N"
+      ],
+      "answer": 0,
+      "explanation": "A floating object sinks just enough for the push up to match its weight."
+    },
+    {
+      "question": "How many personnel is Basarnas deploying?",
+      "options": [
+        "21,000",
+        "2,100",
+        "210",
+        "210,000"
+      ],
+      "answer": 0,
+      "explanation": "Basarnas is deploying 21,000 personnel."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "the clay ball sinking",
+      "the same clay floating as a boat",
+      "the number of coins the boat held"
+    ],
+    "safety": [
+      "wipe up spilled water so nobody slips",
+      "wash hands after using clay and coins"
+    ],
+    "pass_if": "The student links the boat shape to pushing aside more water and a bigger buoyant force."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#28 · 11 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 28 · Floating",
+  "cover.title": "Rescue boats for the holidays",
+  "cover.subtitle": "Indonesia's search and rescue agency is readying boats and crews for the year-end holidays [1]. Learn why boats and life jackets float [2].",
+  "cover.image_caption": "Archive photo · a rescue boat",
+  "cover.news_date": "News: 10 Dec 2026",
+  "cover.place": "Indonesia",
+  "cover.topic": "Floating",
+  "cover.subject": "Physics · Water",
+  "quest.1.desc": "Read about the holiday rescue teams",
+  "quest.2.desc": "Use Fb = ρ × g × V",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "A life jacket that pushes aside 0.02 m³ of seawater gets an upward push of about 200.9 N.",
+  "story.title": "Rescuers on standby for year-end trips",
+  "story.lead": "Indonesia's National Search and Rescue Agency (Basarnas) is deploying 81 vessels, six helicopters and 21,000 personnel for the 2026 Christmas and 2027 New Year holidays [1].",
+  "story.image_caption": "Archive photo · a sea rescue boat on Lake Mälaren, Sweden",
+  "story.image_credit": "Sjöräddningssällskapet / Wikimedia Commons, Public domain",
+  "stat.1.value": "81",
+  "stat.2.value": "21,000",
+  "stat.3.value": "2027",
+  "stat.1.label": "rescue vessels on standby",
+  "stat.2.label": "search and rescue personnel deployed",
+  "stat.3.label": "year the bad-weather warning runs into",
+  "story.body_1": "Rescue teams are getting ready for accidents and bad weather during the busy holiday travel season [1]. The weather agency BMKG has warned that extreme weather may continue through early 2027 [1].",
+  "story.body_2": "Boats, helicopters and crews will work together so help can reach people quickly on land and at sea [1]. Every rescue boat and life jacket depends on the same rule: water pushes up on anything that sits in it.",
+  "timeline.1.date": "10 Dec",
+  "timeline.2.date": "Christmas",
+  "timeline.3.date": "Early 2027",
+  "timeline.1.text": "Basarnas sets out its holiday deployment [1].",
+  "timeline.2.text": "Holiday travel begins with rescue teams on standby [1].",
+  "timeline.3.text": "BMKG says extreme weather may last until then [1].",
+  "physics.title": "Why boats and life jackets float",
+  "physics.body_1": "Archimedes' principle says the upward buoyant force equals the weight of the water an object pushes aside [2]. So Fb = ρ × g × V, where V is the volume of water moved.",
+  "physics.body_2": "A life jacket is light but bulky, so it pushes aside a lot of water for little weight. The upward push is bigger than its weight, and it helps hold a person's head above water.",
+  "physics.equation": "Fb = ρ × g × V",
+  "physics.equation_name": "Buoyant force",
+  "legend.1.symbol": "Fb",
+  "legend.1.meaning": "buoyant force",
+  "legend.1.unit": "newton (N)",
+  "legend.2.symbol": "ρ",
+  "legend.2.meaning": "density of the water",
+  "legend.2.unit": "kg/m³",
+  "legend.3.symbol": "g",
+  "legend.3.meaning": "pull of gravity per kilogram",
+  "legend.3.unit": "m/s²",
+  "legend.4.symbol": "V",
+  "legend.4.meaning": "volume of water pushed aside",
+  "legend.4.unit": "m³",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Seawater ρ = 1025 kg/m³, g = 9.8 m/s². Volumes of 10, 20 and 30 litres are examples.",
+  "example.step_1": "ρ = 1025, g = 9.8, V = 0.02 m³",
+  "example.step_2": "Fb = 1025 × 9.8 × 0.02",
+  "example.step_3": "Fb = 200.9 N",
+  "example.result": "Fb = 200.9 N",
+  "table.h1": "Volume V (m³)",
+  "table.h2": "ρ (kg/m³)",
+  "table.h3": "Fb (N)",
+  "table.r1c1": "0.01",
+  "table.r1c2": "1025",
+  "table.r1c3": "100.5",
+  "table.r2c1": "0.02",
+  "table.r2c2": "1025",
+  "table.r2c3": "200.9",
+  "table.r3c1": "0.03",
+  "table.r3c2": "1025",
+  "table.r3c3": "301.4",
+  "table.note": "Push aside twice the water and the push up doubles.",
+  "graph.title": "Buoyant force for three volumes",
+  "graph.1.label": "10 L",
+  "graph.2.label": "20 L",
+  "graph.3.label": "30 L",
+  "graph.1.value": "100.5 N",
+  "graph.2.value": "200.9 N",
+  "graph.3.value": "301.4 N",
+  "graph.note": "The more water a float pushes aside, the bigger the push up. 1 m³ is 1000 litres.",
+  "physics.tip": "Change litres to cubic metres before you use the formula: divide by 1000, so 20 L is 0.02 m³.",
+  "mission.title": "Floating rescue mission",
+  "quiz.answer_key": "Answer key: 1C · 2A · 3D",
+  "quiz.1.question": "Which formula gives the buoyant force?",
+  "quiz.1.a": "Fb = ρ ÷ V",
+  "quiz.1.b": "Fb = ρ + g + V",
+  "quiz.1.c": "Fb = ρ × g × V",
+  "quiz.1.d": "Fb = V ÷ (ρ × g)",
+  "quiz.2.question": "A float pushes aside 0.02 m³ of seawater (ρ = 1025, g = 9.8). What is Fb?",
+  "quiz.2.a": "200.9 N",
+  "quiz.2.b": "20.1 N",
+  "quiz.2.c": "2009 N",
+  "quiz.2.d": "1034.8 N",
+  "quiz.3.question": "How many vessels is Basarnas deploying for the holidays?",
+  "quiz.3.a": "18",
+  "quiz.3.b": "8",
+  "quiz.3.c": "810",
+  "quiz.3.d": "81",
+  "lab.title": "Clay boat lab",
+  "lab.step_1": "Drop a ball of modelling clay into a bowl of water and watch it sink.",
+  "lab.step_2": "Shape the same clay into a wide boat and float it on the water.",
+  "lab.step_3": "Add coins one at a time until the boat sinks, and count them.",
+  "lab.question": "Why does the same clay float when it is shaped like a boat?",
+  "badge.name": "Float Finder",
+  "badge.text": "You worked out the push that keeps a boat afloat.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Buoyant force",
+  "glossary.1.def": "The upward push of a liquid on an object in it.",
+  "glossary.2.term": "Basarnas",
+  "glossary.2.def": "Indonesia's National Search and Rescue Agency.",
+  "glossary.3.term": "Density",
+  "glossary.3.def": "How much mass is packed into each cubic metre, in kg/m³.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, Basarnas deploys 21,000 personnel for year-end holidays, 10 Dec 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 11.7 Archimedes' Principle (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Archive photos from Wikimedia Commons; credits are shown with each photo.",
+  "_date": "2026-12-11"
+}

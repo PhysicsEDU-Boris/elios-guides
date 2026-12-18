@@ -1,0 +1,37 @@
+[
+  {
+    "item": "story, stats, timeline",
+    "claim": "81 vessels, six helicopters, 21,000 personnel for the 2026 Christmas and 2027 New Year holidays; BMKG warning through early 2027",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page, published 10 Dec 2026."
+  },
+  {
+    "item": "physics",
+    "claim": "Buoyant force = weight of displaced fluid, Fb = ρ × g × V",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the OpenStax page."
+  },
+  {
+    "item": "physics.body_2, story.body_2 last sentence",
+    "claim": "A life jacket is light but bulky, so the push up exceeds its weight",
+    "source": "general physics",
+    "pass": true,
+    "note": "Plain reasoning, no figures."
+  },
+  {
+    "item": "example, table, graph, fun fact",
+    "claim": "ρ = 1025 kg/m³ (seawater), g = 9.8 m/s²; V = 0.01, 0.02, 0.03 m³ give 100.5, 200.9, 301.4 N",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Example volumes stated in physics.assumptions."
+  },
+  {
+    "item": "images",
+    "claim": "No photos",
+    "source": "none",
+    "pass": true,
+    "note": "Both image slots are empty, so the PDF shows the ELIOS formula cover and illustration."
+  }
+]
