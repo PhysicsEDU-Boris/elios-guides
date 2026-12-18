@@ -36,8 +36,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%E5%8F%97%E9%A2%B1%E9%A2%A8%E5%B0%BC%E4%BC%AF%E7%89%B9%E6%90%8D%E5%82%B7%E7%9A%84%E7%99%BD%E8%89%B2%E9%99%8B%E5%B1%8B.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Outlookxp / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/EF0_damage_in_Avon_Park%2C_Florida.jpg",
+      "license": "CC BY 4.0",
+      "credit": "Brandon Moore / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 150,
@@ -145,7 +155,7 @@
   "footer.credit": "ELIOS Guides · Issue 31 · Turning force",
   "cover.title": "Alert for the holiday weather",
   "cover.subtitle": "Four Indonesian provinces are on disaster alert before the holidays [1]. Learn why a roof sheet is easiest to lever up at its edge [2].",
-  "cover.image_caption": "ELIOS illustration · Turning force",
+  "cover.image_caption": "Archive photo · a typhoon-damaged house",
   "cover.news_date": "News: 14 Dec 2026",
   "cover.place": "Indonesia",
   "cover.topic": "Turning force",
@@ -159,8 +169,8 @@
   "cover.fun_fact": "A 300 N push 2 m from a roof's nails turns it with 600 N·m, four times more than at 0.5 m.",
   "story.title": "Four provinces on disaster alert",
   "story.lead": "Four provinces, including Aceh, Riau, West Java and East Java, have declared disaster alert status ahead of the 2026 Christmas and 2027 New Year holidays [1].",
-  "story.image_caption": "ELIOS illustration · Turning force",
-  "story.image_credit": "ELIOS Guides illustration",
+  "story.image_caption": "Archive photo · roof damage after strong winds in Florida, USA",
+  "story.image_credit": "Brandon Moore / Wikimedia Commons, CC BY 4.0",
   "stat.1.value": "70",
   "stat.2.value": "12",
   "stat.3.value": "2027",
@@ -259,6 +269,6 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Images: ELIOS illustrations, no news photos.",
+  "credit.images": "Archive photos from Wikimedia Commons; credits are shown with each photo.",
   "_date": "2026-12-15"
 }

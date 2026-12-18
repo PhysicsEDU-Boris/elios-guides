@@ -36,8 +36,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%E5%8F%97%E9%A2%B1%E9%A2%A8%E5%B0%BC%E4%BC%AF%E7%89%B9%E6%90%8D%E5%82%B7%E7%9A%84%E7%99%BD%E8%89%B2%E9%99%8B%E5%B1%8B.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Outlookxp / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/EF0_damage_in_Avon_Park%2C_Florida.jpg",
+      "license": "CC BY 4.0",
+      "credit": "Brandon Moore / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 150,
@@ -172,7 +182,7 @@
   "footer.credit": "ELIOS Guides · Edisi 31 · Gaya putar",
   "cover.title": "Siaga cuaca jelang libur",
   "cover.subtitle": "Empat provinsi menetapkan status siaga bencana menjelang libur [1]. Pelajari mengapa atap seng paling mudah terangkat di tepinya [2].",
-  "cover.image_caption": "Ilustrasi ELIOS · Gaya putar",
+  "cover.image_caption": "Foto arsip · rumah rusak akibat topan",
   "cover.news_date": "Berita: 14 Des 2026",
   "cover.place": "Indonesia",
   "cover.topic": "Gaya putar",
@@ -186,8 +196,8 @@
   "cover.fun_fact": "Dorongan 300 N pada jarak 2 m dari paku atap memutar dengan 600 N·m, empat kali lipat dibanding pada 0,5 m.",
   "story.title": "Empat provinsi siaga bencana",
   "story.lead": "Empat provinsi, termasuk Aceh, Riau, Jawa Barat dan Jawa Timur, menetapkan status siaga bencana menjelang libur Natal 2026 dan Tahun Baru 2027 [1].",
-  "story.image_caption": "Ilustrasi ELIOS · Gaya putar",
-  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "story.image_caption": "Foto arsip · atap rusak setelah angin kencang di Florida, AS",
+  "story.image_credit": "Brandon Moore / Wikimedia Commons, CC BY 4.0",
   "stat.1.value": "70",
   "stat.2.value": "12",
   "stat.3.value": "2027",
@@ -286,7 +296,7 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
   "label.quest_map": "PETA MISIMU",
   "label.fun_fact": "TAHUKAH KAMU?",
   "label.timeline": "LINIMASA",
