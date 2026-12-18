@@ -34,8 +34,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Benoa_Bali_Indonesia-Petamina-tank-truck-01.jpg",
+      "license": "CC BY-SA 3.0",
+      "credit": "CEphoto, Uwe Aranas / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dieselpump_Preem_Avesta.jpg",
+      "license": "CC BY 3.0",
+      "credit": "Calle Eklund/V-wolf / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 46.7,
@@ -143,7 +153,7 @@
   "footer.credit": "ELIOS Guides · Issue 25 · Fuel energy",
   "cover.title": "Indonesia's fuel subsidy bill",
   "cover.subtitle": "Indonesia will not raise energy subsidies this year [1]. Learn how much energy each kilogram of fuel holds [2].",
-  "cover.image_caption": "ELIOS illustration · Fuel energy",
+  "cover.image_caption": "Archive photo · a fuel tanker in Bali",
   "cover.news_date": "News: 4 Dec 2026",
   "cover.place": "Indonesia",
   "cover.topic": "Fuel energy",
@@ -157,8 +167,8 @@
   "cover.fun_fact": "One kilogram of gasoline holds about 46.7 MJ, so 20 kg holds about 934 MJ.",
   "story.title": "No bigger energy subsidy this year",
   "story.lead": "The Indonesian government will not raise energy subsidies for the rest of 2026, Airlangga Hartarto told reporters in Jakarta on Friday [1].",
-  "story.image_caption": "ELIOS illustration · Fuel energy",
-  "story.image_credit": "ELIOS Guides illustration",
+  "story.image_caption": "Archive photo · a diesel pump at a filling station in Sweden",
+  "story.image_credit": "Calle Eklund/V-wolf / Wikimedia Commons, CC BY 3.0",
   "stat.1.value": "Rp800T",
   "stat.2.value": "23–24%",
   "stat.3.value": "Rp338T",
@@ -257,6 +267,6 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Images: ELIOS illustrations, no news photos.",
+  "credit.images": "Archive photos from Wikimedia Commons; credits are shown with each photo.",
   "_date": "2026-12-05"
 }

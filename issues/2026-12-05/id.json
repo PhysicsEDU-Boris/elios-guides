@@ -34,8 +34,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Benoa_Bali_Indonesia-Petamina-tank-truck-01.jpg",
+      "license": "CC BY-SA 3.0",
+      "credit": "CEphoto, Uwe Aranas / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dieselpump_Preem_Avesta.jpg",
+      "license": "CC BY 3.0",
+      "credit": "Calle Eklund/V-wolf / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 46.7,
@@ -170,7 +180,7 @@
   "footer.credit": "ELIOS Guides · Edisi 25 · Energi bahan bakar",
   "cover.title": "Tagihan subsidi BBM Indonesia",
   "cover.subtitle": "Indonesia tidak menaikkan subsidi energi tahun ini [1]. Pelajari berapa energi yang tersimpan dalam tiap kilogram bahan bakar [2].",
-  "cover.image_caption": "Ilustrasi ELIOS · Energi bahan bakar",
+  "cover.image_caption": "Foto arsip · truk tangki BBM di Bali",
   "cover.news_date": "Berita: 4 Des 2026",
   "cover.place": "Indonesia",
   "cover.topic": "Energi bahan bakar",
@@ -184,8 +194,8 @@
   "cover.fun_fact": "Satu kilogram bensin menyimpan sekitar 46,7 MJ, jadi 20 kg menyimpan sekitar 934 MJ.",
   "story.title": "Tidak ada tambahan subsidi energi tahun ini",
   "story.lead": "Pemerintah Indonesia tidak akan menaikkan subsidi energi hingga akhir 2026, kata Airlangga Hartarto kepada wartawan di Jakarta pada hari Jumat [1].",
-  "story.image_caption": "Ilustrasi ELIOS · Energi bahan bakar",
-  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "story.image_caption": "Foto arsip · pompa solar di sebuah SPBU di Swedia",
+  "story.image_credit": "Calle Eklund/V-wolf / Wikimedia Commons, CC BY 3.0",
   "stat.1.value": "Rp800T",
   "stat.2.value": "23–24%",
   "stat.3.value": "Rp338T",
@@ -284,7 +294,7 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
   "label.quest_map": "PETA MISIMU",
   "label.fun_fact": "TAHUKAH KAMU?",
   "label.timeline": "LINIMASA",
