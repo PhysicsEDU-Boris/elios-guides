@@ -1,0 +1,312 @@
+{
+  "_example": false,
+  "_issue": "23",
+  "_slug": "indonesia-first-nuclear-reactor-plan",
+  "_theme": "energy",
+  "_formula": "efficiency",
+  "_keywords": [
+    "nuclear",
+    "reactor",
+    "energy",
+    "power",
+    "plant",
+    "efficiency"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesia plans to develop first nuclear power plant by 2032",
+      "short": "Indonesia plans to develop first nuclear power plant by 2032",
+      "date": "2026-12-03",
+      "url": "https://en.antaranews.com/news/447135/indonesia-plans-to-develop-first-nuclear-power-plant-by-2032",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "7.6 Conservation of Energy",
+      "short": "7.6 Conservation of Energy",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Cooling_towers_of_a_nuclear_power_plant.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Vsatinet / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_close_view%2C_D%C3%A4niken%2C_Solothurn.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Christian David / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 25,
+  "_graph.2.raw": 35,
+  "_graph.3.raw": 42,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Efisiensi adalah energi berguna keluar dibagi energi masuk, dikali 100%.",
+      "wrong": {
+        "a": "Mengalikan energi tidak memberi bagian.",
+        "c": "Ein − Eout adalah energi terbuang, bukan efisiensi.",
+        "d": "Ein ÷ Eout terbalik dan hasilnya lebih dari 1."
+      }
+    },
+    "2": {
+      "why": "350 ÷ 1000 × 100% = 35%.",
+      "wrong": {
+        "b": "65% adalah bagian yang terbuang sebagai kalor.",
+        "c": "Efisiensi tidak pernah lebih dari 100%.",
+        "d": "3,5% salah membagi dengan 1000 MJ."
+      }
+    },
+    "3": {
+      "why": "Target pertamanya 500 megawatt.",
+      "wrong": {
+        "a": "44 adalah target dalam gigawatt untuk 2060.",
+        "b": "11 adalah target persen bauran pada 2060.",
+        "d": "2032 adalah tahun pembangunan dimulai."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa arti Ein?",
+      "options": [
+        "Energi masuk",
+        "Energi hilang",
+        "Arus listrik",
+        "Kecepatan mesin"
+      ],
+      "answer": 0,
+      "explanation": "Ein adalah seluruh energi yang masuk ke mesin."
+    },
+    {
+      "question": "Bisakah pembangkit punya efisiensi 120%?",
+      "options": [
+        "Bisa",
+        "Tidak bisa",
+        "Hanya malam hari",
+        "Hanya PLTN"
+      ],
+      "answer": 1,
+      "explanation": "Tidak ada mesin yang mengeluarkan energi lebih dari yang masuk."
+    },
+    {
+      "question": "Eout = 420 MJ dan Ein = 1000 MJ. Berapa η?",
+      "options": [
+        "4,2%",
+        "42%",
+        "58%",
+        "420%"
+      ],
+      "answer": 1,
+      "explanation": "420 ÷ 1000 × 100% = 42%."
+    },
+    {
+      "question": "Ke mana sebagian besar energi yang hilang di pembangkit?",
+      "options": [
+        "Kalor buangan",
+        "Uranium tambahan",
+        "Listrik ekstra",
+        "Hanya bunyi"
+      ],
+      "answer": 0,
+      "explanation": "Energi yang hilang sebagian besar keluar sebagai kalor ke air pendingin dan udara."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "bola dijatuhkan dari 100 cm di samping penggaris",
+      "tinggi pantulan dicatat",
+      "efisiensi dihitung dalam persen"
+    ],
+    "safety": [
+      "pakai bola lunak di dalam ruang, jauh dari jendela",
+      "jangan berdiri di kursi untuk menjatuhkan bola"
+    ],
+    "pass_if": "Siswa menunjukkan tinggi jatuh dan pantulan, persen yang benar, dan menyebut energi yang hilang menjadi kalor dan bunyi."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#23 · 03 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 23 · Efisiensi",
+  "cover.title": "PLTN pertama Indonesia",
+  "cover.subtitle": "Indonesia merencanakan PLTN pertama pada 2032, mulai dari 500 MW [1]. Pelajari mengapa hanya sebagian kalor PLTN jadi listrik [2].",
+  "cover.image_caption": "Foto arsip · menara pendingin PLTN",
+  "cover.news_date": "Berita: 3 Des 2026",
+  "cover.place": "Jakarta",
+  "cover.topic": "Rencana tenaga nuklir",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca tentang rencana PLTN",
+  "quest.2.desc": "Gunakan η = Eout ÷ Ein × 100%",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Untuk mengirim listrik 500 MW dengan efisiensi 35%, reaktor harus menghasilkan kalor sekitar 1.429 MW.",
+  "story.title": "Rencana reaktor kecil untuk 2032",
+  "story.lead": "Pejabat Kementerian ESDM Satya Hangga Yudha Widya Putra mengatakan pada 3 Desember bahwa Indonesia merencanakan PLTN reaktor modular kecil (SMR) pada 2032 [1].",
+  "story.image_caption": "Foto arsip · menara pendingin PLTN Gösgen di Swiss",
+  "story.image_credit": "Christian David / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "500 MW",
+  "stat.2.value": "44 GW",
+  "stat.3.value": "2032",
+  "stat.1.label": "target daya nuklir pertama",
+  "stat.2.label": "target kapasitas nuklir 2060",
+  "stat.3.label": "tahun pembangunan direncanakan mulai",
+  "story.body_1": "Rencana ini masuk RUPTL 2025–2034 [1]. Pembangunan 500 megawatt pertama direncanakan mulai pada 2032 di sistem kelistrikan Sumatra dan Kalimantan [1].",
+  "story.body_2": "Sekjen Dewan Energi Nasional Dadan Kusdiana mengatakan PLTN pertama ditargetkan beroperasi antara 2032 dan 2034 [1]. Targetnya 44 gigawatt pada 2060, saat nuklir menjadi lebih dari 11% bauran energi, naik dari 0,5% [1].",
+  "timeline.1.date": "2025",
+  "timeline.2.date": "2032",
+  "timeline.3.date": "2060",
+  "timeline.1.text": "RUPTL 2025–2034 memuat tenaga nuklir [1].",
+  "timeline.2.text": "Pembangunan 500 MW pertama direncanakan mulai [1].",
+  "timeline.3.text": "Target: 44 GW tenaga nuklir [1].",
+  "physics.title": "Ke mana kalor pembangkit pergi",
+  "physics.body_1": "PLTN memakai kalor dari pembelahan uranium untuk mendidihkan air. Uapnya memutar turbin dan generator, tetapi hanya sebagian kalor yang menjadi listrik [2].",
+  "physics.body_2": "Efisiensi adalah energi berguna yang keluar dibagi energi yang masuk [2]. OpenStax mencatat PLTN umumnya 35% dan PLTU batu bara 42% [2].",
+  "physics.equation": "η = Eout ÷ Ein × 100%",
+  "physics.equation_name": "Efisiensi",
+  "legend.1.symbol": "η",
+  "legend.1.meaning": "efisiensi",
+  "legend.1.unit": "persen (%)",
+  "legend.2.symbol": "Eout",
+  "legend.2.meaning": "energi berguna keluar",
+  "legend.2.unit": "joule (J)",
+  "legend.3.symbol": "Ein",
+  "legend.3.meaning": "energi masuk",
+  "legend.3.unit": "joule (J)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Contoh: kalor 1000 MJ masuk. Sisa energinya keluar sebagai kalor buangan.",
+  "example.step_1": "Ein = 1000 MJ, Eout = 350 MJ",
+  "example.step_2": "η = 350 ÷ 1000 × 100%",
+  "example.step_3": "η = 0,35 × 100%",
+  "example.result": "η = 35%",
+  "table.h1": "Eout (MJ)",
+  "table.h2": "Ein (MJ)",
+  "table.h3": "Efisiensi η (%)",
+  "table.r1c1": "250",
+  "table.r1c2": "1000",
+  "table.r1c3": "25",
+  "table.r2c1": "350",
+  "table.r2c2": "1000",
+  "table.r2c3": "35",
+  "table.r3c1": "420",
+  "table.r3c2": "1000",
+  "table.r3c3": "42",
+  "table.note": "Kalor masuk sama, listrik keluar lebih, efisiensi naik.",
+  "graph.title": "Efisiensi untuk tiga keluaran listrik",
+  "graph.1.label": "250 MJ",
+  "graph.2.label": "350 MJ",
+  "graph.3.label": "420 MJ",
+  "graph.1.value": "25%",
+  "graph.2.value": "35%",
+  "graph.3.value": "42%",
+  "graph.note": "Dari kalor 1000 MJ, listrik 350 MJ sama dengan 35% yang dicatat OpenStax untuk PLTN.",
+  "physics.tip": "Pakai satuan yang sama untuk Eout dan Ein, lalu kalikan 100 agar jadi persen.",
+  "mission.title": "Misi pembangkit listrik",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Rumus manakah yang memberi efisiensi?",
+  "quiz.1.a": "η = Ein × Eout",
+  "quiz.1.b": "η = Eout ÷ Ein × 100%",
+  "quiz.1.c": "η = Ein − Eout",
+  "quiz.1.d": "η = Ein ÷ Eout",
+  "quiz.2.question": "Pembangkit menerima kalor 1000 MJ dan mengirim listrik 350 MJ. Berapa efisiensinya?",
+  "quiz.2.a": "35%",
+  "quiz.2.b": "65%",
+  "quiz.2.c": "350%",
+  "quiz.2.d": "3,5%",
+  "quiz.3.question": "Berapa target daya pertama rencana nuklir Indonesia?",
+  "quiz.3.a": "44 MW",
+  "quiz.3.b": "11 MW",
+  "quiz.3.c": "500 MW",
+  "quiz.3.d": "2032 MW",
+  "lab.title": "Lab efisiensi bola memantul",
+  "lab.step_1": "Jatuhkan bola dari 100 cm di samping penggaris atau meteran di dinding.",
+  "lab.step_2": "Rekam atau amati pantulannya, lalu catat setinggi apa bola kembali.",
+  "lab.step_3": "Hitung η = tinggi pantulan ÷ 100 cm × 100%.",
+  "lab.question": "Ke mana energi yang hilang dari bola itu pergi?",
+  "badge.name": "Perencana Daya",
+  "badge.text": "Kamu tahu berapa banyak kalor yang jadi listrik.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Efisiensi",
+  "glossary.1.def": "Bagian energi masuk yang keluar sebagai energi berguna.",
+  "glossary.2.term": "Reaktor modular",
+  "glossary.2.def": "Reaktor nuklir lebih kecil yang dibangun dari bagian buatan pabrik.",
+  "glossary.3.term": "Turbin",
+  "glossary.3.def": "Roda bersudu yang diputar uap atau air untuk menggerakkan generator.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Indonesia plans to develop first nuclear power plant by 2032, 3 Des 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 7.6 Conservation of Energy (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-03"
+}
