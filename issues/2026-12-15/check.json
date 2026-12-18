@@ -1,0 +1,37 @@
+[
+  {
+    "item": "story, stats, timeline",
+    "claim": "Four provinces (Aceh, Riau, West Java, East Java) on disaster alert before Christmas 2026 and New Year 2027; strong winds in 70 sub-districts; 12 incidents, mostly floods, on 13 Dec and the Monday",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page, published 14 Dec 2026."
+  },
+  {
+    "item": "physics",
+    "claim": "Moment (torque) = F × d from the pivot",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the OpenStax page."
+  },
+  {
+    "item": "story.body_2, physics.body_2",
+    "claim": "Wind under a roof sheet levers it about its nails; a larger distance gives a larger moment; nails near the edge cut d",
+    "source": "general physics",
+    "pass": true,
+    "note": "Follows from M = F × d; no figures."
+  },
+  {
+    "item": "example, table, graph, fun fact",
+    "claim": "F = 300 N; d = 0.5, 1, 2 m give 150, 300, 600 N·m",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Example values stated in physics.assumptions as not measured."
+  },
+  {
+    "item": "images",
+    "claim": "No photos",
+    "source": "none",
+    "pass": true,
+    "note": "Both image slots are empty, so the PDF shows the ELIOS formula cover and illustration."
+  }
+]
