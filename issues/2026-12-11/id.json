@@ -36,8 +36,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/R%C3%A4ddningsb%C3%A5ten_Elias.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Alf knutsen / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/RescueODdFellowMalaren_HansCarlsson.jpg",
+      "license": "Public domain",
+      "credit": "Sjöräddningssällskapet / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 100.5,
@@ -172,7 +182,7 @@
   "footer.credit": "ELIOS Guides · Edisi 28 · Gaya apung",
   "cover.title": "Kapal SAR untuk libur akhir tahun",
   "cover.subtitle": "Basarnas menyiapkan kapal dan personel untuk libur akhir tahun [1]. Pelajari mengapa kapal dan pelampung bisa mengapung [2].",
-  "cover.image_caption": "Ilustrasi ELIOS · Gaya apung",
+  "cover.image_caption": "Foto arsip · perahu penyelamat",
   "cover.news_date": "Berita: 10 Des 2026",
   "cover.place": "Indonesia",
   "cover.topic": "Gaya apung",
@@ -186,8 +196,8 @@
   "cover.fun_fact": "Pelampung yang memindahkan 0,02 m³ air laut mendapat dorongan ke atas sekitar 200,9 N.",
   "story.title": "Tim SAR siaga untuk perjalanan akhir tahun",
   "story.lead": "Badan Nasional Pencarian dan Pertolongan (Basarnas) mengerahkan 81 kapal, enam helikopter dan 21.000 personel untuk libur Natal 2026 dan Tahun Baru 2027 [1].",
-  "story.image_caption": "Ilustrasi ELIOS · Gaya apung",
-  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "story.image_caption": "Foto arsip · perahu SAR di Danau Mälaren, Swedia",
+  "story.image_credit": "Sjöräddningssällskapet / Wikimedia Commons, Public domain",
   "stat.1.value": "81",
   "stat.2.value": "21.000",
   "stat.3.value": "2027",
@@ -286,7 +296,7 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
   "label.quest_map": "PETA MISIMU",
   "label.fun_fact": "TAHUKAH KAMU?",
   "label.timeline": "LINIMASA",

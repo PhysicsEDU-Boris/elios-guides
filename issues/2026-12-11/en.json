@@ -36,8 +36,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/R%C3%A4ddningsb%C3%A5ten_Elias.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Alf knutsen / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/RescueODdFellowMalaren_HansCarlsson.jpg",
+      "license": "Public domain",
+      "credit": "Sjöräddningssällskapet / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 100.5,
@@ -145,7 +155,7 @@
   "footer.credit": "ELIOS Guides · Issue 28 · Floating",
   "cover.title": "Rescue boats for the holidays",
   "cover.subtitle": "Indonesia's search and rescue agency is readying boats and crews for the year-end holidays [1]. Learn why boats and life jackets float [2].",
-  "cover.image_caption": "ELIOS illustration · Floating",
+  "cover.image_caption": "Archive photo · a rescue boat",
   "cover.news_date": "News: 10 Dec 2026",
   "cover.place": "Indonesia",
   "cover.topic": "Floating",
@@ -159,8 +169,8 @@
   "cover.fun_fact": "A life jacket that pushes aside 0.02 m³ of seawater gets an upward push of about 200.9 N.",
   "story.title": "Rescuers on standby for year-end trips",
   "story.lead": "Indonesia's National Search and Rescue Agency (Basarnas) is deploying 81 vessels, six helicopters and 21,000 personnel for the 2026 Christmas and 2027 New Year holidays [1].",
-  "story.image_caption": "ELIOS illustration · Floating",
-  "story.image_credit": "ELIOS Guides illustration",
+  "story.image_caption": "Archive photo · a sea rescue boat on Lake Mälaren, Sweden",
+  "story.image_credit": "Sjöräddningssällskapet / Wikimedia Commons, Public domain",
   "stat.1.value": "81",
   "stat.2.value": "21,000",
   "stat.3.value": "2027",
@@ -259,6 +269,6 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Images: ELIOS illustrations, no news photos.",
+  "credit.images": "Archive photos from Wikimedia Commons; credits are shown with each photo.",
   "_date": "2026-12-11"
 }
