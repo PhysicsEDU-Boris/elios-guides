@@ -34,8 +34,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Jakarta_MRT_train_departing_from_ASEAN_MRT_Station.jpg",
+      "license": "CC BY 4.0",
+      "credit": "VulcanSphere / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Passengers_at_Bundaran_HI_MRT_station.jpg",
+      "license": "CC BY 4.0",
+      "credit": "VulcanSphere / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 1.0,
@@ -170,7 +180,7 @@
   "footer.credit": "ELIOS Guides · Edisi 18 · Percepatan",
   "cover.title": "Tulang punggung MRT Jakarta",
   "cover.subtitle": "Jakarta ingin MRT jadi transportasi utama pada 2029 [1]. Pelajari cara percepatan kereta menunjukkan seberapa cepat lajunya bertambah [2].",
-  "cover.image_caption": "Ilustrasi ELIOS · Percepatan",
+  "cover.image_caption": "Foto arsip · kereta MRT Jakarta",
   "cover.news_date": "Berita: 6 Des 2026",
   "cover.place": "Jakarta",
   "cover.topic": "Kereta dan percepatan",
@@ -184,8 +194,8 @@
   "cover.fun_fact": "Kereta yang melaju dari 0 ke 72 km/jam (20 m/s) dalam 25 s menambah laju 0,8 m/s tiap detik.",
   "story.title": "Rel sebagai tulang punggung kota",
   "story.lead": "Gubernur Jakarta Pramono Anung mengatakan pada hari Minggu bahwa pemprov akan mempercepat pembangunan jaringan MRT agar rel menjadi transportasi utama ibu kota [1].",
-  "story.image_caption": "Ilustrasi ELIOS · Percepatan",
-  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "story.image_caption": "Foto arsip · penumpang di Stasiun MRT Bundaran HI, Jakarta",
+  "story.image_credit": "VulcanSphere / Wikimedia Commons, CC BY 4.0",
   "stat.1.value": "93%",
   "stat.2.value": "2029",
   "stat.3.value": "2027",
@@ -284,7 +294,7 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
   "label.quest_map": "PETA MISIMU",
   "label.fun_fact": "TAHUKAH KAMU?",
   "label.timeline": "LINIMASA",

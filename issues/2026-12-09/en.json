@@ -34,8 +34,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Jakarta_MRT_train_departing_from_ASEAN_MRT_Station.jpg",
+      "license": "CC BY 4.0",
+      "credit": "VulcanSphere / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Passengers_at_Bundaran_HI_MRT_station.jpg",
+      "license": "CC BY 4.0",
+      "credit": "VulcanSphere / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 1.0,
@@ -143,7 +153,7 @@
   "footer.credit": "ELIOS Guides · Issue 18 · Acceleration",
   "cover.title": "Jakarta's MRT backbone",
   "cover.subtitle": "Jakarta wants the MRT to be its main transport by 2029 [1]. Learn how a train's acceleration tells how fast it gains speed [2].",
-  "cover.image_caption": "ELIOS illustration · Acceleration",
+  "cover.image_caption": "Archive photo · a Jakarta MRT train",
   "cover.news_date": "News: 6 Dec 2026",
   "cover.place": "Jakarta",
   "cover.topic": "Train acceleration",
@@ -157,8 +167,8 @@
   "cover.fun_fact": "A train going from 0 to 72 km/h (20 m/s) in 25 s gains 0.8 m/s of speed every second.",
   "story.title": "Rail as the city's backbone",
   "story.lead": "Jakarta Governor Pramono Anung said on Sunday that the city will speed up building its MRT network so rail becomes the capital's main transport system [1].",
-  "story.image_caption": "ELIOS illustration · Acceleration",
-  "story.image_credit": "ELIOS Guides illustration",
+  "story.image_caption": "Archive photo · passengers at Bundaran HI MRT station, Jakarta",
+  "story.image_credit": "VulcanSphere / Wikimedia Commons, CC BY 4.0",
   "stat.1.value": "93%",
   "stat.2.value": "2029",
   "stat.3.value": "2027",
@@ -257,6 +267,6 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Images: ELIOS illustrations, no news photos.",
+  "credit.images": "Archive photos from Wikimedia Commons; credits are shown with each photo.",
   "_date": "2026-12-09"
 }
