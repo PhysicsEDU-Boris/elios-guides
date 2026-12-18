@@ -7,5 +7,4 @@
 2026-11-29 coastal flooding, repeats 2026-11-16 river floods
 2026-12-09 rooftop solar, repeats 2026-11-18 solar panels
 2026-12-10 coral reef wind power, repeats 2026-11-17 winds
-2026-12-13 flash floods, repeats 2026-11-16 river floods
 2026-12-16 smart wetlands floods, repeats 2026-11-16 river floods

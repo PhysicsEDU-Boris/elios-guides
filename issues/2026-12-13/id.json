@@ -1,0 +1,314 @@
+{
+  "_example": false,
+  "_issue": "19",
+  "_slug": "year-end-holiday-travel-car-momentum",
+  "_theme": "energy",
+  "_formula": "momentum",
+  "_keywords": [
+    "travellers",
+    "travelers",
+    "holiday",
+    "cars",
+    "momentum",
+    "velocity",
+    "mass",
+    "vehicles"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Govt anticipates 127.78 mln travellers for year-end holidays",
+      "short": "Govt anticipates 127.78 mln travellers for year-end holidays",
+      "date": "2026-12-12",
+      "url": "https://en.antaranews.com/news/449675/govt-anticipates-12778-mln-travellers-for-year-end-holidays",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "8.1 Linear Momentum and Force",
+      "short": "8.1 Linear Momentum and Force",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/8-1-linear-momentum-and-force",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Merak_jakarta_toll_east.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "SunDawn / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Jakarta_rush_hour.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Saipul bakrie / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 15000,
+  "_graph.2.raw": 30000,
+  "_graph.3.raw": 45000,
+  "_answers": {
+    "1": "d",
+    "2": "b",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Momentum adalah massa dikali kecepatan, p = m × v.",
+      "wrong": {
+        "a": "Membagi memberi satuan yang salah.",
+        "b": "v ÷ m terbalik.",
+        "c": "Massa dan laju tidak bisa dijumlah."
+      }
+    },
+    "2": {
+      "why": "1500 × 20 = 30000 kg·m/s.",
+      "wrong": {
+        "a": "75 berasal dari membagi.",
+        "c": "1520 adalah hasil menjumlah.",
+        "d": "3000 sepuluh kali terlalu kecil."
+      }
+    },
+    "3": {
+      "why": "Mobil pribadi diperkirakan 66,15 persen perjalanan.",
+      "wrong": {
+        "a": "6,6 persen sepuluh kali terlalu kecil.",
+        "b": "16 persen tidak ada di berita.",
+        "d": "96 persen terlalu tinggi."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa satuan momentum?",
+      "options": [
+        "kg·m/s",
+        "m/s",
+        "kg",
+        "N"
+      ],
+      "answer": 0,
+      "explanation": "Massa dalam kg dikali kecepatan dalam m/s memberi kg·m/s."
+    },
+    {
+      "question": "Mobil 1000 kg melaju 15 m/s. Berapa p?",
+      "options": [
+        "15000 kg·m/s",
+        "1015 kg·m/s",
+        "66,7 kg·m/s",
+        "150 kg·m/s"
+      ],
+      "answer": 0,
+      "explanation": "1000 × 15 = 15000 kg·m/s."
+    },
+    {
+      "question": "Jika laju mobil dua kali lipat, momentumnya…",
+      "options": [
+        "dua kali lipat",
+        "setengahnya",
+        "tetap",
+        "empat kali lipat"
+      ],
+      "answer": 0,
+      "explanation": "p = m × v, jadi p naik sebanding v."
+    },
+    {
+      "question": "Kapan puncak arus mudik diperkirakan terjadi?",
+      "options": [
+        "24 Desember",
+        "18 Desember",
+        "1 Januari",
+        "6 Januari"
+      ],
+      "answer": 0,
+      "explanation": "Puncak arus mudik diperkirakan pada 24 Desember 2026."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "pergeseran gelas untuk kaleng kosong",
+      "pergeseran untuk kaleng berisi pasir",
+      "pergeseran untuk kaleng penuh dari posisi lebih tinggi"
+    ],
+    "safety": [
+      "taruh bidang miring di lantai",
+      "sapu pasir yang tumpah"
+    ],
+    "pass_if": "Siswa mengaitkan pergeseran lebih jauh dengan massa atau laju lebih besar, jadi momentum lebih besar."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#19 · 13 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 19 · Momentum mobil",
+  "cover.title": "127,78 juta perjalanan libur",
+  "cover.subtitle": "Jutaan orang diperkirakan bepergian saat Natal dan Tahun Baru [1]. Pelajari mengapa mobil yang lebih cepat lebih sulit dihentikan [2].",
+  "cover.image_caption": "Foto arsip · jalan tol Jakarta–Merak",
+  "cover.news_date": "Berita: 12 Des 2026",
+  "cover.place": "Indonesia",
+  "cover.topic": "Momentum mobil",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca tentang perjalanan libur Nataru",
+  "quest.2.desc": "Gunakan p = m × v",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Mobil 1500 kg pada 30 m/s punya momentum 45000 kg·m/s, tiga kali lipat dibanding pada 10 m/s.",
+  "story.title": "Jutaan orang bepergian saat libur",
+  "story.lead": "Pemerintah memproyeksikan 127,78 juta orang bepergian selama libur Natal dan Tahun Baru, dengan puncak arus mudik pada 24 Desember 2026 sebanyak 20,95 juta orang [1].",
+  "story.image_caption": "Foto arsip · lalu lintas jam sibuk di Jakarta",
+  "story.image_credit": "Saipul bakrie / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "127,78 jt",
+  "stat.2.value": "66,15%",
+  "stat.3.value": "20,95 jt",
+  "stat.1.label": "orang diperkirakan bepergian",
+  "stat.2.label": "perjalanan yang diperkirakan memakai mobil pribadi",
+  "stat.3.label": "pemudik pada hari puncak, 24 Desember",
+  "story.body_1": "Puncak arus balik diperkirakan pada 3 Januari 2027 dengan sekitar 18,97 juta orang [1]. Mobil pribadi diperkirakan tetap menjadi moda utama, sebesar 66,15 persen perjalanan [1].",
+  "story.body_2": "Pemerintah menyiapkan 32.398 bus, 3.878 unit kereta, 907 kapal laut, 471 kapal penyeberangan dan 365 pesawat [1]. Posko Terpadu akan beroperasi 20 hari, dari 18 Desember 2026 hingga 6 Januari 2027 [1].",
+  "timeline.1.date": "18 Des",
+  "timeline.2.date": "24 Des",
+  "timeline.3.date": "3 Jan",
+  "timeline.1.text": "Posko Terpadu dibuka selama 20 hari [1].",
+  "timeline.2.text": "Puncak arus mudik: sekitar 20,95 juta orang [1].",
+  "timeline.3.text": "Puncak arus balik: sekitar 18,97 juta orang [1].",
+  "physics.title": "Mengapa laju membuat sulit berhenti",
+  "physics.body_1": "Momentum adalah massa dikali kecepatan, p = m × v [2]. Mobil berat yang melaju kencang punya momentum besar, dan perlu gaya selama beberapa waktu untuk menghentikannya.",
+  "physics.body_2": "Jika laju mobil dua kali lipat, momentumnya juga dua kali, jadi rem butuh waktu atau gaya dua kali lebih besar. Karena itu menjaga jarak penting di jalan yang ramai saat libur.",
+  "physics.equation": "p = m × v",
+  "physics.equation_name": "Momentum",
+  "legend.1.symbol": "p",
+  "legend.1.meaning": "momentum",
+  "legend.1.unit": "kg·m/s",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "massa",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "v",
+  "legend.3.meaning": "kecepatan",
+  "legend.3.unit": "m/s",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Contoh: mobil keluarga 1500 kg pada 10, 20 dan 30 m/s. Bukan angka dari berita.",
+  "example.step_1": "m = 1500 kg, v = 20 m/s",
+  "example.step_2": "p = 1500 × 20",
+  "example.step_3": "p = 30000 kg·m/s",
+  "example.result": "p = 30000 kg·m/s",
+  "table.h1": "Massa m (kg)",
+  "table.h2": "Laju v (m/s)",
+  "table.h3": "p (kg·m/s)",
+  "table.r1c1": "1500",
+  "table.r1c2": "10",
+  "table.r1c3": "15000",
+  "table.r2c1": "1500",
+  "table.r2c2": "20",
+  "table.r2c3": "30000",
+  "table.r3c1": "1500",
+  "table.r3c2": "30",
+  "table.r3c3": "45000",
+  "table.note": "Mobil sama, laju tiga kali, momentum juga tiga kali.",
+  "graph.title": "Momentum mobil 1500 kg (kg·m/s)",
+  "graph.1.label": "10 m/s",
+  "graph.2.label": "20 m/s",
+  "graph.3.label": "30 m/s",
+  "graph.1.value": "15000",
+  "graph.2.value": "30000",
+  "graph.3.value": "45000",
+  "graph.note": "Momentum naik sebanding laju. 30 m/s sama dengan 108 km/jam.",
+  "physics.tip": "Ubah km/jam ke m/s dengan membagi 3,6 sebelum mengalikan: 72 km/jam = 20 m/s.",
+  "mission.title": "Misi jalan libur",
+  "quiz.answer_key": "Kunci: 1D · 2B · 3C",
+  "quiz.1.question": "Rumus manakah yang memberi momentum?",
+  "quiz.1.a": "p = m ÷ v",
+  "quiz.1.b": "p = v ÷ m",
+  "quiz.1.c": "p = m + v",
+  "quiz.1.d": "p = m × v",
+  "quiz.2.question": "Mobil 1500 kg melaju 20 m/s. Berapa momentumnya?",
+  "quiz.2.a": "75 kg·m/s",
+  "quiz.2.b": "30000 kg·m/s",
+  "quiz.2.c": "1520 kg·m/s",
+  "quiz.2.d": "3000 kg·m/s",
+  "quiz.3.question": "Berapa porsi perjalanan libur yang diperkirakan memakai mobil pribadi?",
+  "quiz.3.a": "6,6 persen",
+  "quiz.3.b": "16 persen",
+  "quiz.3.c": "66,15 persen",
+  "quiz.3.d": "96 persen",
+  "lab.title": "Lab kaleng menggelinding",
+  "lab.step_1": "Gelindingkan kaleng kosong di bidang miring hingga menabrak gelas kertas.",
+  "lab.step_2": "Tandai seberapa jauh gelas bergeser, lalu isi kaleng dengan pasir dan ulangi.",
+  "lab.step_3": "Gelindingkan kaleng penuh dari posisi lebih tinggi dan tandai lagi.",
+  "lab.question": "Gelindingan mana yang mendorong gelas paling jauh, dan mengapa?",
+  "badge.name": "Pengemudi Aman",
+  "badge.text": "Kamu melihat massa dan laju membentuk momentum.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Momentum",
+  "glossary.1.def": "Massa dikali kecepatan; seberapa sulit benda bergerak dihentikan.",
+  "glossary.2.term": "Kecepatan",
+  "glossary.2.def": "Laju ke arah tertentu, dalam meter per sekon.",
+  "glossary.3.term": "Mudik",
+  "glossary.3.def": "Pulang ke kampung halaman untuk berlibur bersama keluarga.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Govt anticipates 127.78 mln travellers for year-end holidays, 12 Des 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 8.1 Linear Momentum and Force (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-13"
+}
