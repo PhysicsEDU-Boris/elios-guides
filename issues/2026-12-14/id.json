@@ -36,8 +36,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Geminids_Over_Kitt_Peak_National_Observatory_%28iotw2352a%29.jpg",
+      "license": "CC BY 4.0",
+      "credit": "KPNO/NOIRLab/NSF/AURA/R. Sparks / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Geminids_over_Gemini_North_2020_20201213_sworl-cc.jpg",
+      "license": "CC BY 4.0",
+      "credit": "International Gemini Observatory/NOIRLab/NSF/AURA / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 70,
@@ -172,7 +182,7 @@
   "footer.credit": "ELIOS Guides · Edisi 30 · Kelajuan meteor",
   "cover.title": "Geminid menghiasi langit Desember",
   "cover.subtitle": "Hujan meteor terbaik tahun ini mencapai puncak di langit gelap [1]. Pelajari seberapa cepat bintang jatuh bergerak [2].",
-  "cover.image_caption": "Ilustrasi ELIOS · Kelajuan meteor",
+  "cover.image_caption": "Foto arsip · meteor Geminid",
   "cover.news_date": "Berita: 1 Des 2026",
   "cover.place": "Langit Indonesia",
   "cover.topic": "Kelajuan meteor",
@@ -186,8 +196,8 @@
   "cover.fun_fact": "Pada 35 km/s, sebuah Geminid bisa melintasi 70 km langit hanya dalam 2 detik.",
   "story.title": "Hujan bintang jatuh",
   "story.lead": "Hujan meteor Geminid mencapai puncak pada malam 13 hingga 14 Desember, dan NASA menyebut bulan sabit terbenam lebih awal tahun ini sehingga langit gelap untuk mengamati [1].",
-  "story.image_caption": "Ilustrasi ELIOS · Kelajuan meteor",
-  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "story.image_caption": "Foto arsip · meteor Geminid di atas teleskop Gemini North di Hawaii",
+  "story.image_credit": "International Gemini Observatory/NOIRLab/NSF/AURA / Wikimedia Commons, CC BY 4.0",
   "stat.1.value": "150/h",
   "stat.2.value": "35 km/s",
   "stat.3.value": "1,4 thn",
@@ -286,7 +296,7 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
   "label.quest_map": "PETA MISIMU",
   "label.fun_fact": "TAHUKAH KAMU?",
   "label.timeline": "LINIMASA",
