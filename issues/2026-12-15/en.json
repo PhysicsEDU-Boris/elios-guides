@@ -44,9 +44,9 @@
     },
     "story.image": {
       "file": "story.jpg",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/EF0_damage_in_Avon_Park%2C_Florida.jpg",
-      "license": "CC BY 4.0",
-      "credit": "Brandon Moore / Wikimedia Commons"
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/WindDamageRoof.jpg",
+      "license": "CC BY-SA 2.5",
+      "credit": "Infrogmation / Wikimedia Commons"
     },
     "physics.diagram": null
   },
@@ -169,8 +169,8 @@
   "cover.fun_fact": "A 300 N push 2 m from a roof's nails turns it with 600 N·m, four times more than at 0.5 m.",
   "story.title": "Four provinces on disaster alert",
   "story.lead": "Four provinces, including Aceh, Riau, West Java and East Java, have declared disaster alert status ahead of the 2026 Christmas and 2027 New Year holidays [1].",
-  "story.image_caption": "Archive photo · roof damage after strong winds in Florida, USA",
-  "story.image_credit": "Brandon Moore / Wikimedia Commons, CC BY 4.0",
+  "story.image_caption": "Archive photo · a house roof torn open by strong winds",
+  "story.image_credit": "Infrogmation / Wikimedia Commons, CC BY-SA 2.5",
   "stat.1.value": "70",
   "stat.2.value": "12",
   "stat.3.value": "2027",

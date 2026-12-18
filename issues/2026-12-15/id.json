@@ -44,9 +44,9 @@
     },
     "story.image": {
       "file": "story.jpg",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/EF0_damage_in_Avon_Park%2C_Florida.jpg",
-      "license": "CC BY 4.0",
-      "credit": "Brandon Moore / Wikimedia Commons"
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/WindDamageRoof.jpg",
+      "license": "CC BY-SA 2.5",
+      "credit": "Infrogmation / Wikimedia Commons"
     },
     "physics.diagram": null
   },
@@ -196,8 +196,8 @@
   "cover.fun_fact": "Dorongan 300 N pada jarak 2 m dari paku atap memutar dengan 600 N·m, empat kali lipat dibanding pada 0,5 m.",
   "story.title": "Empat provinsi siaga bencana",
   "story.lead": "Empat provinsi, termasuk Aceh, Riau, Jawa Barat dan Jawa Timur, menetapkan status siaga bencana menjelang libur Natal 2026 dan Tahun Baru 2027 [1].",
-  "story.image_caption": "Foto arsip · atap rusak setelah angin kencang di Florida, AS",
-  "story.image_credit": "Brandon Moore / Wikimedia Commons, CC BY 4.0",
+  "story.image_caption": "Foto arsip · atap rumah yang robek diterjang angin kencang",
+  "story.image_credit": "Infrogmation / Wikimedia Commons, CC BY-SA 2.5",
   "stat.1.value": "70",
   "stat.2.value": "12",
   "stat.3.value": "2027",
