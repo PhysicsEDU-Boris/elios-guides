@@ -36,8 +36,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Shacman_H3000S_rigid_truck_%28Mining_Indonesia_2026%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Sulthan Naufal / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Volvo_FMX_Edge_Dump_Truck_%28Mining_Indonesia_2026%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Sulthan Naufal / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 78.4,
@@ -172,7 +182,7 @@
   "footer.credit": "ELIOS Guides · Edisi 27 · Berat truk",
   "cover.title": "Truk besar dibatasi saat libur",
   "cover.subtitle": "Indonesia membatasi truk bersumbu tiga atau lebih saat libur akhir tahun [1]. Pelajari cara massa truk menentukan beratnya [2].",
-  "cover.image_caption": "Ilustrasi ELIOS · Berat truk",
+  "cover.image_caption": "Foto arsip · truk berat",
   "cover.news_date": "Berita: 8 Des 2026",
   "cover.place": "Indonesia",
   "cover.topic": "Berat truk",
@@ -186,8 +196,8 @@
   "cover.fun_fact": "Truk bermassa 16.000 kg menekan jalan dengan berat sekitar 156.800 N.",
   "story.title": "Pembatasan kendaraan berat saat libur",
   "story.lead": "Pemerintah akan membatasi kendaraan bersumbu tiga atau lebih selama libur Natal 2026 dan Tahun Baru 2027 [1].",
-  "story.image_caption": "Ilustrasi ELIOS · Berat truk",
-  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "story.image_caption": "Foto arsip · truk jungkit di pameran pertambangan di Indonesia",
+  "story.image_credit": "Sulthan Naufal / Wikimedia Commons, CC BY-SA 4.0",
   "stat.1.value": "28%",
   "stat.2.value": "15,83%",
   "stat.3.value": "6 Dec",
@@ -286,7 +296,7 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
   "label.quest_map": "PETA MISIMU",
   "label.fun_fact": "TAHUKAH KAMU?",
   "label.timeline": "LINIMASA",
