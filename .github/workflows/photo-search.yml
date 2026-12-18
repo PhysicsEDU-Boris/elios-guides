@@ -1,0 +1,17 @@
+name: photo-search
+on:
+  push:
+    branches: [tmp/photo-search]
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests && cd tmp-photo && python search.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: photos
+          path: tmp-photo/out
