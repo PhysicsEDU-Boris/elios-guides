@@ -36,8 +36,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Merak_jakarta_toll_east.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "SunDawn / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Jakarta_rush_hour.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Saipul bakrie / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 15000,
@@ -145,7 +155,7 @@
   "footer.credit": "ELIOS Guides · Issue 19 · Car momentum",
   "cover.title": "127.78 million holiday trips",
   "cover.subtitle": "Indonesia expects millions of people on the move this Christmas and New Year [1]. Learn why a faster car is harder to stop [2].",
-  "cover.image_caption": "ELIOS illustration · Car momentum",
+  "cover.image_caption": "Archive photo · Jakarta–Merak toll road",
   "cover.news_date": "News: 12 Dec 2026",
   "cover.place": "Indonesia",
   "cover.topic": "Car momentum",
@@ -159,8 +169,8 @@
   "cover.fun_fact": "A 1500 kg car at 30 m/s has 45000 kg·m/s of momentum, three times as much as at 10 m/s.",
   "story.title": "Millions on the move for the holidays",
   "story.lead": "The Indonesian government projects 127.78 million people will travel during the Christmas and New Year holidays, with outbound traffic peaking on December 24, 2026, at 20.95 million travellers [1].",
-  "story.image_caption": "ELIOS illustration · Car momentum",
-  "story.image_credit": "ELIOS Guides illustration",
+  "story.image_caption": "Archive photo · rush-hour traffic in Jakarta",
+  "story.image_credit": "Saipul bakrie / Wikimedia Commons, CC BY-SA 4.0",
   "stat.1.value": "127.78M",
   "stat.2.value": "66.15%",
   "stat.3.value": "20.95M",
@@ -259,6 +269,6 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Images: ELIOS illustrations, no news photos.",
+  "credit.images": "Archive photos from Wikimedia Commons; credits are shown with each photo.",
   "_date": "2026-12-13"
 }

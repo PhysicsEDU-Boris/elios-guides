@@ -36,8 +36,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Merak_jakarta_toll_east.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "SunDawn / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Jakarta_rush_hour.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Saipul bakrie / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 15000,
@@ -172,7 +182,7 @@
   "footer.credit": "ELIOS Guides · Edisi 19 · Momentum mobil",
   "cover.title": "127,78 juta perjalanan libur",
   "cover.subtitle": "Jutaan orang diperkirakan bepergian saat Natal dan Tahun Baru [1]. Pelajari mengapa mobil yang lebih cepat lebih sulit dihentikan [2].",
-  "cover.image_caption": "Ilustrasi ELIOS · Momentum mobil",
+  "cover.image_caption": "Foto arsip · jalan tol Jakarta–Merak",
   "cover.news_date": "Berita: 12 Des 2026",
   "cover.place": "Indonesia",
   "cover.topic": "Momentum mobil",
@@ -186,8 +196,8 @@
   "cover.fun_fact": "Mobil 1500 kg pada 30 m/s punya momentum 45000 kg·m/s, tiga kali lipat dibanding pada 10 m/s.",
   "story.title": "Jutaan orang bepergian saat libur",
   "story.lead": "Pemerintah memproyeksikan 127,78 juta orang bepergian selama libur Natal dan Tahun Baru, dengan puncak arus mudik pada 24 Desember 2026 sebanyak 20,95 juta orang [1].",
-  "story.image_caption": "Ilustrasi ELIOS · Momentum mobil",
-  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "story.image_caption": "Foto arsip · lalu lintas jam sibuk di Jakarta",
+  "story.image_credit": "Saipul bakrie / Wikimedia Commons, CC BY-SA 4.0",
   "stat.1.value": "127,78 jt",
   "stat.2.value": "66,15%",
   "stat.3.value": "20,95 jt",
@@ -286,7 +296,7 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
   "label.quest_map": "PETA MISIMU",
   "label.fun_fact": "TAHUKAH KAMU?",
   "label.timeline": "LINIMASA",
