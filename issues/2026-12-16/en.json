@@ -38,15 +38,15 @@
   "_images": {
     "cover.image": {
       "file": "cover.jpg",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Borobudur_di_waktu_malam.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Pelepasan_Lampion_Waisak.jpg",
       "license": "CC BY-SA 4.0",
-      "credit": "Duduhsadarachmat / Wikimedia Commons"
+      "credit": "Rrinaldy / Wikimedia Commons"
     },
     "story.image": {
       "file": "story.jpg",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Borobudur_-_Buddha_Statue_-_070_Buddha_and_Spotlight_%2811678348075%29.jpg",
-      "license": "CC BY 2.0",
-      "credit": "Photo Dharma / Wikimedia Commons"
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-04.jpg",
+      "license": "CC BY-SA 3.0",
+      "credit": "CEphoto, Uwe Aranas / Wikimedia Commons"
     },
     "physics.diagram": null
   },
@@ -155,7 +155,7 @@
   "footer.credit": "ELIOS Guides · Issue 20 · Temple lighting",
   "cover.title": "Borobudur by night",
   "cover.subtitle": "Borobudur Temple will stay open into the evening over the year-end holidays [1]. Learn how much electric power its lights use [2].",
-  "cover.image_caption": "Archive photo · Borobudur at night",
+  "cover.image_caption": "Archive photo · Waisak lantern release",
   "cover.news_date": "News: 16 Dec 2026",
   "cover.place": "Borobudur, Java",
   "cover.topic": "Temple lighting",
@@ -169,8 +169,8 @@
   "cover.fun_fact": "A lamp on a 220 V supply that draws 5 A uses 1100 W, ten times a lamp drawing 0.5 A.",
   "story.title": "Evening visits to Borobudur",
   "story.lead": "Borobudur Temple will extend its visiting hours until 9 p.m. local time (UTC+7) during the year-end holiday season [1].",
-  "story.image_caption": "Archive photo · a Buddha statue at Borobudur under a spotlight",
-  "story.image_credit": "Photo Dharma / Wikimedia Commons, CC BY 2.0",
+  "story.image_caption": "Archive photo · the stupas of Borobudur temple in Central Java",
+  "story.image_credit": "CEphoto, Uwe Aranas / Wikimedia Commons, CC BY-SA 3.0",
   "stat.1.value": "87,600",
   "stat.2.value": "9 p.m.",
   "stat.3.value": "25 Dec",
