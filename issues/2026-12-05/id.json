@@ -1,0 +1,312 @@
+{
+  "_example": false,
+  "_issue": "25",
+  "_slug": "indonesia-fuel-subsidy-fuel-energy",
+  "_theme": "energy",
+  "_formula": "fuel-energy",
+  "_keywords": [
+    "subsidy",
+    "subsidies",
+    "fuel",
+    "gasoline",
+    "energy",
+    "combustion"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesian government rules out higher energy subsidies for 2026",
+      "short": "Govt rules out higher energy subsidies for 2026",
+      "date": "2026-12-04",
+      "url": "https://en.antaranews.com/news/447427/indonesian-government-rules-out-higher-energy-subsidies-for-2026",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "Wikipedia",
+      "title": "Gasoline",
+      "short": "Gasoline",
+      "date": "2026",
+      "url": "https://en.wikipedia.org/wiki/Gasoline",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Benoa_Bali_Indonesia-Petamina-tank-truck-01.jpg",
+      "license": "CC BY-SA 3.0",
+      "credit": "CEphoto, Uwe Aranas / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dieselpump_Preem_Avesta.jpg",
+      "license": "CC BY 3.0",
+      "credit": "Calle Eklund/V-wolf / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 46.7,
+  "_graph.2.raw": 233.5,
+  "_graph.3.raw": 934,
+  "_answers": {
+    "1": "b",
+    "2": "c",
+    "3": "a"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Energi adalah massa yang dibakar dikali energi per kilogram, Q = m × q.",
+      "wrong": {
+        "a": "Membagi memberi satuan yang salah.",
+        "c": "q ÷ m makin kecil saat BBM makin banyak.",
+        "d": "Massa dan energi per kilogram tidak bisa dijumlah."
+      }
+    },
+    "2": {
+      "why": "5 × 46,7 = 233,5 MJ.",
+      "wrong": {
+        "a": "9,3 berasal dari 46,7 dibagi 5.",
+        "b": "51,7 adalah hasil menjumlah.",
+        "d": "0,1 adalah 5 ÷ 46,7, terbalik."
+      }
+    },
+    "3": {
+      "why": "Yuliot Tanjung menyebut tagihan 2026 bisa mencapai Rp800 triliun.",
+      "wrong": {
+        "b": "Rp80 triliun sepuluh kali terlalu kecil.",
+        "c": "Rp8 triliun jauh terlalu kecil.",
+        "d": "Rp8.000 triliun sepuluh kali terlalu besar."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa satuan q?",
+      "options": [
+        "MJ/kg",
+        "kg",
+        "MJ",
+        "kg/MJ"
+      ],
+      "answer": 0,
+      "explanation": "q adalah energi per kilogram, jadi MJ/kg."
+    },
+    {
+      "question": "Berapa energi dalam 2 kg bensin (q = 46,7 MJ/kg)?",
+      "options": [
+        "93,4 MJ",
+        "23,4 MJ",
+        "48,7 MJ",
+        "46,7 MJ"
+      ],
+      "answer": 0,
+      "explanation": "2 × 46,7 = 93,4 MJ."
+    },
+    {
+      "question": "Berapa joule dalam 1 MJ?",
+      "options": [
+        "1.000.000 J",
+        "1.000 J",
+        "100 J",
+        "10 J"
+      ],
+      "answer": 0,
+      "explanation": "Mega berarti satu juta."
+    },
+    {
+      "question": "Berapa alokasi awal subsidi energi 2026?",
+      "options": [
+        "Rp338 triliun",
+        "Rp33 triliun",
+        "Rp3 triliun",
+        "Rp3.380 triliun"
+      ],
+      "answer": 0,
+      "explanation": "APBN awalnya menetapkan Rp338 triliun, lalu dinaikkan menjadi Rp500 triliun."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "massa lilin sebelum dan sesudah dibakar",
+      "massa lilin yang terbakar dalam kilogram",
+      "Q = m × q dihitung dengan q = 42 MJ/kg"
+    ],
+    "safety": [
+      "orang dewasa menemani selama api menyala",
+      "bakar lilin di atas piring jauh dari kertas dan gorden"
+    ],
+    "pass_if": "Siswa menunjukkan kedua massa, massa yang terbakar dan energinya, lengkap dengan satuan."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#25 · 05 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 25 · Energi bahan bakar",
+  "cover.title": "Tagihan subsidi BBM Indonesia",
+  "cover.subtitle": "Indonesia tidak menaikkan subsidi energi tahun ini [1]. Pelajari berapa energi yang tersimpan dalam tiap kilogram bahan bakar [2].",
+  "cover.image_caption": "Foto arsip · truk tangki BBM di Bali",
+  "cover.news_date": "Berita: 4 Des 2026",
+  "cover.place": "Indonesia",
+  "cover.topic": "Energi bahan bakar",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca tentang subsidi energi Indonesia",
+  "quest.2.desc": "Gunakan Q = m × q",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Satu kilogram bensin menyimpan sekitar 46,7 MJ, jadi 20 kg menyimpan sekitar 934 MJ.",
+  "story.title": "Tidak ada tambahan subsidi energi tahun ini",
+  "story.lead": "Pemerintah Indonesia tidak akan menaikkan subsidi energi hingga akhir 2026, kata Airlangga Hartarto kepada wartawan di Jakarta pada hari Jumat [1].",
+  "story.image_caption": "Foto arsip · pompa solar di sebuah SPBU di Swedia",
+  "story.image_credit": "Calle Eklund/V-wolf / Wikimedia Commons, CC BY 3.0",
+  "stat.1.value": "Rp800T",
+  "stat.2.value": "23–24%",
+  "stat.3.value": "Rp338T",
+  "stat.1.label": "perkiraan tagihan subsidi energi 2026",
+  "stat.2.label": "porsi APBN 2026 yang bisa terpakai",
+  "stat.3.label": "alokasi awal subsidi energi 2026",
+  "story.body_1": "Pada hari Rabu, Wakil Menteri ESDM Yuliot Tanjung mengingatkan tagihan 2026 bisa mencapai Rp800 triliun, atau sekitar 23 sampai 24 persen APBN [1]. Alokasi awalnya Rp338 triliun, lalu dinaikkan menjadi Rp500 triliun [1].",
+  "story.body_2": "Ditanya soal 2027, Airlangga menyatakan tidak ada kenaikan karena kebutuhannya sudah masuk APBN 2027 [1]. Ia berbicara seusai pertemuan tingkat menteri ke-14 Dewan Negara Produsen Minyak Sawit [1].",
+  "timeline.1.date": "2 Des",
+  "timeline.2.date": "4 Des",
+  "timeline.3.date": "2027",
+  "timeline.1.text": "Wamen mengingatkan tagihan subsidi Rp800 triliun [1].",
+  "timeline.2.text": "Tidak ada kenaikan subsidi hingga akhir 2026 [1].",
+  "timeline.3.text": "Kebutuhan subsidi sudah masuk APBN 2027 [1].",
+  "physics.title": "Energi yang tersimpan di bahan bakar",
+  "physics.body_1": "Bahan bakar menyimpan energi kimia. Saat dibakar, tiap kilogram melepas energi tetap yang disebut q. Untuk bensin, q sekitar 46,7 MJ per kilogram [2].",
+  "physics.body_2": "Subsidi membuat BBM lebih murah, sehingga orang bisa membakar lebih banyak. Q = m × q menunjukkan energi dari tiap kilogram, dan mengapa hemat BBM menghemat energi dan uang.",
+  "physics.equation": "Q = m × q",
+  "physics.equation_name": "Energi dari pembakaran",
+  "legend.1.symbol": "Q",
+  "legend.1.meaning": "energi yang dilepas",
+  "legend.1.unit": "megajoule (MJ)",
+  "legend.2.symbol": "m",
+  "legend.2.meaning": "massa bahan bakar",
+  "legend.2.unit": "kilogram (kg)",
+  "legend.3.symbol": "q",
+  "legend.3.meaning": "energi per kilogram",
+  "legend.3.unit": "MJ/kg",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Memakai q = 46,7 MJ/kg untuk bensin [2]. Mesin hanya mengubah sebagian energi ini menjadi gerak.",
+  "example.step_1": "m = 5 kg, q = 46,7 MJ/kg",
+  "example.step_2": "Q = 5 × 46,7",
+  "example.step_3": "Q = 233,5 MJ",
+  "example.result": "Q = 233,5 MJ",
+  "table.h1": "BBM m (kg)",
+  "table.h2": "q (MJ/kg)",
+  "table.h3": "Energi Q (MJ)",
+  "table.r1c1": "1",
+  "table.r1c2": "46,7",
+  "table.r1c3": "46,7",
+  "table.r2c1": "5",
+  "table.r2c2": "46,7",
+  "table.r2c3": "233,5",
+  "table.r3c1": "20",
+  "table.r3c2": "46,7",
+  "table.r3c3": "934",
+  "table.note": "BBM dua puluh kali lipat, energinya juga dua puluh kali.",
+  "graph.title": "Energi dari tiga jumlah bensin",
+  "graph.1.label": "1 kg",
+  "graph.2.label": "5 kg",
+  "graph.3.label": "20 kg",
+  "graph.1.value": "46,7 MJ",
+  "graph.2.value": "233,5 MJ",
+  "graph.3.value": "934 MJ",
+  "graph.note": "Energi naik sebanding massa: 20 kg menyimpan 20 kali energi 1 kg.",
+  "physics.tip": "1 MJ = 1.000.000 J. Pastikan m dalam kilogram jika q dalam MJ per kilogram.",
+  "mission.title": "Misi energi bahan bakar",
+  "quiz.answer_key": "Kunci: 1B · 2C · 3A",
+  "quiz.1.question": "Rumus manakah yang memberi energi dari pembakaran bahan bakar?",
+  "quiz.1.a": "Q = m ÷ q",
+  "quiz.1.b": "Q = m × q",
+  "quiz.1.c": "Q = q ÷ m",
+  "quiz.1.d": "Q = m + q",
+  "quiz.2.question": "Berapa energi yang dilepas 5 kg bensin jika q = 46,7 MJ/kg?",
+  "quiz.2.a": "9,3 MJ",
+  "quiz.2.b": "51,7 MJ",
+  "quiz.2.c": "233,5 MJ",
+  "quiz.2.d": "0,1 MJ",
+  "quiz.3.question": "Menurut wamen, seberapa besar tagihan subsidi energi 2026 bisa mencapai?",
+  "quiz.3.a": "Rp800 triliun",
+  "quiz.3.b": "Rp80 triliun",
+  "quiz.3.c": "Rp8 triliun",
+  "quiz.3.d": "Rp8.000 triliun",
+  "lab.title": "Lab massa lilin",
+  "lab.step_1": "Timbang lilin kecil dengan timbangan dapur dan catat massanya.",
+  "lab.step_2": "Bersama orang dewasa, nyalakan 30 menit, padamkan, dinginkan, lalu timbang lagi.",
+  "lab.step_3": "Gunakan Q = m × q dengan q = 42 MJ/kg untuk lilin untuk mencari energinya.",
+  "lab.question": "Berapa joule yang dilepas lilin setiap detik?",
+  "badge.name": "Penghitung BBM",
+  "badge.text": "Kamu menghitung energi yang tersimpan di bahan bakar.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Subsidi",
+  "glossary.1.def": "Uang yang dibayar pemerintah agar harga tetap lebih rendah.",
+  "glossary.2.term": "Kalor pembakaran",
+  "glossary.2.def": "Energi yang dilepas saat 1 kg bahan bakar terbakar, dalam MJ/kg.",
+  "glossary.3.term": "APBN",
+  "glossary.3.def": "Rencana tahunan pemerintah untuk uang masuk dan keluar.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Govt rules out higher energy subsidies for 2026, 4 Des 2026",
+  "source.2": "[2] Wikipedia, Gasoline, 2026",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-05"
+}
