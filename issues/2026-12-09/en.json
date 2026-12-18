@@ -1,0 +1,272 @@
+{
+  "_example": false,
+  "_issue": "18",
+  "_slug": "jakarta-mrt-train-acceleration",
+  "_theme": "energy",
+  "_formula": "acceleration",
+  "_keywords": [
+    "mrt",
+    "train",
+    "rail",
+    "acceleration",
+    "speed",
+    "transportation"
+  ],
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Jakarta targets MRT network as transportation backbone by 2029",
+      "short": "Jakarta targets MRT network as transportation backbone by 2029",
+      "date": "2026-12-06",
+      "url": "https://en.antaranews.com/news/447819/jakarta-targets-mrt-network-as-transportation-backbone-by-2029",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "2.4 Acceleration",
+      "short": "2.4 Acceleration",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/2-4-acceleration",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Jakarta_MRT_train_departing_from_ASEAN_MRT_Station.jpg",
+      "license": "CC BY 4.0",
+      "credit": "VulcanSphere / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Passengers_at_Bundaran_HI_MRT_station.jpg",
+      "license": "CC BY 4.0",
+      "credit": "VulcanSphere / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 1.0,
+  "_graph.2.raw": 0.8,
+  "_graph.3.raw": 0.5,
+  "_answers": {
+    "1": "c",
+    "2": "b",
+    "3": "d"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Acceleration is the change in speed divided by time, a = Δv ÷ t.",
+      "wrong": {
+        "a": "Multiplying gives the wrong unit.",
+        "b": "t ÷ Δv is upside down.",
+        "d": "You cannot add a speed and a time."
+      }
+    },
+    "2": {
+      "why": "20 ÷ 25 = 0.8 m/s².",
+      "wrong": {
+        "a": "500 comes from multiplying, not dividing.",
+        "c": "1.25 is 25 ÷ 20, upside down.",
+        "d": "45 adds the numbers."
+      }
+    },
+    "3": {
+      "why": "The governor said public transport covers 93 percent of the city.",
+      "wrong": {
+        "a": "29 is not in the story.",
+        "b": "50 percent is far too low.",
+        "c": "70 percent is not what he said."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What is the unit of acceleration?",
+      "options": [
+        "m/s²",
+        "m/s",
+        "km",
+        "s"
+      ],
+      "answer": 0,
+      "explanation": "Acceleration is metres per second, each second: m/s²."
+    },
+    {
+      "question": "A train speeds up by 10 m/s in 20 s. What is a?",
+      "options": [
+        "0.5 m/s²",
+        "2 m/s²",
+        "200 m/s²",
+        "30 m/s²"
+      ],
+      "answer": 0,
+      "explanation": "10 ÷ 20 = 0.5 m/s²."
+    },
+    {
+      "question": "How many m/s is 72 km/h?",
+      "options": [
+        "20 m/s",
+        "72 m/s",
+        "7.2 m/s",
+        "260 m/s"
+      ],
+      "answer": 0,
+      "explanation": "72 ÷ 3.6 = 20 m/s."
+    },
+    {
+      "question": "Which MRT line will reach Monas by 2027?",
+      "options": [
+        "North-South line",
+        "East-West line",
+        "Airport line",
+        "Ring line"
+      ],
+      "answer": 0,
+      "explanation": "The North-South MRT line is meant to reach Monas by 2027."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "a 1 m ramp with a toy car starting from rest",
+      "the roll time and the end speed worked out",
+      "a = v ÷ t for two ramp heights"
+    ],
+    "safety": [
+      "keep the ramp on the floor",
+      "do not stand on books or chairs"
+    ],
+    "pass_if": "The student shows two times and two accelerations and links the steeper ramp to a bigger acceleration."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#18 · 09 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 18 · Acceleration",
+  "cover.title": "Jakarta's MRT backbone",
+  "cover.subtitle": "Jakarta wants the MRT to be its main transport by 2029 [1]. Learn how a train's acceleration tells how fast it gains speed [2].",
+  "cover.image_caption": "Archive photo · a Jakarta MRT train",
+  "cover.news_date": "News: 6 Dec 2026",
+  "cover.place": "Jakarta",
+  "cover.topic": "Train acceleration",
+  "cover.subject": "Physics · Energy",
+  "quest.1.desc": "Read about Jakarta's MRT plan",
+  "quest.2.desc": "Use a = Δv ÷ t",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "A train going from 0 to 72 km/h (20 m/s) in 25 s gains 0.8 m/s of speed every second.",
+  "story.title": "Rail as the city's backbone",
+  "story.lead": "Jakarta Governor Pramono Anung said on Sunday that the city will speed up building its MRT network so rail becomes the capital's main transport system [1].",
+  "story.image_caption": "Archive photo · passengers at Bundaran HI MRT station, Jakarta",
+  "story.image_credit": "VulcanSphere / Wikimedia Commons, CC BY 4.0",
+  "stat.1.value": "93%",
+  "stat.2.value": "2029",
+  "stat.3.value": "2027",
+  "stat.1.label": "of Jakarta covered by public transport",
+  "stat.2.label": "target year for the rail backbone",
+  "stat.3.label": "year the MRT should reach Monas",
+  "story.body_1": "He hopes the backbone will be finished by 2029, or by 2030 at the latest [1]. Public transport covers 93 percent of the city, but rush-hour traffic jams show it does not yet meet every need [1].",
+  "story.body_2": "The North-South MRT line is meant to reach the National Monument (Monas) by 2027 and Kota Tua, the old town, by 2029 [1]. He spoke at the launch of the 2027 Calendar of Events in Pasar Baru [1].",
+  "timeline.1.date": "2027",
+  "timeline.2.date": "2029",
+  "timeline.3.date": "2030",
+  "timeline.1.text": "The North-South MRT line reaches Monas [1].",
+  "timeline.2.text": "The line reaches Kota Tua; rail backbone target [1].",
+  "timeline.3.text": "Latest date for the rail backbone [1].",
+  "physics.title": "How fast a train gains speed",
+  "physics.body_1": "Each time an MRT train leaves a station, its speed grows from zero. Acceleration is the change in speed divided by the time it takes [2].",
+  "physics.body_2": "Stations in a city are close together, so trains must speed up and slow down often. A gentle acceleration keeps standing passengers on their feet.",
+  "physics.equation": "a = Δv ÷ t",
+  "physics.equation_name": "Acceleration",
+  "legend.1.symbol": "a",
+  "legend.1.meaning": "acceleration",
+  "legend.1.unit": "m/s²",
+  "legend.2.symbol": "Δv",
+  "legend.2.meaning": "change in speed",
+  "legend.2.unit": "m/s",
+  "legend.3.symbol": "t",
+  "legend.3.meaning": "time",
+  "legend.3.unit": "second (s)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Example: a train goes from 0 to 20 m/s (72 km/h). These are not official MRT figures.",
+  "example.step_1": "Δv = 20 m/s, t = 25 s",
+  "example.step_2": "a = 20 ÷ 25",
+  "example.step_3": "a = 0.8 m/s²",
+  "example.result": "a = 0.8 m/s²",
+  "table.h1": "Δv (m/s)",
+  "table.h2": "Time t (s)",
+  "table.h3": "a (m/s²)",
+  "table.r1c1": "20",
+  "table.r1c2": "20",
+  "table.r1c3": "1.0",
+  "table.r2c1": "20",
+  "table.r2c2": "25",
+  "table.r2c3": "0.8",
+  "table.r3c1": "20",
+  "table.r3c2": "40",
+  "table.r3c3": "0.5",
+  "table.note": "The same speed gain over a longer time is a gentler start.",
+  "graph.title": "Acceleration for three start times",
+  "graph.1.label": "20 s",
+  "graph.2.label": "25 s",
+  "graph.3.label": "40 s",
+  "graph.1.value": "1.0 m/s²",
+  "graph.2.value": "0.8 m/s²",
+  "graph.3.value": "0.5 m/s²",
+  "graph.note": "Reaching 20 m/s in 40 s instead of 20 s halves the acceleration.",
+  "physics.tip": "Speed in km/h? Divide by 3.6 to get m/s before you use the formula.",
+  "mission.title": "Train start mission",
+  "quiz.answer_key": "Answer key: 1C · 2B · 3D",
+  "quiz.1.question": "Which formula gives acceleration?",
+  "quiz.1.a": "a = Δv × t",
+  "quiz.1.b": "a = t ÷ Δv",
+  "quiz.1.c": "a = Δv ÷ t",
+  "quiz.1.d": "a = Δv + t",
+  "quiz.2.question": "A train goes from 0 to 20 m/s in 25 s. What is its acceleration?",
+  "quiz.2.a": "500 m/s²",
+  "quiz.2.b": "0.8 m/s²",
+  "quiz.2.c": "1.25 m/s²",
+  "quiz.2.d": "45 m/s²",
+  "quiz.3.question": "How much of Jakarta does public transport cover, according to the governor?",
+  "quiz.3.a": "29 percent",
+  "quiz.3.b": "50 percent",
+  "quiz.3.c": "70 percent",
+  "quiz.3.d": "93 percent",
+  "lab.title": "Toy car ramp lab",
+  "lab.step_1": "Make a 1 m ramp from a board and books, and let a toy car roll down from rest.",
+  "lab.step_2": "Time the roll with a phone stopwatch, then find end speed v = 2 × 1 m ÷ time.",
+  "lab.step_3": "Work out a = v ÷ t. Add one more book and try again.",
+  "lab.question": "What happened to the acceleration when the ramp got steeper?",
+  "badge.name": "Rail Starter",
+  "badge.text": "You measured how fast something gains speed.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Acceleration",
+  "glossary.1.def": "How much speed changes each second, in m/s².",
+  "glossary.2.term": "MRT",
+  "glossary.2.def": "Mass Rapid Transit, a fast electric train for big cities.",
+  "glossary.3.term": "Backbone",
+  "glossary.3.def": "The main part of a network that the other parts join.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, Jakarta targets MRT network as transportation backbone by 2029, 6 Dec 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 2.4 Acceleration (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Archive photos from Wikimedia Commons; credits are shown with each photo.",
+  "_date": "2026-12-09"
+}
