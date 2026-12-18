@@ -36,8 +36,18 @@
     }
   ],
   "_images": {
-    "cover.image": null,
-    "story.image": null,
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Borobudur_di_waktu_malam.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Duduhsadarachmat / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Borobudur_-_Buddha_Statue_-_070_Buddha_and_Spotlight_%2811678348075%29.jpg",
+      "license": "CC BY 2.0",
+      "credit": "Photo Dharma / Wikimedia Commons"
+    },
     "physics.diagram": null
   },
   "_graph.1.raw": 110,
@@ -172,7 +182,7 @@
   "footer.credit": "ELIOS Guides · Edisi 20 · Lampu candi",
   "cover.title": "Borobudur di malam hari",
   "cover.subtitle": "Candi Borobudur buka hingga malam selama libur akhir tahun [1]. Pelajari berapa daya listrik yang dipakai lampunya [2].",
-  "cover.image_caption": "Ilustrasi ELIOS · Lampu candi",
+  "cover.image_caption": "Foto arsip · Borobudur di malam hari",
   "cover.news_date": "Berita: 16 Des 2026",
   "cover.place": "Borobudur, Jawa Tengah",
   "cover.topic": "Lampu candi",
@@ -186,8 +196,8 @@
   "cover.fun_fact": "Lampu pada listrik 220 V yang menarik 5 A memakai 1100 W, sepuluh kali lampu yang menarik 0,5 A.",
   "story.title": "Kunjungan malam ke Borobudur",
   "story.lead": "Candi Borobudur memperpanjang jam kunjungan hingga pukul 21.00 waktu setempat (UTC+7) selama libur akhir tahun [1].",
-  "story.image_caption": "Ilustrasi ELIOS · Lampu candi",
-  "story.image_credit": "Ilustrasi ELIOS Guides",
+  "story.image_caption": "Foto arsip · arca Buddha di Borobudur di bawah lampu sorot",
+  "story.image_credit": "Photo Dharma / Wikimedia Commons, CC BY 2.0",
   "stat.1.value": "87.600",
   "stat.2.value": "21.00",
   "stat.3.value": "25 Des",
@@ -286,7 +296,7 @@
   "source.3": "",
   "source.4": "",
   "source.5": "",
-  "credit.images": "Gambar: ilustrasi ELIOS, tanpa foto berita.",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
   "label.quest_map": "PETA MISIMU",
   "label.fun_fact": "TAHUKAH KAMU?",
   "label.timeline": "LINIMASA",
