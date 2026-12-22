@@ -1,0 +1,314 @@
+{
+  "_example": false,
+  "_issue": "32",
+  "_slug": "jakarta-water-pumps-flow-rate",
+  "_theme": "water",
+  "_formula": "flow-rate",
+  "_keywords": [
+    "jakarta",
+    "flood",
+    "water",
+    "pumps",
+    "flow",
+    "rate",
+    "volume",
+    "ciliwung"
+  ],
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Government distributes more than 100,000 pumps to mitigate flood risks",
+      "short": "Government distributes more than 100,000 pumps to mitigate flood risks",
+      "date": "2026-12-20",
+      "url": "https://en.antaranews.com/news/450809/government-distributes-more-than-100000-pumps-to-mitigate-flood-risks",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "12.1 Flow Rate and Its Relation to Velocity",
+      "short": "12.1 Flow Rate and Its Relation to Velocity",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-1-flow-rate-and-its-relation-to-velocity",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/VOA_A_car_tries_to_drive_through_Jakarta%27s_flooded_streets.jpg",
+      "license": "Public domain",
+      "credit": "VOA Indonesian Service / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ciliwung_di_dekat_Halte_Pademangan.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Irvan Cahyo N / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 0.01,
+  "_graph.2.raw": 0.03,
+  "_graph.3.raw": 0.06,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "d"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Debit adalah volume dibagi waktu, Q = V ÷ t.",
+      "wrong": {
+        "a": "Mengalikan memberi satuan yang salah.",
+        "c": "t ÷ V terbalik.",
+        "d": "Volume dan waktu tidak bisa dijumlah."
+      }
+    },
+    "2": {
+      "why": "18 ÷ 600 = 0,03 m³/s.",
+      "wrong": {
+        "b": "10.800 berasal dari mengalikan.",
+        "c": "33 berasal dari 600 dibagi 18.",
+        "d": "0,3 sepuluh kali terlalu besar."
+      }
+    },
+    "3": {
+      "why": "Jakarta memetakan 206 RT yang rawan banjir.",
+      "wrong": {
+        "a": "35 RT tergenang pada 14 Desember.",
+        "b": "100 bukan angka yang disebut.",
+        "c": "26 bukan angka yang disebut."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Apa satuan SI debit aliran?",
+      "options": [
+        "m³/s",
+        "m/s",
+        "kg",
+        "m³"
+      ],
+      "answer": 0,
+      "explanation": "Debit adalah volume per sekon, m³/s."
+    },
+    {
+      "question": "Pompa memindahkan 6 m³ dalam 600 s. Berapa Q?",
+      "options": [
+        "0,01 m³/s",
+        "3600 m³/s",
+        "100 m³/s",
+        "0,1 m³/s"
+      ],
+      "answer": 0,
+      "explanation": "6 ÷ 600 = 0,01 m³/s."
+    },
+    {
+      "question": "Berapa liter dalam 1 m³?",
+      "options": [
+        "1000",
+        "100",
+        "10",
+        "10.000"
+      ],
+      "answer": 0,
+      "explanation": "1 m³ = 1000 liter."
+    },
+    {
+      "question": "Berapa pompa air yang dibagikan Indonesia untuk melawan banjir?",
+      "options": [
+        "Lebih dari 100.000",
+        "Sekitar 1.000",
+        "Sekitar 10.000",
+        "Tepat 206"
+      ],
+      "answer": 0,
+      "explanation": "Lebih dari 100.000 pompa telah dibagikan."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "volume ember dalam liter dan m³",
+      "waktu mengisi dalam sekon",
+      "Q = V ÷ t dihitung dalam m³/s"
+    ],
+    "safety": [
+      "minta izin orang dewasa sebelum memakai keran",
+      "lap air yang tumpah agar tidak ada yang terpeleset"
+    ],
+    "pass_if": "Siswa menunjukkan V, t dan Q lengkap dengan satuan untuk minimal satu percobaan."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#32 · 22 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 32 · Pompa air",
+  "cover.title": "Memompa air banjir",
+  "cover.subtitle": "Indonesia telah membagikan lebih dari 100.000 pompa air untuk mengatasi banjir [1]. Pelajari cara menghitung seberapa cepat pompa memindahkan air [2].",
+  "cover.image_caption": "Foto arsip · jalan banjir di Jakarta",
+  "cover.news_date": "Berita: 20 Des 2026",
+  "cover.place": "Jakarta, Indonesia",
+  "cover.topic": "Pompa air",
+  "cover.subject": "Fisika · Air",
+  "quest.1.desc": "Baca tentang pompa banjir",
+  "quest.2.desc": "Gunakan Q = V ÷ t",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Pompa dengan debit 0,06 m³/s memindahkan 60 liter air setiap detik.",
+  "story.title": "Pompa melawan banjir",
+  "story.lead": "Pemerintah Indonesia telah membagikan lebih dari 100.000 pompa air ke seluruh negeri untuk membuang kelebihan air saat banjir datang [1].",
+  "story.image_caption": "Foto arsip · Sungai Ciliwung di dekat rumah pompa di Jakarta Utara",
+  "story.image_credit": "Irvan Cahyo N / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "100.000",
+  "stat.2.value": "206",
+  "stat.3.value": "35",
+  "stat.1.label": "pompa air yang dibagikan di seluruh Indonesia",
+  "stat.2.label": "RT di Jakarta yang dipetakan rawan banjir",
+  "stat.3.label": "RT yang tergenang saat Ciliwung meluap",
+  "story.body_1": "Pada 14 Desember, Sungai Ciliwung meluap dan merendam 35 RT di Jakarta Selatan dan Jakarta Timur [1]. Genangan diperkirakan surut dalam sekitar tiga jam [1].",
+  "story.body_2": "Jakarta telah memetakan 206 RT yang rawan banjir selama Natal dan Tahun Baru, dan memakai pompa bergerak serta pintu air untuk mempercepat pembuangan air [1]. Seberapa cepat pompa memindahkan air disebut debit aliran.",
+  "timeline.1.date": "11 Des",
+  "timeline.2.date": "14 Des",
+  "timeline.3.date": "20 Des",
+  "timeline.1.text": "Jakarta memulai modifikasi cuaca untuk mengurangi hujan lebat [1].",
+  "timeline.2.text": "Ciliwung meluap ke Jakarta Selatan dan Timur [1].",
+  "timeline.3.text": "Pembagian pompa diberitakan [1].",
+  "physics.title": "Seberapa cepat pompa memindahkan air?",
+  "physics.body_1": "Debit aliran adalah volume air yang lewat setiap sekon. Besarnya volume dibagi waktu, Q = V ÷ t, dalam meter kubik per sekon [2].",
+  "physics.body_2": "Pompa dengan debit lebih besar mengeringkan jalan yang banjir lebih cepat. Untuk membuang air yang sama dalam separuh waktu, debitnya harus dua kali, misalnya dua pompa, bukan satu.",
+  "physics.equation": "Q = V ÷ t",
+  "physics.equation_name": "Debit aliran",
+  "legend.1.symbol": "Q",
+  "legend.1.meaning": "debit aliran",
+  "legend.1.unit": "m³/s",
+  "legend.2.symbol": "V",
+  "legend.2.meaning": "volume",
+  "legend.2.unit": "m³",
+  "legend.3.symbol": "t",
+  "legend.3.meaning": "waktu",
+  "legend.3.unit": "sekon (s)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Contoh pompa yang masing-masing menyala 600 s (10 menit). Bukan pompa asli dalam berita.",
+  "example.step_1": "V = 36 m³, t = 600 s",
+  "example.step_2": "Q = 36 ÷ 600",
+  "example.step_3": "Q = 0,06 m³/s",
+  "example.result": "Q = 0,06 m³/s",
+  "table.h1": "Volume V (m³)",
+  "table.h2": "Waktu t (s)",
+  "table.h3": "Debit Q (m³/s)",
+  "table.r1c1": "6",
+  "table.r1c2": "600",
+  "table.r1c3": "0,01",
+  "table.r2c1": "18",
+  "table.r2c2": "600",
+  "table.r2c3": "0,03",
+  "table.r3c1": "36",
+  "table.r3c2": "600",
+  "table.r3c3": "0,06",
+  "table.note": "Waktu sama: volume dua kali, debit dua kali.",
+  "graph.title": "Debit tiga contoh pompa",
+  "graph.1.label": "Pompa A",
+  "graph.2.label": "Pompa B",
+  "graph.3.label": "Pompa C",
+  "graph.1.value": "0,01 m³/s",
+  "graph.2.value": "0,03 m³/s",
+  "graph.3.value": "0,06 m³/s",
+  "graph.note": "Dalam 600 s yang sama, pompa yang memindahkan lebih banyak air punya debit lebih besar.",
+  "physics.tip": "1 m³ = 1000 liter, jadi 0,06 m³/s berarti 60 liter setiap detik.",
+  "mission.title": "Misi pompa banjir",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3D",
+  "quiz.1.question": "Rumus manakah yang memberi debit aliran?",
+  "quiz.1.a": "Q = V × t",
+  "quiz.1.b": "Q = V ÷ t",
+  "quiz.1.c": "Q = t ÷ V",
+  "quiz.1.d": "Q = V + t",
+  "quiz.2.question": "Pompa memindahkan 18 m³ air dalam 600 s. Berapa debitnya?",
+  "quiz.2.a": "0,03 m³/s",
+  "quiz.2.b": "10.800 m³/s",
+  "quiz.2.c": "33 m³/s",
+  "quiz.2.d": "0,3 m³/s",
+  "quiz.3.question": "Berapa RT yang dipetakan Jakarta rawan banjir selama libur?",
+  "quiz.3.a": "35",
+  "quiz.3.b": "100",
+  "quiz.3.c": "26",
+  "quiz.3.d": "206",
+  "lab.title": "Lab debit ember",
+  "lab.step_1": "Bersama orang dewasa, letakkan ember bervolume diketahui di bawah keran.",
+  "lab.step_2": "Catat berapa sekon keran mengisi ember sampai penuh.",
+  "lab.step_3": "Hitung Q = V ÷ t, dengan 1 liter = 0,001 m³.",
+  "lab.question": "Apakah membuka keran lebih lebar mengubah debit? Uji dan jelaskan.",
+  "badge.name": "Pencari Debit",
+  "badge.text": "Kamu menghitung seberapa cepat pompa memindahkan air.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Debit aliran",
+  "glossary.1.def": "Volume cairan yang lewat setiap sekon, dalam m³/s.",
+  "glossary.2.term": "Volume",
+  "glossary.2.def": "Banyaknya ruang yang ditempati benda, dalam meter kubik.",
+  "glossary.3.term": "Pintu air",
+  "glossary.3.def": "Gerbang yang mengatur banyak air yang mengalir di sungai atau kanal.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Government distributes more than 100,000 pumps to mitigate flood risks, 20 Des 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 12.1 Flow Rate and Its Relation to Velocity (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Foto arsip dari Wikimedia Commons; kredit ada di tiap foto.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu",
+  "_date": "2026-12-22"
+}

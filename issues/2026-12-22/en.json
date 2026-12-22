@@ -1,0 +1,274 @@
+{
+  "_example": false,
+  "_issue": "32",
+  "_slug": "jakarta-water-pumps-flow-rate",
+  "_theme": "water",
+  "_formula": "flow-rate",
+  "_keywords": [
+    "jakarta",
+    "flood",
+    "water",
+    "pumps",
+    "flow",
+    "rate",
+    "volume",
+    "ciliwung"
+  ],
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Government distributes more than 100,000 pumps to mitigate flood risks",
+      "short": "Government distributes more than 100,000 pumps to mitigate flood risks",
+      "date": "2026-12-20",
+      "url": "https://en.antaranews.com/news/450809/government-distributes-more-than-100000-pumps-to-mitigate-flood-risks",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "12.1 Flow Rate and Its Relation to Velocity",
+      "short": "12.1 Flow Rate and Its Relation to Velocity",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-1-flow-rate-and-its-relation-to-velocity",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/VOA_A_car_tries_to_drive_through_Jakarta%27s_flooded_streets.jpg",
+      "license": "Public domain",
+      "credit": "VOA Indonesian Service / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ciliwung_di_dekat_Halte_Pademangan.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Irvan Cahyo N / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 0.01,
+  "_graph.2.raw": 0.03,
+  "_graph.3.raw": 0.06,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "d"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Flow rate is volume divided by time, Q = V ÷ t.",
+      "wrong": {
+        "a": "Multiplying gives the wrong unit.",
+        "c": "t ÷ V is upside down.",
+        "d": "You cannot add a volume and a time."
+      }
+    },
+    "2": {
+      "why": "18 ÷ 600 = 0.03 m³/s.",
+      "wrong": {
+        "b": "10,800 comes from multiplying.",
+        "c": "33 comes from dividing 600 by 18.",
+        "d": "0.3 is ten times too big."
+      }
+    },
+    "3": {
+      "why": "Jakarta has mapped 206 neighbourhood units at risk of floods.",
+      "wrong": {
+        "a": "35 units were flooded on December 14.",
+        "b": "100 is not the number given.",
+        "c": "26 is not the number given."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What is the SI unit of flow rate?",
+      "options": [
+        "m³/s",
+        "m/s",
+        "kg",
+        "m³"
+      ],
+      "answer": 0,
+      "explanation": "Flow rate is volume per second, m³/s."
+    },
+    {
+      "question": "A pump moves 6 m³ in 600 s. What is Q?",
+      "options": [
+        "0.01 m³/s",
+        "3600 m³/s",
+        "100 m³/s",
+        "0.1 m³/s"
+      ],
+      "answer": 0,
+      "explanation": "6 ÷ 600 = 0.01 m³/s."
+    },
+    {
+      "question": "How many litres are in 1 m³?",
+      "options": [
+        "1000",
+        "100",
+        "10",
+        "10,000"
+      ],
+      "answer": 0,
+      "explanation": "1 m³ is 1000 litres."
+    },
+    {
+      "question": "How many water pumps has Indonesia handed out to fight floods?",
+      "options": [
+        "More than 100,000",
+        "About 1,000",
+        "About 10,000",
+        "Exactly 206"
+      ],
+      "answer": 0,
+      "explanation": "More than 100,000 pumps have been handed out."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "the bucket's volume in litres and in m³",
+      "the time to fill it in seconds",
+      "Q = V ÷ t worked out in m³/s"
+    ],
+    "safety": [
+      "ask an adult before using the tap",
+      "wipe up spilled water so nobody slips"
+    ],
+    "pass_if": "The student shows V, t and Q with units for at least one test."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#32 · 22 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 32 · Water pumps",
+  "cover.title": "Pumping out the floods",
+  "cover.subtitle": "Indonesia has handed out more than 100,000 water pumps to drain floods [1]. Learn how to work out how fast a pump moves water [2].",
+  "cover.image_caption": "Archive photo · a flooded Jakarta street",
+  "cover.news_date": "News: 20 Dec 2026",
+  "cover.place": "Jakarta, Indonesia",
+  "cover.topic": "Water pumps",
+  "cover.subject": "Physics · Water",
+  "quest.1.desc": "Read about the flood pumps",
+  "quest.2.desc": "Use Q = V ÷ t",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "A pump with a flow rate of 0.06 m³/s moves 60 litres of water every second.",
+  "story.title": "Pumps against the floods",
+  "story.lead": "Indonesia's government has handed out more than 100,000 water pumps across the country to drain excess water when floods come [1].",
+  "story.image_caption": "Archive photo · the Ciliwung River by a pump station in North Jakarta",
+  "story.image_credit": "Irvan Cahyo N / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "100,000",
+  "stat.2.value": "206",
+  "stat.3.value": "35",
+  "stat.1.label": "water pumps handed out across Indonesia",
+  "stat.2.label": "Jakarta neighbourhood units mapped as at risk of floods",
+  "stat.3.label": "neighbourhood units flooded when the Ciliwung overflowed",
+  "story.body_1": "On December 14, the Ciliwung River overflowed and flooded 35 neighbourhood units in South and East Jakarta [1]. The water was expected to go down within about three hours [1].",
+  "story.body_2": "Jakarta has mapped 206 neighbourhood units at risk of flooding over Christmas and New Year, and is using mobile pumps and floodgates to drain water faster [1]. How fast a pump moves water is called its flow rate.",
+  "timeline.1.date": "11 Dec",
+  "timeline.2.date": "14 Dec",
+  "timeline.3.date": "20 Dec",
+  "timeline.1.text": "Jakarta starts weather modification to ease heavy rain [1].",
+  "timeline.2.text": "The Ciliwung overflows into South and East Jakarta [1].",
+  "timeline.3.text": "The pump handout is reported [1].",
+  "physics.title": "How fast does a pump move water?",
+  "physics.body_1": "Flow rate is the volume of water that passes in each second. It equals the volume divided by the time, Q = V ÷ t, in cubic metres per second [2].",
+  "physics.body_2": "A pump with a bigger flow rate drains a flooded street faster. To clear the same water in half the time, you need double the flow rate, for example two pumps instead of one.",
+  "physics.equation": "Q = V ÷ t",
+  "physics.equation_name": "Volume flow rate",
+  "legend.1.symbol": "Q",
+  "legend.1.meaning": "flow rate",
+  "legend.1.unit": "m³/s",
+  "legend.2.symbol": "V",
+  "legend.2.meaning": "volume",
+  "legend.2.unit": "m³",
+  "legend.3.symbol": "t",
+  "legend.3.meaning": "time",
+  "legend.3.unit": "second (s)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Example pumps that each run for 600 s (10 minutes). Not the real pumps in the news.",
+  "example.step_1": "V = 36 m³, t = 600 s",
+  "example.step_2": "Q = 36 ÷ 600",
+  "example.step_3": "Q = 0.06 m³/s",
+  "example.result": "Q = 0.06 m³/s",
+  "table.h1": "Volume V (m³)",
+  "table.h2": "Time t (s)",
+  "table.h3": "Flow rate Q (m³/s)",
+  "table.r1c1": "6",
+  "table.r1c2": "600",
+  "table.r1c3": "0.01",
+  "table.r2c1": "18",
+  "table.r2c2": "600",
+  "table.r2c3": "0.03",
+  "table.r3c1": "36",
+  "table.r3c2": "600",
+  "table.r3c3": "0.06",
+  "table.note": "Same time: double the volume, double the flow rate.",
+  "graph.title": "Flow rate of three example pumps",
+  "graph.1.label": "Pump A",
+  "graph.2.label": "Pump B",
+  "graph.3.label": "Pump C",
+  "graph.1.value": "0.01 m³/s",
+  "graph.2.value": "0.03 m³/s",
+  "graph.3.value": "0.06 m³/s",
+  "graph.note": "Over the same 600 s, the pump that moves more water has the bigger flow rate.",
+  "physics.tip": "1 m³ is 1000 litres, so 0.06 m³/s is 60 litres every second.",
+  "mission.title": "Flood pump mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3D",
+  "quiz.1.question": "Which formula gives the flow rate?",
+  "quiz.1.a": "Q = V × t",
+  "quiz.1.b": "Q = V ÷ t",
+  "quiz.1.c": "Q = t ÷ V",
+  "quiz.1.d": "Q = V + t",
+  "quiz.2.question": "A pump moves 18 m³ of water in 600 s. What is its flow rate?",
+  "quiz.2.a": "0.03 m³/s",
+  "quiz.2.b": "10,800 m³/s",
+  "quiz.2.c": "33 m³/s",
+  "quiz.2.d": "0.3 m³/s",
+  "quiz.3.question": "How many neighbourhood units has Jakarta mapped as at risk of floods over the holidays?",
+  "quiz.3.a": "35",
+  "quiz.3.b": "100",
+  "quiz.3.c": "26",
+  "quiz.3.d": "206",
+  "lab.title": "Bucket flow lab",
+  "lab.step_1": "With an adult, put a bucket of known volume under a tap.",
+  "lab.step_2": "Time how many seconds the tap takes to fill the bucket.",
+  "lab.step_3": "Work out Q = V ÷ t, using 1 litre = 0.001 m³.",
+  "lab.question": "Does opening the tap wider change the flow rate? Test it and explain.",
+  "badge.name": "Flow Finder",
+  "badge.text": "You worked out how fast a pump moves water.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Flow rate",
+  "glossary.1.def": "The volume of liquid that passes each second, in m³/s.",
+  "glossary.2.term": "Volume",
+  "glossary.2.def": "How much space something takes up, in cubic metres.",
+  "glossary.3.term": "Floodgate",
+  "glossary.3.def": "A gate that controls how much water flows along a river or canal.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, Government distributes more than 100,000 pumps to mitigate flood risks, 20 Dec 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 12.1 Flow Rate and Its Relation to Velocity (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Archive photos from Wikimedia Commons; credits are shown with each photo.",
+  "_date": "2026-12-22"
+}
