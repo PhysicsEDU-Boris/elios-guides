@@ -1,0 +1,294 @@
+{
+  "_example": false,
+  "_issue": "28",
+  "_slug": "indonesia-renewable-energy-potential-carnot-efficiency",
+  "_theme": "energy",
+  "_formula": "carnot-efficiency",
+  "_keywords": [
+    "renewable",
+    "energy",
+    "potential",
+    "geothermal",
+    "solar",
+    "efficiency",
+    "power",
+    "heat"
+  ],
+  "_lang": "en",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesia has world's largest renewable energy potential at 3,687 GW",
+      "date": "2026-12-10",
+      "url": "https://en.antaranews.com/news/449171/indonesia-has-worlds-largest-renewable-energy-potential-at-3687-gw",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, College Physics 2e",
+      "title": "15.4 Carnot's Perfect Heat Engine: The Second Law of Thermodynamics Restated",
+      "date": "2026",
+      "url": "https://openstax.org/books/college-physics-2e/pages/15-4-carnots-perfect-heat-engine-the-second-law-of-thermodynamics-restated",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Power_County_Wind_Farm_002.jpg",
+      "license": "Public domain",
+      "credit": "ENERGY.GOV / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Renewable_energy_projects_%2853649246964%29.jpg",
+      "license": "Public domain",
+      "credit": "blmcalifornia / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 28.4,
+  "_graph.2.raw": 42.1,
+  "_graph.3.raw": 51.4,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Carnot's best efficiency is η = 1 − Tc ÷ Th.",
+      "wrong": {
+        "a": "Multiplying the temperatures does not give an efficiency.",
+        "c": "Th − Tc is a temperature difference, not an efficiency.",
+        "d": "Th ÷ Tc is bigger than 1, but efficiency can't be."
+      }
+    },
+    "2": {
+      "why": "The formula only works with absolute temperatures in kelvin.",
+      "wrong": {
+        "b": "Celsius has a zero that is not absolute zero.",
+        "c": "Fahrenheit is not an absolute scale either.",
+        "d": "Joule is a unit of energy, not temperature."
+      }
+    },
+    "3": {
+      "why": "Solar has 3,294 GW of the 3,687 GW potential.",
+      "wrong": {
+        "a": "Geothermal potential is 24 GW.",
+        "b": "Wind potential is 155 GW.",
+        "d": "Ocean energy potential is 63 GW."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "What does Th stand for in the Carnot formula?",
+      "options": [
+        "Temperature of the hot side",
+        "Time",
+        "Thermal energy",
+        "Total heat"
+      ],
+      "answer": 0,
+      "explanation": "Th is the hot side temperature in kelvin."
+    },
+    {
+      "question": "What is 30 °C in kelvin?",
+      "options": [
+        "30 K",
+        "243 K",
+        "303 K",
+        "330 K"
+      ],
+      "answer": 2,
+      "explanation": "30 + 273 = 303 K."
+    },
+    {
+      "question": "Th = 523 K and Tc = 303 K. What is the best efficiency?",
+      "options": [
+        "About 0.42",
+        "About 0.58",
+        "About 1.7",
+        "Exactly 1"
+      ],
+      "answer": 0,
+      "explanation": "1 − 303 ÷ 523 ≈ 0.42."
+    },
+    {
+      "question": "Can a real heat engine reach 100% efficiency?",
+      "options": [
+        "Yes, always",
+        "No, never",
+        "Only at night",
+        "Only with solar"
+      ],
+      "answer": 1,
+      "explanation": "Some heat must always flow to the cold side."
+    },
+    {
+      "question": "Where does a geothermal plant get its heat?",
+      "options": [
+        "From deep underground",
+        "From the Moon",
+        "From burning plastic",
+        "From wind"
+      ],
+      "answer": 0,
+      "explanation": "Geothermal heat comes from inside the Earth."
+    },
+    {
+      "question": "What happens to the best efficiency if the hot side gets hotter?",
+      "options": [
+        "It goes up",
+        "It goes down",
+        "It stays the same",
+        "It becomes zero"
+      ],
+      "answer": 0,
+      "explanation": "A bigger Th makes Tc ÷ Th smaller, so η grows."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "two temperature readings from warm and cold tap water",
+      "both readings changed into kelvin",
+      "the efficiency worked out with η = 1 − Tc ÷ Th"
+    ],
+    "safety": [
+      "use warm tap water only, never boiling water",
+      "ask an adult before using hot water"
+    ],
+    "pass_if": "The student shows both temperatures in kelvin and a correct efficiency, and explains why it is small."
+  },
+  "_per_page": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "_replace": {},
+  "guide.issue_date": "#28 · 11 DEC 2026",
+  "guide.lang": "EN",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Issue 28 · Heat engines",
+  "cover.title": "Indonesia's clean power potential",
+  "cover.subtitle": "Indonesia has 3,687 GW of renewable energy potential, but only 15.2 GW is built [1]. Learn why no heat engine can use all of its heat [2].",
+  "cover.image_caption": "Archive photo · a wind farm",
+  "cover.news_date": "News: 10 Dec 2026",
+  "cover.place": "Jakarta",
+  "cover.topic": "Heat engine limits",
+  "cover.subject": "Physics · Energy",
+  "quest.1.desc": "Read about clean power potential",
+  "quest.2.desc": "Use η = 1 − Tc ÷ Th",
+  "quest.3.desc": "Quiz, mini lab and badge",
+  "cover.read_time": "12 min read",
+  "cover.level": "SMP · grade 7–9",
+  "cover.xp_total": "Earn up to 60 XP",
+  "cover.fun_fact": "Even a perfect engine with steam at 250 °C and air at 30 °C turns at most 42% of its heat into work.",
+  "story.title": "The world's largest renewable potential",
+  "story.lead": "Energy official Eniya Listiani Dewi said on 10 December that Indonesia's renewable energy potential of 3,687 GW is the largest in the world [1].",
+  "story.image_caption": "Archive photo · renewable energy projects in California",
+  "story.image_credit": "blmcalifornia / Wikimedia Commons, public domain",
+  "stat.1.value": "3,687 GW",
+  "stat.2.value": "15.2 GW",
+  "stat.3.value": "24 GW",
+  "stat.1.label": "renewable energy potential, the largest in the world",
+  "stat.2.label": "renewable capacity installed so far",
+  "stat.3.label": "geothermal potential from underground heat",
+  "story.body_1": "Solar makes up 3,294 GW of that potential, followed by wind at 155 GW, hydropower at 95 GW, ocean energy at 63 GW and geothermal at 24 GW [1]. She spoke at the 2026 Mineral Energy Festival in Jakarta [1].",
+  "story.body_2": "Only 15.2 GW is installed so far, about 0.4% of the potential [1]. These plants cut about 81.6 million tonnes of carbon dioxide a year, and the government aims for 358 million tonnes by 2030 [1].",
+  "timeline.1.date": "10 Dec 2026",
+  "timeline.2.date": "2026",
+  "timeline.3.date": "2030",
+  "timeline.1.text": "The potential is presented at a Jakarta festival [1].",
+  "timeline.2.text": "Expected cuts of about 196 million tonnes of CO₂ [1].",
+  "timeline.3.text": "Target: cut 358 million tonnes of CO₂ a year [1].",
+  "physics.title": "Why heat can't all become work",
+  "physics.body_1": "Geothermal plants use hot steam from underground to drive turbines, so they work like heat engines. Carnot found the highest efficiency any heat engine can reach [2].",
+  "physics.body_2": "That best efficiency depends only on the hot and cold temperatures, measured in kelvin [2]. A hotter source or a colder sink lets more heat become work.",
+  "physics.equation": "η = 1 − Tc ÷ Th",
+  "physics.equation_name": "Carnot efficiency",
+  "legend.1.symbol": "η",
+  "legend.1.meaning": "best efficiency",
+  "legend.1.unit": "fraction",
+  "legend.2.symbol": "Tc",
+  "legend.2.meaning": "cold side",
+  "legend.2.unit": "kelvin (K)",
+  "legend.3.symbol": "Th",
+  "legend.3.meaning": "hot side",
+  "legend.3.unit": "kelvin (K)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Example temperatures: steam at 523 K (250 °C), air at 303 K (30 °C). Real plants get less.",
+  "example.step_1": "Th = 523 K, Tc = 303 K",
+  "example.step_2": "η = 1 − 303 ÷ 523",
+  "example.step_3": "η = 1 − 0.58 = 0.42",
+  "example.result": "η ≈ 0.42 (42%)",
+  "table.h1": "Hot side Th (K)",
+  "table.h2": "Tc ÷ Th",
+  "table.h3": "Best efficiency η",
+  "table.r1c1": "423",
+  "table.r1c2": "0.72",
+  "table.r1c3": "0.28",
+  "table.r2c1": "523",
+  "table.r2c2": "0.58",
+  "table.r2c3": "0.42",
+  "table.r3c1": "623",
+  "table.r3c2": "0.49",
+  "table.r3c3": "0.51",
+  "table.note": "With Tc = 303 K, a hotter source gives more work.",
+  "graph.title": "Best efficiency for three steam temperatures",
+  "graph.1.label": "423 K",
+  "graph.2.label": "523 K",
+  "graph.3.label": "623 K",
+  "graph.1.value": "28%",
+  "graph.2.value": "42%",
+  "graph.3.value": "51%",
+  "graph.note": "Raising the hot side by 200 K lifts the best efficiency from 28% to 51%.",
+  "physics.tip": "Always change °C to kelvin first by adding 273.",
+  "mission.title": "Heat engine mission",
+  "quiz.answer_key": "Answer key: 1B · 2A · 3C",
+  "quiz.1.question": "Which formula gives the best efficiency of a heat engine?",
+  "quiz.1.a": "η = Tc × Th",
+  "quiz.1.b": "η = 1 − Tc ÷ Th",
+  "quiz.1.c": "η = Th − Tc",
+  "quiz.1.d": "η = Th ÷ Tc",
+  "quiz.2.question": "Which unit must the temperatures be in for this formula?",
+  "quiz.2.a": "Kelvin",
+  "quiz.2.b": "Celsius",
+  "quiz.2.c": "Fahrenheit",
+  "quiz.2.d": "Joule",
+  "quiz.3.question": "Which energy source has the largest potential in Indonesia?",
+  "quiz.3.a": "Geothermal",
+  "quiz.3.b": "Wind",
+  "quiz.3.c": "Solar",
+  "quiz.3.d": "Ocean energy",
+  "lab.title": "Kitchen Carnot lab",
+  "lab.step_1": "Use a kitchen thermometer to measure warm tap water and cold tap water.",
+  "lab.step_2": "Add 273 to each reading to change °C into kelvin.",
+  "lab.step_3": "Work out η = 1 − Tc ÷ Th with your two temperatures.",
+  "lab.question": "Why is the best efficiency so small when the two temperatures are close?",
+  "badge.name": "Heat Engineer",
+  "badge.text": "You found out why no engine can use all of its heat.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Heat engine",
+  "glossary.1.def": "A machine that turns some heat into work, like a steam turbine.",
+  "glossary.2.term": "Geothermal energy",
+  "glossary.2.def": "Heat from deep under the ground, used to make steam.",
+  "glossary.3.term": "Kelvin",
+  "glossary.3.def": "A temperature scale that starts at absolute zero; K = °C + 273.",
+  "label.sources": "Sources & References",
+  "source.1": "[1] ANTARA, Indonesia has world's largest renewable energy potential at 3,687 GW, 10 Dec 2026",
+  "source.2": "[2] OpenStax, College Physics 2e, 15.4 Carnot's Perfect Heat Engine (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Images: ENERGY.GOV / Wikimedia Commons (public domain); blmcalifornia / Wikimedia Commons (public domain). Archive photos, not of Indonesia.",
+  "_date": "2026-12-11"
+}
