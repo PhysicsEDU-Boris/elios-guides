@@ -1,0 +1,334 @@
+{
+  "_example": false,
+  "_issue": "31",
+  "_slug": "sembur-island-cooperative-solar-electric-power",
+  "_theme": "energy",
+  "_formula": "electric-power",
+  "_keywords": [
+    "solar",
+    "cooperative",
+    "power",
+    "battery",
+    "voltage",
+    "current",
+    "electric",
+    "Sembur"
+  ],
+  "_date": "2026-12-15",
+  "_lang": "id",
+  "_sources": [
+    {
+      "n": 1,
+      "publisher": "ANTARA",
+      "title": "Indonesian cooperatives venture into CPO processing, solar power",
+      "date": "2026-12-15",
+      "url": "https://en.antaranews.com/news/450161/indonesian-cooperatives-venture-into-cpo-processing-solar-power",
+      "primary": false
+    },
+    {
+      "n": 2,
+      "publisher": "OpenStax, Physics",
+      "title": "19.4 Electric Power",
+      "date": "2026",
+      "url": "https://openstax.org/books/physics/pages/19-4-electric-power",
+      "primary": true
+    }
+  ],
+  "_images": {
+    "cover.image": {
+      "file": "cover.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Riverland_Energy_Cooperative.jpg",
+      "license": "CC0",
+      "credit": "Wikideas1 / Wikimedia Commons"
+    },
+    "story.image": {
+      "file": "story.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Solar_Energy_at_Lalaport_Kadoma.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mr.ちゅらさん / Wikimedia Commons"
+    },
+    "physics.diagram": null
+  },
+  "_graph.1.raw": 220,
+  "_graph.2.raw": 1100,
+  "_graph.3.raw": 2200,
+  "_answers": {
+    "1": "b",
+    "2": "a",
+    "3": "c"
+  },
+  "_quiz_explain": {
+    "1": {
+      "why": "Daya listrik adalah tegangan kali arus, P = V × I.",
+      "wrong": {
+        "a": "E ÷ t adalah daya dari energi dan waktu, bukan dari tegangan dan arus.",
+        "c": "F × s memberi usaha, bukan daya listrik.",
+        "d": "m × a memberi gaya."
+      }
+    },
+    "2": {
+      "why": "Tegangan diukur dalam volt (V).",
+      "wrong": {
+        "b": "Ampere mengukur arus.",
+        "c": "Watt mengukur daya.",
+        "d": "Ohm mengukur hambatan."
+      }
+    },
+    "3": {
+      "why": "PLTS 1 MW dan baterainya memasok sekitar 200 rumah tangga.",
+      "wrong": {
+        "a": "Panel surya tidak membakar bahan bakar.",
+        "b": "Listrik surya mengurangi kebutuhan solar.",
+        "d": "Panel surya tidak menghasilkan sampah plastik."
+      }
+    }
+  },
+  "_quiz_pool": [
+    {
+      "question": "Rumus manakah yang menghitung daya listrik?",
+      "options": [
+        "P = V × I",
+        "E = m × c",
+        "F = m × a",
+        "V = I ÷ R"
+      ],
+      "answer": 0,
+      "explanation": "Daya P adalah tegangan V dikali kuat arus I."
+    },
+    {
+      "question": "Apakah satuan untuk daya listrik P?",
+      "options": [
+        "Volt",
+        "Watt",
+        "Ampere",
+        "Ohm"
+      ],
+      "answer": 1,
+      "explanation": "Daya diukur dalam watt (W)."
+    },
+    {
+      "question": "Jika tegangan 400 V dan arus 2.500 A, berapakah dayanya?",
+      "options": [
+        "1.000 W",
+        "10.000 W",
+        "1.000.000 W",
+        "10.000.000 W"
+      ],
+      "answer": 2,
+      "explanation": "400 × 2.500 = 1.000.000 W (1 MW)."
+    },
+    {
+      "question": "Apa yang diukur oleh kuat arus I dalam rangkaian?",
+      "options": [
+        "Laju aliran energi",
+        "Aliran muatan listrik",
+        "Suhu",
+        "Penurunan tegangan"
+      ],
+      "answer": 1,
+      "explanation": "Arus adalah aliran muatan listrik per detik."
+    },
+    {
+      "question": "Sumber energi terbarukan mana yang pasok mikrojaringan pulau?",
+      "options": [
+        "Panel surya",
+        "Ketel batu bara",
+        "Generator diesel",
+        "Turbin gas"
+      ],
+      "answer": 0,
+      "explanation": "Panel surya ubah cahaya matahari jadi listrik."
+    },
+    {
+      "question": "Apakah satuan untuk tegangan listrik V?",
+      "options": [
+        "Volt",
+        "Watt",
+        "Joule",
+        "Newton"
+      ],
+      "answer": 0,
+      "explanation": "Tegangan diukur dalam volt (V)."
+    }
+  ],
+  "_lab_rubric": {
+    "must_show": [
+      "baterai kecil, kabel, dan LED atau lampu kecil",
+      "rangkaian dengan satu baterai lalu dua baterai",
+      "membandingkan terangnya lampu setiap kali"
+    ],
+    "safety": [
+      "hanya baterai kecil 1,5 V, jangan listrik rumah",
+      "lepaskan jika ada yang panas"
+    ],
+    "pass_if": "Siswa menunjukkan rangkaian baterai yang bekerja dan mengaitkan lampu lebih terang dengan tegangan dan arus lebih besar."
+  },
+  "_per_page": [
+    {
+      "guide.stop_label": "Sampul"
+    },
+    {
+      "guide.stop_label": "Pos 1 · Ceritanya",
+      "section.label": "POS 1 · CERITANYA",
+      "section.xp": "+10 XP UNTUK MEMBACA"
+    },
+    {
+      "guide.stop_label": "Pos 2 · Fisikanya",
+      "section.label": "POS 2 · FISIKANYA",
+      "section.xp": "+20 XP UNTUK MENJAWAB"
+    },
+    {
+      "guide.stop_label": "Pos 3 · Misimu",
+      "section.label": "POS 3 · MISIMU",
+      "section.xp": "+30 XP UNTUK DIRAIH"
+    }
+  ],
+  "_replace": {
+    "stop": [
+      [
+        "STOP",
+        "POS"
+      ]
+    ],
+    "page ref": [
+      [
+        "p.",
+        "hlm. "
+      ]
+    ]
+  },
+  "guide.issue_date": "#31 · 15 DES 2026",
+  "guide.lang": "ID",
+  "guide.xp": "+60 XP",
+  "footer.credit": "ELIOS Guides · Edisi 31 · Listrik surya",
+  "cover.title": "PLTS milik koperasi desa",
+  "cover.subtitle": "Koperasi desa di Pulau Sembur menjalankan PLTS 1 MW dengan baterai untuk sekitar 200 rumah [1]. Pelajari cara volt dan ampere menghasilkan watt [2].",
+  "cover.image_caption": "Foto arsip · koperasi surya",
+  "cover.news_date": "Berita: 15 Des 2026",
+  "cover.place": "Pulau Sembur, Kepri",
+  "cover.topic": "Listrik surya desa",
+  "cover.subject": "Fisika · Energi",
+  "quest.1.desc": "Baca tentang surya pulau",
+  "quest.2.desc": "Gunakan P = V × I",
+  "quest.3.desc": "Kuis, lab mini & lencana",
+  "cover.read_time": "12mnt baca",
+  "cover.level": "SMP · kelas 7–9",
+  "cover.xp_total": "Raih hingga 60 XP",
+  "cover.fun_fact": "Jika dibagi ke 200 rumah, 1 MW listrik surya setara 5.000 W per rumah saat matahari terik.",
+  "story.title": "Koperasi desa beralih ke surya",
+  "story.lead": "Menteri Koperasi Ferry Juliantono mengatakan pada 15 Desember bahwa koperasi desa merambah listrik surya dan pengolahan sawit [1].",
+  "story.image_caption": "Foto arsip · panel surya di atap di Jepang",
+  "story.image_credit": "Mr.ちゅらさん / Wikimedia Commons, CC BY-SA 4.0",
+  "stat.1.value": "1 MW",
+  "stat.2.value": "1 MWh",
+  "stat.3.value": "200",
+  "stat.1.label": "PLTS yang dijalankan koperasi desa Galang Baru",
+  "stat.2.label": "baterai yang menyimpan listrik untuk nanti",
+  "stat.3.label": "rumah tangga yang dilayani, kira-kira",
+  "story.body_1": "Di Galang Baru, Pulau Sembur, Kepulauan Riau, koperasi desa menjalankan PLTS 1 megawatt dengan baterai 1 megawatt-jam [1]. Pembangkit ini melayani sekitar 200 rumah tangga dan mendukung usaha warga [1].",
+  "story.body_2": "Menteri berbicara di Indonesia Cooperative Expo 2026 di Jakarta [1]. Koperasi lain, KUD Sejahtera di Sumatera Selatan, mengolah hingga 45 ton tandan buah sawit per jam [1].",
+  "timeline.1.date": "Siang hari",
+  "timeline.2.date": "Malam hari",
+  "timeline.3.date": "15 Des 2026",
+  "timeline.1.text": "PLTS 1 MW menghasilkan listrik dari sinar matahari [1].",
+  "timeline.2.text": "Baterai 1 MWh menyimpan listrik untuk malam hari [1].",
+  "timeline.3.text": "Menteri memaparkan proyek ini di pameran Jakarta [1].",
+  "physics.title": "Volt, ampere, dan watt",
+  "physics.body_1": "Daya listrik adalah seberapa cepat energi listrik disalurkan, dalam watt [2]. Satu watt adalah satu joule tiap sekon [2].",
+  "physics.body_2": "Daya adalah tegangan kali arus [2]. Tegangan adalah dorongan pada muatan, dan arus adalah banyak muatan yang mengalir tiap sekon.",
+  "physics.equation": "P = V × I",
+  "physics.equation_name": "Persamaan daya listrik",
+  "legend.1.symbol": "P",
+  "legend.1.meaning": "daya",
+  "legend.1.unit": "watt (W)",
+  "legend.2.symbol": "V",
+  "legend.2.meaning": "tegangan",
+  "legend.2.unit": "volt (V)",
+  "legend.3.symbol": "I",
+  "legend.3.meaning": "kuat arus",
+  "legend.3.unit": "ampere (A)",
+  "legend.4.symbol": "",
+  "legend.4.meaning": "",
+  "legend.4.unit": "",
+  "legend.5.symbol": "",
+  "legend.5.meaning": "",
+  "legend.5.unit": "",
+  "physics.assumptions": "Kita pakai listrik rumah 220 V sebagai contoh dan mengabaikan rugi di kabel.",
+  "example.step_1": "V = 220 V, I = 5 A",
+  "example.step_2": "P = 220 × 5",
+  "example.step_3": "P = 1.100 W",
+  "example.result": "P = 1.100 W",
+  "table.h1": "Arus I (A)",
+  "table.h2": "V × I",
+  "table.h3": "Daya P (W)",
+  "table.r1c1": "1",
+  "table.r1c2": "220 × 1",
+  "table.r1c3": "220",
+  "table.r2c1": "5",
+  "table.r2c2": "220 × 5",
+  "table.r2c3": "1.100",
+  "table.r3c1": "10",
+  "table.r3c2": "220 × 10",
+  "table.r3c3": "2.200",
+  "table.note": "Tegangan sama, arus lebih besar berarti daya lebih besar.",
+  "graph.title": "Daya pada 220 V untuk tiga arus",
+  "graph.1.label": "1 A",
+  "graph.2.label": "5 A",
+  "graph.3.label": "10 A",
+  "graph.1.value": "220 W",
+  "graph.2.value": "1.100 W",
+  "graph.3.value": "2.200 W",
+  "graph.note": "Arus dua kali lipat, daya juga dua kali lipat.",
+  "physics.tip": "Cek satuannya: volt kali ampere menghasilkan watt.",
+  "mission.title": "Misi energi surya",
+  "quiz.answer_key": "Kunci: 1B · 2A · 3C",
+  "quiz.1.question": "Rumus manakah yang menghitung daya listrik dalam rangkaian?",
+  "quiz.1.a": "P = E ÷ t",
+  "quiz.1.b": "P = V × I",
+  "quiz.1.c": "P = F × s",
+  "quiz.1.d": "P = m × a",
+  "quiz.2.question": "Apakah satuan standar untuk tegangan listrik?",
+  "quiz.2.a": "Volt",
+  "quiz.2.b": "Ampere",
+  "quiz.2.c": "Watt",
+  "quiz.2.d": "Ohm",
+  "quiz.3.question": "Bagaimana pembangkit surya baru bantu Pulau Sembur?",
+  "quiz.3.a": "Dengan bakar bahan fosil",
+  "quiz.3.b": "Dengan tingkatkan pakai diesel",
+  "quiz.3.c": "Dengan pasok listrik bersih",
+  "quiz.3.d": "Dengan hasilkan sampah plastik",
+  "lab.title": "Lab terang baterai",
+  "lab.step_1": "Rangkai satu baterai 1,5 V, kabel, dan LED atau lampu kecil.",
+  "lab.step_2": "Amati seberapa terang nyalanya.",
+  "lab.step_3": "Tambah baterai kedua secara berderet dan bandingkan terangnya.",
+  "lab.question": "Mengapa tegangan lebih besar membuat lampu lebih terang?",
+  "badge.name": "Pelopor Surya",
+  "badge.text": "Kamu tahu cara volt dan ampere menghasilkan watt.",
+  "badge.xp": "0 / 60 XP",
+  "glossary.1.term": "Daya listrik",
+  "glossary.1.def": "Seberapa cepat energi listrik disalurkan, dalam watt.",
+  "glossary.2.term": "Tegangan",
+  "glossary.2.def": "Dorongan yang menggerakkan muatan listrik dalam rangkaian.",
+  "glossary.3.term": "Penyimpanan baterai",
+  "glossary.3.def": "Baterai yang menyimpan listrik untuk dipakai nanti.",
+  "label.sources": "Sumber & Referensi",
+  "source.1": "[1] ANTARA, Indonesian cooperatives venture into CPO processing, solar power, 15 Des 2026",
+  "source.2": "[2] OpenStax, Physics, 19.4 Electric Power (CC BY 4.0)",
+  "source.3": "",
+  "source.4": "",
+  "source.5": "",
+  "credit.images": "Gambar: Wikideas1 / Wikimedia Commons (CC0); Mr.ちゅらさん / Wikimedia Commons (CC BY-SA 4.0). Foto arsip, bukan Pulau Sembur.",
+  "label.quest_map": "PETA MISIMU",
+  "label.fun_fact": "TAHUKAH KAMU?",
+  "label.timeline": "LINIMASA",
+  "label.equation": "PERSAMAAN KUNCI",
+  "label.example": "CONTOH SOAL",
+  "label.graph": "GRAFIK",
+  "label.tip": "KATA BULB BUDDY",
+  "label.quiz": "KUIS KILAT · 3 SOAL · CENTANG SATU KOTAK",
+  "label.lab": "LAB MINI · COBA DI RUMAH ATAU SEKOLAH",
+  "label.badge": "LENCANA TERBUKA",
+  "quest.1.title": "Ceritanya",
+  "quest.2.title": "Fisikanya",
+  "quest.3.title": "Misimu"
+}

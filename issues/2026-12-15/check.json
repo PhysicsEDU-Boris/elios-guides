@@ -1,0 +1,44 @@
+[
+  {
+    "item": "story, stats, timeline",
+    "claim": "1 MW solar plant with 1 MWh battery in Galang Baru, Sembur Island, Riau Islands; about 200 households; minister Ferry Juliantono at the Jakarta expo on 15 Dec; KUD Sejahtera up to 45 tons an hour",
+    "source": "[1]",
+    "pass": true,
+    "note": "Read on the ANTARA page."
+  },
+  {
+    "item": "old stat.2",
+    "claim": "400 V microgrid voltage",
+    "source": "none",
+    "pass": true,
+    "note": "Removed. The article gives no voltage or current; the old draft invented 400 V and 2,500 A."
+  },
+  {
+    "item": "physics",
+    "claim": "P = V x I; watt = J/s",
+    "source": "[2]",
+    "pass": true,
+    "note": "Read on the OpenStax page. The old draft listed four general pages (WMO, IEA, NASA, UNFCCC) that backed nothing specific; replaced with one physics source."
+  },
+  {
+    "item": "example, table, graph",
+    "claim": "220 V example supply with 1, 5, 10 A gives 220, 1,100, 2,200 W",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Stated as an example in physics.assumptions."
+  },
+  {
+    "item": "cover.fun_fact",
+    "claim": "1,000,000 W / 200 homes = 5,000 W per home",
+    "source": "calc.py",
+    "pass": true,
+    "note": "Worded as 'would be', a sharing calculation, not a claim about actual use."
+  },
+  {
+    "item": "images",
+    "claim": "Energy cooperative (CC0) and rooftop solar in Japan (CC BY-SA 4.0)",
+    "source": "Wikimedia Commons",
+    "pass": true,
+    "note": "Captions say they are archive photos, not Sembur Island."
+  }
+]
