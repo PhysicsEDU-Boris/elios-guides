@@ -1,0 +1,16 @@
+[
+  {"item": "stat.1.value", "claim": "More than 100,000 water pumps handed out across Indonesia to drain flood water", "source": "1", "pass": true, "note": "Fetched the ANTARA page, published 20 Dec 2026; the title and text give more than 100,000 pumps."},
+  {"item": "stat.2.value", "claim": "Jakarta has mapped 206 neighbourhood units at risk of flooding over Christmas and New Year", "source": "1", "pass": true, "note": "Stated in the ANTARA article; mobile pumps and floodgates are named too."},
+  {"item": "stat.3.value", "claim": "35 neighbourhood units in South and East Jakarta flooded when the Ciliwung overflowed on December 14", "source": "1", "pass": true, "note": "Stated in the ANTARA article, with the water expected to recede in about three hours."},
+  {"item": "story.body_1", "claim": "December 14 Ciliwung overflow; water expected to go down within about three hours", "source": "1", "pass": true, "note": "Both in the ANTARA article."},
+  {"item": "timeline.1", "claim": "Weather modification in Jakarta runs from December 11", "source": "1", "pass": true, "note": "The article gives December 11 to 31."},
+  {"item": "timeline.3", "claim": "Pump handout reported on 20 Dec", "source": "1", "pass": true, "note": "Publication date of the ANTARA article."},
+  {"item": "physics.body_1", "claim": "Q = V ÷ t, in m³/s", "source": "2", "pass": true, "note": "OpenStax 12.1 defines Q = V/t with SI unit m³/s."},
+  {"item": "physics.tip / cover.fun_fact", "claim": "1 m³ = 1000 L, so 0.06 m³/s = 60 L/s", "source": "calc", "pass": true, "note": "calc.py prints Q_3 = 0.06 and Q_Ls_3 = 60."},
+  {"item": "example / table / graph", "claim": "V = 6, 18, 36 m³ over t = 600 s give Q = 0.01, 0.03, 0.06 m³/s", "source": "calc", "pass": true, "note": "Matches calc.out.json."},
+  {"item": "quiz.1", "claim": "Answer B, Q = V ÷ t", "source": "2", "pass": true, "note": "Other options multiply, invert or add."},
+  {"item": "quiz.2", "claim": "18 ÷ 600 = 0.03 m³/s, answer A", "source": "calc", "pass": true, "note": "Matches calc Q_2."},
+  {"item": "quiz.3", "claim": "206 neighbourhood units mapped as at risk, answer D", "source": "1", "pass": true, "note": "Matches the ANTARA article."},
+  {"item": "images", "claim": "Cover public domain (VOA Indonesian Service); story CC BY-SA 4.0 (Irvan Cahyo N), both on Wikimedia Commons", "source": "1", "pass": true, "note": "Licence and author from the Commons file records."},
+  {"item": "id.json", "claim": "Indonesian text gives the same numbers, dates and answers as English", "source": "bilingual", "pass": true, "note": "100.000, 206, 35, 14 Desember, answer key 1B 2A 3D in both."}
+]
